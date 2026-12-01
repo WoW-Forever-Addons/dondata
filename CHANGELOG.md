@@ -1,5 +1,9 @@
 # Changes
 
+## 1.7.3
+
+- **Data update:** quest data from the latest sources (All The Things, ForeverDB 0.79.0) and from what our players recorded: more quest starts, turn-ins, objective spots, follow-up quests and quest levels. The Ahn'Qiraj war effort quests use their new Forever IDs, Dire Maul boss credits and battleground mark quests are new.
+
 ## 1.7.2
 
 - **Tank stats of the new Forever items:** defense, dodge, parry and block of the items added with WoW Forever now count for Geardon's comparison and Questdon's reward glow, at the rates of the game's own rating table.
