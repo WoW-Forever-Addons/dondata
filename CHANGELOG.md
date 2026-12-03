@@ -1,5 +1,9 @@
 # Changes
 
+## 1.7.4
+
+- **Data update:** quest data from the latest sources (All The Things, ForeverDB 0.81.1) and from what our players recorded: more quest starts, turn-ins, objective spots, quest texts and walking routes. All The Things now hides the Naxxramas quests of the Eastern Plaguelands and a few other quests that are not in the game yet; the Oi! paladin quests are new.
+
 ## 1.7.3
 
 - **Data update:** quest data from the latest sources (All The Things, ForeverDB 0.79.0) and from what our players recorded: more quest starts, turn-ins, objective spots, follow-up quests and quest levels. The Ahn'Qiraj war effort quests use their new Forever IDs, Dire Maul boss credits and battleground mark quests are new.

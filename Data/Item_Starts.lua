@@ -240,6 +240,7 @@ ns.ITEM_STARTS = {
 [7729]={"o",179827,"Wanted/Missing/Lost & Found"},
 [7735]={"i",18969,"Pristine Yeti Hide",drops={{7848,46,46,3207,0,"Lurking Feral Scar"},{5296,46,47,3220,0,"Rage Scar Yeti"},{5297,48,49,3209,0,"Elder Rage Scar"}},more=1},
 [7738]={"i",18972,"Perfect Yeti Hide",drops={{7848,46,46,3207,0,"Lurking Feral Scar"},{5296,46,47,3220,0,"Rage Scar Yeti"},{5297,48,49,3209,0,"Elder Rage Scar"}},more=1},
+[7761]={"o",179880,"Drakkisath's Brand"},
 [7781]={"i",19003,"Head of Nefarian",drops={{11583,63,63,11380,3,"Nefarian"}}},
 [7783]={"i",19002,"Head of Nefarian",drops={{11583,63,63,11380,3,"Nefarian"}}},
 [7785]={"i",19016,"Vessel of Rebirth"},

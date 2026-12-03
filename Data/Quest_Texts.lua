@@ -683,6 +683,8 @@ n5416=Infiltrator Marksen
 n5418=Deathstalker Zraedus
 n5464=Watchmaster Sorigal
 n5476=Watcher Biggs
+n5492=Katherine the Pure
+n5495=Ursula Deline
 n5497=Jennea Cannon
 n5502=Shylamiir
 n5504=Sheldras Moontree
@@ -941,6 +943,7 @@ n8584=Iverron
 n8587=Jediga
 n8588=Umbranse the Spiritspeaker
 n8659=Jes'rimon
+n8679=Knaz Blunderflame
 n8737=Linken
 n8738=Vazario Linkgrease
 n8879=Royal Historian Archesonus
@@ -1109,6 +1112,7 @@ n11610=Kirsta Deepshadow
 n11615=Mickey Levine
 n11616=Nathaniel Dumah
 n11624=Taiga Wisemane
+n11707=Joy Ar'nareth
 n11715=Talendria
 n11752=Blaise Montgomery
 n11756=Quinn
@@ -1369,7 +1373,6 @@ n16115=Commander Eligor Dawnbringer
 n16116=Archmage Angela Dosantos
 n16131=Rohan the Assassin
 n16132=Huntsman Leopold
-n16133=Mataus the Wrathcaster
 n16135=Rayne
 n16212=Dispatch Commander Metz
 n16281=Keeper of the Rolls
@@ -1637,6 +1640,7 @@ n271613=Unfinished Abomination
 n271866=Night Watch Guard
 n272054=Avatar of Saeyleenan
 n272526=Glix Xizzix
+n272633=Nuara Tremorhoof
 n273017=Fendaal Windstone
 n275657=Heglan Shadeeye
 n275683=Sentinel Eralya Leafshadow
@@ -1774,6 +1778,8 @@ q9080=Rohan the Assassin
 q9081=Rohan the Assassin
 q9083=Rohan the Assassin
 q9084=Rohan the Assassin
+q9211=Mataus the Wrathcaster
+q9213=Mataus the Wrathcaster
 q93786=Krom'rosh
 q93787=Krom'rosh
 q93788=Kreza Darkthorn
@@ -3179,7 +3185,7 @@ ns.QUEST_TEXTS.enUS = {
 [1579]={o="Bring 8 Gaffer Jacks to Wizbang Cranktoggle in Auberdine.",r={"Gaffer Jack (8)"},s="Wizbang Cranktoggle",e="Wizbang Cranktoggle"},
 [1580]={o="Bring 12 Electropellers to Wizbang Cranktoggle in Auberdine.",r={"Electropeller (12)"},s="Wizbang Cranktoggle",e="Wizbang Cranktoggle"},
 [1581]={o="Bring 6 Elixirs of Lion's Strength and 2 Elixirs of Minor Defense to Syral Bladeleaf in Dolanaar.",r={"Elixir of Lion's Strength (6)","Elixir of Minor Defense (2)"},s="Syral Bladeleaf",e="Syral Bladeleaf"},
-[1582]={o="Bring 1 Embossed Leather Gloves, 5 Embossed Leather Boots and 5 Embossed Leather Cloaks to Lotherias in Darnassus.",r={"Embossed Leather Gloves (1)","Embossed Leather Boots (5)","Embossed Leather Cloak (5)"},s="Lotherias",e="Lotherias"},
+[1582]={o="Bring 1 Embossed Leather Glove, 5 Embossed Leather Boots and 5 Embossed Leather Cloaks to Lotherias in Darnassus.",r={"Embossed Leather Gloves (1)","Embossed Leather Boots (5)","Embossed Leather Cloak (5)"},s="Lotherias",e="Lotherias"},
 [1598]={o="Retrieve the Powers of the Void for Drusilla La Salle.",r={"Powers of the Void (1)"},s="Drusilla La Salle",e="Drusilla La Salle"},
 [1599]={o="Bring 3 Feather Charms to Alamar Grimm in Anvilmar.",r={"Feather Charm (3)"},s="Alamar Grimm",e="Alamar Grimm"},
 [1618]={o="Tormus Deepforge wants you to bring 4 Runed Copper Belts and 4 Heavy Copper Mauls to Verner Osgood in Redridge.",r={"Runed Copper Belt (4)","Heavy Copper Maul (4)"},s="Tormus Deepforge",e="Verner Osgood"},
@@ -4840,9 +4846,8 @@ ns.QUEST_TEXTS.enUS = {
 [7733]={o="Bring 10 Rage Scar Yeti Hides to Pratt McGrubben at Feathermoon Stronghold, Feralas.",r={"Rage Scar Yeti Hide (10)"},s="Pratt McGrubben",e="Pratt McGrubben"},
 [7734]={o="Bring 10 Rage Scar Yeti Hides to Jangdor Swiftstrider at Camp Mojache, Feralas.",r={"Rage Scar Yeti Hide (10)"},s="Jangdor Swiftstrider",e="Jangdor Swiftstrider"},
 [7735]={o="Bring the Pristine Yeti Hide to Pratt McGrubben at the Feathermoon Stronghold, Feralas.",r={"Pristine Yeti Hide (1)"},e="Pratt McGrubben"},
-[7736]={o="Deliver 2 Incendosaur Scales, 4 Kingsblood and one Coal to Master Smith Burninate.",r={"Incendosaur Scale (2)","Kingsblood (4)","Coal (1)"},s="Master Smith Burninate",e="Master Smith Burninate"},
-[7737]={r={"Dark Iron Residue (4)"},s="Master Smith Burninate",e="Master Smith Burninate"},
 [7738]={o="Bring the Perfect Yeti Hide to Jangdor Swiftstrider at Camp Mojache, Feralas.",r={"Perfect Yeti Hide (1)"},e="Jangdor Swiftstrider"},
+[7741]={e="Kelek Skykeeper"},
 [7761]={o="That is one stupid orc. It would appear as if you need to find this brand and gain the Mark of Drakkisath in order to access the Orb of Command. The letter indicates that General Drakkisath guards the brand. Perhaps you should investigate."},
 [7781]={o="Return the Head of Nefarian to Highlord Bolvar Fordragon in Stormwind.",r={"Head of Nefarian (1)"},e="Highlord Bolvar Fordragon"},
 [7782]={o="Venture to the Valley of Heroes in Stormwind City and speak with Field Marshal Afrasiabi.",s="Highlord Bolvar Fordragon",e="Field Marshal Afrasiabi"},
@@ -5051,8 +5056,6 @@ ns.QUEST_TEXTS.enUS = {
 [8235]={o="Bring 10 Encoded Fragments to Archmage Xylem in Azshara.",r={"Encoded Fragment (10)"},s="Archmage Xylem",e="Archmage Xylem"},
 [8236]={o="Return the Azure Key to Lord Jorach Ravenholdt.",r={"Azure Key (1)"},s="Archmage Xylem",e="Lord Jorach Ravenholdt"},
 [8240]={o="Destroy any one of the Hakkari Bijous found in Zul'Gurub at the Altar of Zanza on Yojamba Isle. When done, speak with Vinchaxa nearby.",s="Vinchaxa",e="Vinchaxa"},
-[8241]={r={"Incendosaur Scale (2)","Iron Bar (4)","Coal (1)"},s="Master Smith Burninate",e="Master Smith Burninate"},
-[8242]={r={"Incendosaur Scale (2)","Heavy Leather (10)","Coal (1)"},s="Master Smith Burninate",e="Master Smith Burninate"},
 [8249]={r={"Heavy Junkbox (5)"},s="Fahrad",e="Fahrad"},
 [8250]={o="Seek out Sanath Lim-yo and gain passage to see Archmage Xylem.",s="Thurston Xane",e="Sanath Lim-yo"},
 [8251]={o="Bring 10 Glittering Dust to Archmage Xylem.",r={"Glittering Dust (10)"},s="Archmage Xylem",e="Archmage Xylem"},
@@ -5581,30 +5584,15 @@ ns.QUEST_TEXTS.enUS = {
 [9122]={o="Archmage Angela Dosantos at Light's Hope Chapel in the Eastern Plaguelands wants 2 Arcane Crystals, 1 Nexus Crystal and 30 gold pieces. You must also be Revered with the Argent Dawn.",r={"Arcane Crystal (2)","Nexus Crystal (1)"},s="Archmage Angela Dosantos",e="Archmage Angela Dosantos"},
 [9123]={o="Archmage Angela Dosantos at Light's Hope Chapel in the Eastern Plaguelands will grant you Arcane Cloaking at no cost. You must be Exalted with the Argent Dawn.",s="Archmage Angela Dosantos",e="Archmage Angela Dosantos"},
 [9124]={o="Huntsman Leopold at Light's Hope Chapel in the Eastern Plaguelands wants 30 Crypt Fiend Parts.",r={"Crypt Fiend Parts (30)"},s="Huntsman Leopold",e="Huntsman Leopold"},
-[9125]={r={"Crypt Fiend Parts (30)"},s="Huntsman Leopold",e="Huntsman Leopold"},
 [9126]={o="Rohan the Assassin at Light's Hope Chapel in the Eastern Plaguelands wants 30 Bone Fragments.",r={"Bone Fragments (30)"},s="Rohan the Assassin",e="Rohan the Assassin"},
-[9127]={r={"Bone Fragments (30)"},s="Rohan the Assassin",e="Rohan the Assassin"},
 [9128]={o="Archmage Angela Dosantos at Light's Hope Chapel in the Eastern Plaguelands wants 30 Core of Elements.",r={"Core of Elements (30)"},s="Archmage Angela Dosantos",e="Archmage Angela Dosantos"},
-[9129]={r={"Core of Elements (30)"},s="Archmage Angela Dosantos",e="Archmage Angela Dosantos"},
 [9131]={o="Korfax at Light's Hope Chapel in the Eastern Plaguelands wants 30 Dark Iron Scraps.",r={"Dark Iron Scraps (30)"},s="Korfax, Champion of the Light",e="Korfax, Champion of the Light"},
-[9132]={r={"Dark Iron Scraps (30)"},s="Korfax, Champion of the Light",e="Korfax, Champion of the Light"},
 [9136]={o="Rayne at Light's Hope Chapel in the Eastern Plaguelands wants 30 Savage Fronds.",r={"Savage Frond (30)"},s="Rayne",e="Rayne"},
-[9137]={r={"Savage Frond (30)"},s="Rayne",e="Rayne"},
 [9141]={o="Dispatch Commander Metz at Light's Hope Chapel in the Eastern Plaguelands wants an Argent Dawn Valor Token.",r={"Argent Dawn Valor Token (1)"},s="Dispatch Commander Metz",e="Dispatch Commander Metz"},
-[9142]={r={"Argent Dawn Valor Token (1)"},s="Dispatch Commander Metz",e="Dispatch Commander Metz"},
 [9153]={o="Check your map to find an area under Scourge attack. Go there and damage a necropolis by defeating the Scourge around them. Return 10 of their Necrotic Runes to Commander Thomas Helleran at Light's Hope Chapel in the Eastern Plaguelands.",r={"Necrotic Rune (10)"},s="Commander Thomas Helleran",e="Commander Thomas Helleran"},
 [9154]={o="Deliver the Call to Arms Announcement to the Keeper of the Rolls at Light's Hope Chapel in the Eastern Plaguelands.",r={"Call to Arms Announcement (1)"},s="Argent Recruiter",e="Keeper of the Rolls"},
-[9165]={o="Deliver the signed Writ of Safe Passage to Dispatch Commander Metz at Light's Hope Chapel in the Eastern Plaguelands.",r={"Writ of Safe Passage Signed (1)","Writ of Safe Passage (1)"},s="Guard Didier",e="Dispatch Commander Metz"},
 [9211]={o="Mataus the Wrathcaster at Light's Hope Chapel in the Eastern Plaguelands wants 10 Insignia of the Crusade and 30 gold.",r={"Insignia of the Crusade (10)"},s="Mataus the Wrathcaster",e="Mataus the Wrathcaster"},
 [9213]={o="Mataus the Wrathcaster at Light's Hope Chapel in the Eastern Plaguelands wants 10 Insignia of the Crusade and 30 gold.",r={"Insignia of the Crusade (10)"},s="Mataus the Wrathcaster",e="Mataus the Wrathcaster"},
-[9221]={o="For 30 Insignias of the Dawn and 30 Insignias of the Crusade you may choose an item from the Argent Dawn's treasure cache.",r={"Insignia of the Dawn (30)","Insignia of the Crusade (30)"},s="Quartermaster Miranda Breechlock",e="Quartermaster Miranda Breechlock"},
-[9222]={o="For 110 Insignias of the Dawn and 110 Insignias of the Crusade you may choose an item from the Argent Dawn's treasure cache.",r={"Insignia of the Dawn (110)","Insignia of the Crusade (110)"},s="Quartermaster Miranda Breechlock",e="Quartermaster Miranda Breechlock"},
-[9223]={o="For 20 Insignias of the Dawn and 20 Insignias of the Crusade you may choose an item from the Argent Dawn's treasure cache.",r={"Insignia of the Dawn (20)","Insignia of the Crusade (20)"},s="Quartermaster Miranda Breechlock",e="Quartermaster Miranda Breechlock"},
-[9224]={o="For 75 Insignias of the Dawn and 75 Insignias of the Crusade you may choose an item from the Argent Dawn's treasure cache.",r={"Insignia of the Dawn (75)","Insignia of the Crusade (75)"},s="Quartermaster Miranda Breechlock",e="Quartermaster Miranda Breechlock"},
-[9225]={o="For 45 Insignias of the Dawn and 45 Insignias of the Crusade you may choose an item from the Argent Dawn's treasure cache.",r={"Insignia of the Dawn (45)","Insignia of the Crusade (45)"},s="Quartermaster Miranda Breechlock",e="Quartermaster Miranda Breechlock"},
-[9226]={o="For 7 Insignias of the Dawn and 7 Insignias of the Crusade you may choose an item from the Argent Dawn's treasure cache.",r={"Insignia of the Dawn (7)","Insignia of the Crusade (7)"},s="Quartermaster Miranda Breechlock",e="Quartermaster Miranda Breechlock"},
-[9227]={o="For 6 Insignias of the Dawn and 6 Insignias of the Crusade you may choose an item from the Argent Dawn's treasure cache.",r={"Insignia of the Dawn (6)","Insignia of the Crusade (6)"},s="Quartermaster Miranda Breechlock",e="Quartermaster Miranda Breechlock"},
-[9228]={o="For 27 Insignias of the Dawn and 27 Insignias of the Crusade you may choose an item from the Argent Dawn's treasure cache.",r={"Insignia of the Dawn (27)","Insignia of the Crusade (27)"},s="Quartermaster Miranda Breechlock",e="Quartermaster Miranda Breechlock"},
 [9229]={o="Enter Naxxramas and uncover the Fate of Ramaladni.",r={"Fate of Ramaladni (1)"},s="Korfax, Champion of the Light",e="Korfax, Champion of the Light"},
 [9230]={o="Korfax at Light's Hope Chapel in the Eastern Plaguelands wants you to bring him 1 Frozen Rune, 1 Blue Sapphire and 1 Arcanite Bar.",r={"Frozen Rune (1)","Blue Sapphire (1)","Arcanite Bar (1)"},s="Korfax, Champion of the Light",e="Korfax, Champion of the Light"},
 [9232]={o="Craftsman Wilhelm at Light's Hope Chapel in the Eastern Plaguelands wants you to bring him 2 Frozen Runes, 2 Essence of Water, 2 Blue Sapphires and 30 gold pieces.",r={"Frozen Rune (2)","Essence of Water (2)","Blue Sapphire (2)"},s="Craftsman Wilhelm",e="Craftsman Wilhelm"},
@@ -5682,8 +5670,13 @@ ns.QUEST_TEXTS.enUS = {
 [76156]={o="Sneak into the Venture Company mine southeast of Thunder Bluff and collect 5 Seaforium Mining Charges from carts of blasting supplies, then return them to Boarton Shadetotem in Thunder Bluff.",s="Boarton Shadetotem",e="Boarton Shadetotem"},
 [76160]={o="Gather 8 Windfury Cones north of Thunder Bluff, use them with the Mortar and Pestle, then return to Boarton Shadetotem in Thunder Bluff with the result.",s="Boarton Shadetotem",e="Boarton Shadetotem"},
 [76240]={o="Buy or catch a Raw Brilliant Smallfish, then use the Knife Set to fillet it in front of Boarton Shadetotem in Thunder Bluff.",s="Boarton Shadetotem",e="Boarton Shadetotem"},
+[78089]={s="Delgren the Purifier",e="Katherine the Pure"},
+[78090]={s="Katherine the Pure",e="Ursula Deline"},
+[78091]={s="Ursula Deline",e="Ursula Deline"},
+[78092]={s="Ursula Deline"},
+[78093]={e="Delgren the Purifier"},
 [78124]={e="Garion Wendell"},
-[78127]={e="Garion Wendell"},
+[78127]={e="Owen Thadd"},
 [78142]={e="Garion Wendell"},
 [78143]={e="Owen Thadd"},
 [78145]={e="Owen Thadd"},
@@ -5754,7 +5747,7 @@ ns.QUEST_TEXTS.enUS = {
 [86576]={o="Bring 15 Glittering Sunstones to Mor'rogal.",s="Maggran Earthbinder",e="Mor'rogal"},
 [86577]={o="Bring 8 Putrescent Bear Organs and 10 Putrescent Wolf Organs to Kelek Skykeeper.",s="Kelek Skykeeper",e="Kelek Skykeeper"},
 [86585]={e="Captain Rugelfuss"},
-[86611]={e="Golhine the Hooded"},
+[86611]={o="Take the Stag Lord's Bauble to someone in Talonbranch Glade who may know about it.",e="Golhine the Hooded"},
 [86612]={e="Winna Hazzard"},
 [86613]={o="Return 6 Excavation Tools to Magmar Fellhew.",e="Prospector Ironband"},
 [86614]={o="Return the Monogrammed Silver Hair clip to its owner.",e="Khara Deepwater"},
@@ -5800,14 +5793,17 @@ ns.QUEST_TEXTS.enUS = {
 [91488]={s="Kurll",e="Kurll"},
 [91500]={e="Ag'tor Bloodfist"},
 [91531]={s="Ag'tor Bloodfist",e="Belgrom Rockmaul"},
+[91538]={e="Jediga"},
+[91547]={s="Jediga",e="Zevrost"},
 [91548]={s="Zevrost",e="Zevrost"},
 [91608]={s="Kurll",e="Kurll"},
+[91610]={s="Kurll"},
 [91723]={o="Kill 8 Kobold Geomancers in Jasperlode Mine, then return to Hamish Bergwort in the Tower of Azora.",s="Hamish Bergwort",e="Hamish Bergwort"},
 [91724]={o="Kill 8 Defias Rogue Wizards at Stone Cairn Lake, then return to Hamish Bergwort in the Tower of Azora.",s="Hamish Bergwort",e="Hamish Bergwort"},
 [91725]={o="Collect 5 Stolen Enchanting Supplies from gnoll camps around Stone Cairn Lake, then return to Blixie Fitzwink near the Tower of Azora.",s="Blixie Fitzwink",e="Blixie Fitzwink"},
 [91732]={o="Collect 4 Mining Tools from Jasperlode Mine, then return to Hagar Lowe in Eastvale Logging Camp.",s="Hagar Lowe",e="Hagar Lowe"},
 [91733]={o="Collect the Waterlogged Axe, Waterlogged Saw, and Waterlogged Toolbox that have washed downstream from Eastvale Logging Camp, then return to Ormin Pelford.",s="Ormin Pelford",e="Ormin Pelford"},
-[91734]={s="Andron Gant"},
+[91734]={o="Speak to Jediga in Azshara.",s="Andron Gant"},
 [91735]={o="Speak to Jediga in Azshara.",s="Jes'rimon"},
 [91737]={o="Speak to Jediga in Azshara.",s="Magatha Grimtotem",e="Jediga"},
 [91738]={e="Sergeant De Vries"},
@@ -5832,7 +5828,7 @@ ns.QUEST_TEXTS.enUS = {
 [91900]={e="Marcy Baker"},
 [91901]={e="Dokimi"},
 [91902]={e="Marcy Baker"},
-[91904]={e="Dokimi"},
+[91904]={e="Marcy Baker"},
 [91905]={e="Marcy Baker"},
 [91906]={e="Marcy Baker"},
 [91907]={e="Dokimi"},
@@ -5972,6 +5968,8 @@ ns.QUEST_TEXTS.enUS = {
 [93041]={o="Maintain your reputation with the Gelkis Clan, and bring an Accursed Skull and Gelkis Necromantic Garb to Uthek the Wise in Gelkis Village.",s="Nerlokh",e="Uthek the Wise"},
 [93044]={o="Maintain your reputation with the Gelkis, and bring Tears of Theradras back to Uthek the Wise in Gelkis Village.",s="Uthek the Wise",e="Uthek the Wise"},
 [93045]={s="Uthek the Wise",e="Nerlokh"},
+[93058]={s="Nerlokh"},
+[93062]={s="Nerlokh"},
 [93065]={o="Speak with Valennia Stormfist in the Gustberry Lowlands.",s="Valennia Stormfist",e="Valennia Stormfist"},
 [93066]={o="Maintain your reputation with the Magram, and slay quilboar at Bristleback Retreat. Then report to Hagiak at the Magram Front on the other side of Valley of Bones in Desolace.",s="Orgrul",e="Hagiak"},
 [93072]={o="Maintain your reputation with the Magram clan and slay 2 Outcast Scouts, 6 Outcast Marauders, and 8 Outcast Necromancers then return to Hagiak at the Magram Front.",s="Hagiak",e="Hagiak"},
@@ -6104,6 +6102,7 @@ ns.QUEST_TEXTS.enUS = {
 [94332]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94340]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Khur Hornstriker"},
 [94347]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94352]={e="Joy Ar'nareth"},
 [94357]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94369]={s="Elaadrin Evengale",e="Talaanis Shadowsong"},
 [94373]={o="Bring 2 Frostmane Bear Pendants to Teo Hammerstorm in Anvilmar.",s="Teo Hammerstorm",e="Teo Hammerstorm"},
@@ -6180,6 +6179,7 @@ ns.QUEST_TEXTS.enUS = {
 [94819]={o="Speak to High Priestess Mims in Ironforge.",s="High Priestess Laurena",e="High Priestess Mims"},
 [94820]={s="Priestess Alathea"},
 [94821]={o="Speak to High Priestess Mims in Ironforge.",s="High Priestess Laurena",e="High Priestess Mims"},
+[94824]={s="Maxan Anvol",e="High Priestess Mims"},
 [94829]={o="Collect 5 Farmers' Mementos from Twilight Raiders and place them on the graves west of Elbrim's Farm.",s="Farmer Elbrim",e="Farmer Elbrim"},
 [94841]={o="Deliver the Lost Shipping Crate to Friz Frazzlespark at Powderfuse Port in the Riverglades.",e="Friz Frazzlespark"},
 [94842]={o="Gather 4 Jumbo Crawfish Shells, 4 pieces of Fresh Manure, and 8 Mudfin Murloc Heads for Halligan Turner.",s="Halligan Turner",e="Halligan Turner"},
@@ -6554,6 +6554,7 @@ ns.QUEST_TEXTS.enUS = {
 [97049]={s="Chemist Fuely"},
 [97074]={o="Learn the Apprentice Riding skill from Jartsam.",s="Jartsam",e="Lelanai"},
 [97130]={o="Recover an Ancient Gurubashi Idol from the Drowned City.",s="Archmage Timear",e="Archmage Timear"},
+[97169]={s="Eldrun Stormbreaker"},
 [97170]={s="Randal Hunter",e="Katie Hunter"},
 [97173]={o="Recover a Blackmaw Ritual Totem from Blackmaw Hold.",s="Archmage Timear",e="Archmage Timear"},
 [97188]={o="Learn the Apprentice Riding skill from Binjy Featherwhistle.",s="Binjy Featherwhistle",e="Milli Featherwhistle"},
@@ -6599,9 +6600,9 @@ ns.QUEST_TEXTS.enUS = {
 [97329]={o="Bring the Primitive Key obtained from the trolls at the Ruins of Zul'kunda in Stranglethorn Vale to Zimmix Sputterspark.",s="Zimmix Sputterspark",e="Zimmix Sputterspark"},
 [97331]={o="Escort Zimmix Sputterspark away from the Ruins of Zul'Kunda then tell Wharfmaster Lozgil in Booty Bay of your successful rescue.",s="Zimmix Sputterspark",e="Wharfmaster Lozgil"},
 [97332]={o="Deliver the Twice Reordered Package to Wharfmaster Whizzbuzz at Powderfuse Port in the Riverglades.",s="Wharfmaster Lozgil",e="Wharfmaster Whizzbuzz"},
-[97378]={s="Melor Stonehoof"},
+[97378]={s="Melor Stonehoof",e="Melor Stonehoof"},
 [97386]={o="Commander Aggro'gosh of the Grom'gol base camp wants you to kill ogres at the Mosh'Ogg Ogre Mount.",s="Commander Aggro'gosh",e="Commander Aggro'gosh"},
-[97405]={s="Knaz Blunderflame"},
+[97405]={s="Knaz Blunderflame",e="Knaz Blunderflame"},
 [97420]={o="Acquire 4 Drums of Crude Oil from the Venture Co. operations at Lake Nazferiti, then return to Knaz Blunderflame in Stranglethorn Vale.",s="Gnaz Blunderflame"},
 [97453]={o="Slay 6 Carnivorous Weeds south of Grom'gol and then inform Gemmil's mother.",s="Gemmil",e="Nerrist"},
 [97485]={o="Purchase a Bundle of Herbs from Nida the herbalist, a Bundle of Cedar Twigs from Nata the enchanting supplier, and Sinew Thread from Mahu the leatherworking supplier and Ceremonial Flint and Tinder from Naal the cooking supplier. Combine the items and sprinkle the incense off of Hunter's Rise.",s="Eylah Sunhorn",e="Eylah Sunhorn"},
@@ -6687,7 +6688,7 @@ ns.QUEST_TEXTS.enUS = {
 [98024]={o="Report To Thork at The Crossroads in The Barrens.",s="Thrall",e="Thork"},
 [98025]={o="Find and slay the owl known as Jai'vhanel and take one of her feathers. The black owl was last seen north of the Ameth'Aran ruins near the mountain base. Report the death of Jai'vhanel to Sentinel Glynda Nal'Shea in Auberdine.",e="Sentinel Glynda Nal'Shea"},
 [98027]={o="Deliver the Crescent Necklace to Maliynn in Astranaar.",e="Maliynn"},
-[98028]={e="Onu"},
+[98028]={o="Bring the Clouded Water Globe to Onu at the Grove of the Ancients in Darkshore.",e="Onu"},
 [98042]={o="Obtain a Peerless Eye from a Twilight Disciple or Thug at the Master's Glaive in Darkshore and find someone in Auberdine who is willing to take it.",e="Thundris Windweaver"},
 [98046]={o="Bring the Drained Vessel to Lariia in the Temple of the Moon in Darnassus.",s="Arch Druid Fandral Staghelm",e="Lariia"},
 [98059]={o="Place the Sealed Company Request you were given on the bookkeeping table within Hillsbrad's town hall.",s="Captain McManus",e="Captain McManus"},
@@ -6776,6 +6777,8 @@ ns.QUEST_TEXTS.enUS = {
 [98461]={o="Deliver Hollee's Note to Tarrel Rockweaver near Menethil Harbor in the Wetlands.",s="Archaeologist Hollee",e="Tarrel Rockweaver"},
 [98462]={s="Evie Whirlbrew"},
 [98463]={o="Visit Nixxrax Fillamug in the Salty Sailor Tavern in Booty Bay in Stranglethorn.",s="Barkeep Kelly",e="Nixxrax Fillamug"},
+[98476]={e="Nuara Tremorhoof"},
+[98477]={s="Nuara Tremorhoof",e="Nuara Tremorhoof"},
 [98512]={o="Kill 10 Al'Aketh Assassins in the Shen'dar Highlands.",s="Fendaal Windstone",e="Fendaal Windstone"},
 [98545]={o="Deliver the Sealed Letter to Glix Xizzix in the Undercity.",s="Leonid Barthalomew the Revered",e="Glix Xizzix"},
 [98574]={o="Read the Hallowed Memorandum and speak to Branstock Khalder in Anvilmar.",s="Sten Stoutarm",e="Branstock Khalder"},
@@ -6793,6 +6796,7 @@ ns.QUEST_TEXTS.enUS = {
 [98890]={e="Horde Warbringer"},
 [98895]={o="Bring 3 Darkspear Islands Marks of Honor to an Alliance Brigadier General outside the battlegrounds.",s="Alliance Brigadier General"},
 [98897]={s="Alliance Brigadier General"},
+[98901]={s="Alliance Brigadier General"},
 [99046]={o="Search for Sentinel Eralya Leafshadow on the road leading to the Oracle Glade.",s="Sentinel Kyra Starsong",e="Sentinel Eralya Leafshadow"},
 [99047]={o="Seek aid from Byancie in Dolanaar for Sentinel Eralya Leafshadow.",s="Sentinel Eralya Leafshadow",e="Byancie"},
 [99048]={o="Find Heglan Shadeeye north of Tiragarde Keep.",s="Orgnil Soulscar",e="Heglan Shadeeye"},
