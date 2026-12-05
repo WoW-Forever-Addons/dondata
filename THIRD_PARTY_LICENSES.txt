@@ -29,4 +29,24 @@ creature_movement_template of the CMaNGOS classic database (https://github.com/c
 Copyright (C) the CMaNGOS project and its contributors). That data is licensed under the GNU General Public License
 version 3; Data/Walks.lua is distributed under the same license, see Data/Walks-LICENSE-GPLv3.txt. The generator is
 qk-tools/walks.py in the Questdon workshop. DonData.lua keeps its own license (MIT, LICENSE.txt). The Classic Era files in DataEra/ come from the same CMaNGOS database (GPL v3, see DataEra/Walks-LICENSE-GPLv3.txt).
+
+----------------------------------------------------------------------
+
+Data/Quest_Rates.lua (drop rates of quest items) is ForeverDB's Data/QuestRates.lua as shipped in the ForeverDB addon:
+drop rates ForeverDB players measured on WoW Forever. Data from ForeverDB.net (https://foreverdb.net), Copyright (C)
+2026 ForeverDB.net, licensed under the GNU General Public License version 3 with ForeverDB's attribution term (GPL-3.0
+section 7(b): keep the credit line at the top of the file and credit "Data from ForeverDB.net (https://foreverdb.net)"
+where the work lists its sources); distributed under the same license, see Data/Walks-LICENSE-GPLv3.txt. The generator
+is tools/open/build_questrates.py in the Questdon workshop.
+
+----------------------------------------------------------------------
+
+Data/Rares.lua (rare spawns with level, rank, respawn, places and loot) is built from ForeverDB's Data/Rares.lua as
+shipped in the ForeverDB addon: places ForeverDB players saw in WoW Forever and Classic points from CMaNGOS classic-db, every field
+marked with its source. Data from ForeverDB.net (https://foreverdb.net), Copyright (C) 2026 ForeverDB.net, and
+CMaNGOS classic-db (Copyright (C) the CMaNGOS project and its contributors), licensed under the GNU General Public
+License version 3 with ForeverDB's attribution term (GPL-3.0 section 7(b): keep the credit line at the top of the
+file and credit "Data from ForeverDB.net (https://foreverdb.net)" where the work lists its sources); distributed
+under the same license, see Data/Walks-LICENSE-GPLv3.txt. The generator is tools/open/build_rares.py in the
+Questdon workshop.
 World of Warcraft content and materials are trademarks and copyrights of Blizzard Entertainment.

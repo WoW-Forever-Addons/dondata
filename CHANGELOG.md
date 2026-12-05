@@ -1,5 +1,12 @@
 # Changes
 
+## 1.8.0
+
+- **Drop rates of quest items:** how often a quest item drops, measured by ForeverDB's players, for addons that show it (Questdon from its next version).
+- **Rare mobs:** level, rank, respawn time, places and loot of the rare mobs, from ForeverDB.
+- **Quests that start from an item:** about 90 more quests are known to start from an item (All The Things changed how it lists them).
+- **Data update:** quest data from the latest sources (All The Things, ForeverDB 0.86.0, client build 71309) and from what our players recorded: more quest starts, turn-ins, objective spots and quest texts.
+
 ## 1.7.4
 
 - **Data update:** quest data from the latest sources (All The Things, ForeverDB 0.81.1) and from what our players recorded: more quest starts, turn-ins, objective spots, quest texts and walking routes. All The Things now hides the Naxxramas quests of the Eastern Plaguelands and a few other quests that are not in the game yet; the Oi! paladin quests are new.

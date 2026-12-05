@@ -624,6 +624,37 @@ function ns.ItemStartInfo(questID)
   return info
 end
 
+-- (03.12.2026, Daniel chose ForeverDB's drop rates of quest items) How often a quest item dropped, as ForeverDB players
+-- measured it on Forever (Data/Quest_Rates.lua, tools/open/build_questrates.py): per creature the chance in percent
+-- (0-100) and the looted corpses it rests on. A quest item counts only for players who needed it, so the chance is what
+-- one gets while on the quest. Read once per item and kept by its string (610 items at most; a changed string is read
+-- anew); Era has no such data: nil.
+-- ns.ItemDropRates(itemID) -> { {id = creatureID, chance = percent, corpses = n}, ... likeliest first } or nil (read only:
+--   the kept table)
+-- ns.ItemDropRate(itemID, creatureID) -> percent, corpses or nil
+local dropRates = {}
+function ns.ItemDropRates(itemID)
+  itemID = ns.Num(itemID)
+  local s = itemID and ns.QUEST_DROP_RATES and ns.QUEST_DROP_RATES[itemID]
+  if type(s) ~= "string" then return nil end
+  local list = dropRates[s]
+  if list then return list end
+  list = {}
+  for c, chance, corpses in s:gmatch("n(%d+):(%d+):(%d+)") do
+    list[#list + 1] = { id = tonumber(c), chance = tonumber(chance) / 100, corpses = tonumber(corpses) }
+  end
+  dropRates[s] = list
+  return list
+end
+function ns.ItemDropRate(itemID, creatureID)
+  creatureID = ns.Num(creatureID)
+  if not creatureID then return nil end
+  for _, r in ipairs(ns.ItemDropRates(itemID) or {}) do
+    if r.id == creatureID then return r.chance, r.corpses end
+  end
+  return nil
+end
+
 -- (1.22) Level of a quest as far as the data knows it: ATT's minimum level,
 -- else the level the client showed when Questdon learned the quest. nil when
 -- neither knows it (331 ATT quests have no level): never guessed.
