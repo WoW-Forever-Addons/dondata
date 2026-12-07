@@ -1,5 +1,10 @@
 # Changes
 
+## 1.9.1
+
+- **Repeatable quests:** 22 more quests are known as repeatable (from CMaNGOS), among them the Scourgestones in Chillwind Camp.
+- **Quests of which only one can be taken:** known for addons (Questdon leaves the choice to you).
+
 ## 1.9.0
 
 - **Gear score follows your active spec:** read the way WoW Forever's character frame does, also after switching to your second talent group.

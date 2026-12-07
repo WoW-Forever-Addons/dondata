@@ -566,6 +566,13 @@ function ns.IsRepeatableQuest(questID)
 end
 local function HiddenRepeatable(id) return ns.db.hideRepeatable ~= false and ns.IsRepeatableQuest(id) end
 
+-- (07.12.2026, Daniel: an NPC with several quests to choose from) the exclusive group of a quest (CMaNGOS, Data/Extra_Quests.lua
+-- QUEST_EXCL): only one quest of a group can be taken (Gnome or Goblin Engineering, the paths of the Qiraji quests ...). nil: none.
+function ns.QuestExclGroup(questID)
+  local t = ns.QUEST_EXCL
+  return type(t) == "table" and questID ~= nil and t[questID] or nil
+end
+
 function ns.IsItemStartQuest(questID)
   local q = Q[questID]
   return q and not q[GIVERS] and q[FLAGS] and q[FLAGS]:find("i", 1, true) ~= nil or false
