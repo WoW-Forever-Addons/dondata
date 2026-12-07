@@ -17,10 +17,14 @@ local _, ns = ...
 --      may have changed, so a caller can keep its own results until then (Geardon's judgement per item)
 --   5: (26.11.2026, Daniel: stat weights in the options "ähnlich wie bei pawn") GearShownWeights, SetGearOverrides:
 --      the weights of your spec in points as an options page shows them, and your own numbers for them (Geardon)
+--   6: (06.12.2026, Daniel: sets per spec, a second set in the tooltip, "mit einem klick auf holy ändern") GearSpecs,
+--      GearValueFor, GearCompareFor, SetGearTree, GearTrees; GearShownWeights(own, tree) takes a tree; SetGearOverrides
+--      keeps one set of your own numbers per class and tree (before: only the last one); (06.12.2026, before the
+--      release of 6) tree 4 for druids: Bear, a tank set chosen by hand only (SetGearTree, GearSpecs, GearValueFor)
 -- The dungeon list (Dungeons, DungeonsForLevel: entrances are Questdon's) and everything about the arrow, the
 -- compass and Questdon's windows stay QuestdonAPI's. The arrow without Questdon: DonMapAPI.
 ---------------------------------------------------------------------------
-local VERSION = 5
+local VERSION = 6
 
 ---------------------------------------------------------------------------
 -- (moved from Questdon's Arrow.lua with the API) the state a quest's places depend on
@@ -404,6 +408,11 @@ for _, e in ipairs({ "PLAYER_LEVEL_UP", "CHARACTER_POINTS_CHANGED", "PLAYER_TALE
     "PLAYER_ENTERING_WORLD" }) do
   ns.On(e, CheckGear)
 end
+-- (06.12.2026) the other talent set and Forever's trait talents (their arguments are no unit)
+for _, e in ipairs({ "ACTIVE_TALENT_GROUP_CHANGED", "PLAYER_SPECIALIZATION_CHANGED", "TRAIT_CONFIG_UPDATED",
+    "ACTIVE_COMBAT_CONFIG_CHANGED", "TRAIT_TREE_CURRENCY_INFO_UPDATED" }) do
+  ns.On(e, function() CheckGear() end)
+end
 -- (21.11.2026, Ruckler) the player's health and resistances only (Gear.lua registers the same way, first)
 for _, e in ipairs({ "UNIT_MAXHEALTH", "UNIT_RESISTANCES" }) do
   if ns.OnPlayerUnit then ns.OnPlayerUnit(e, CheckGear) else ns.On(e, CheckGear) end
@@ -464,8 +473,8 @@ end
 -- (5) The weights of the player's spec in points (str agi sta int spi, hit crit shit scrit per 1 %, dps per 1 weapon DPS,
 -- ap rap sd sd_<school> heal mp5 hp5 def dodge parry block bv wskill pen), then class ID and talent tree (0 = none).
 -- own true: with your own numbers (SetGearOverrides), else the spec's defaults (hit and crit: their worth now).
-function API.GearShownWeights(own)
-  local w, class, tree = ns.GearShownWeights(own and true or false)
+function API.GearShownWeights(own, tree)
+  local w, class, tree = ns.GearShownWeights(own and true or false, tree)
   if not w then return nil end
   local copy = {}
   for k, v in pairs(w) do copy[k] = v end
@@ -484,8 +493,53 @@ function API.SetGearOverrides(class, tree, values)
   return true
 end
 
+-- (6) Every set of a class (default: the player's): a list of { tree, str, agi, sta, int, spi, hitk, critk, hit, crit,
+-- shit, cur and the other keys with a weight (def, dodge, sd ...) }; tree 0 = the levelling spec. Then the class IDs
+-- that have sets. Copies.
+function API.GearSpecs(class)
+  local myClass = ns.GearSpec()
+  local list = ns.GearSpecs(class or myClass)
+  local out = {}
+  for i, e in ipairs(list or {}) do
+    local c = {}
+    for k, v in pairs(e) do c[k] = v end
+    out[i] = c
+  end
+  local classes = {}
+  for i, id in ipairs(ns.GEAR_SPEC_CLASSES) do classes[i] = id end
+  return list and out or nil, classes
+end
+-- (6) The player's class, the tree the weights use now, the tree by talents, the tree chosen by hand (nil: by talents)
+function API.GearTrees()
+  local c, t = ns.GearSpec()
+  return c, t, ns.GearAutoTree(), ns.GearChosenTree()
+end
+-- (6) Choose the tree of the player's class by hand (0 to 3, 4 where the class has a set 4: the druid's Bear, never
+-- given by the talents; nil or a tree without a set: by talents again). Counts for every answer (arrow,
+-- percent, Questdon's rewards) until changed or the next login (the caller sets it again).
+function API.SetGearTree(tree)
+  ns.GearSetTree(tree)
+  if #callbacks > 0 then snapW = nil end
+  Notify("gear")
+  return true
+end
+-- (6) The value of an item for one tree of the player's class (your own numbers of that tree included), like GearValue
+function API.GearValueFor(link, tree)
+  local w, class = ns.GearWeightsFor(tree)
+  if not w then return nil end
+  return ns.GearValue(link, w, class)
+end
+-- (6) Like GearCompare, for one tree of the player's class
+function API.GearCompareFor(a, b, tree)
+  local w, class = ns.GearWeightsFor(tree)
+  if not w then return nil end
+  return ns.GearCompare(a, b, w, class)
+end
+
 -- (5) Lines for a diagnostics report (spec, damage, hit as the game counts it, caps, worth of hit and crit now)
 function API.GearDiag() return ns.GearDiagLines() end
+-- (6, 06.12.2026) Lines for one item: the game's raw item stats next to what DonData reads from it
+function API.GearItemDiag(link) return ns.GearItemLines(link) end
 
 -- every API function in a scope of its own (Core.lua ns.ScopeCall)
 for k, f in pairs(API) do

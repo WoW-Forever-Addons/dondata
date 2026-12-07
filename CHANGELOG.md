@@ -1,5 +1,12 @@
 # Changes
 
+## 1.9.0
+
+- **Gear score follows your active spec:** read the way WoW Forever's character frame does, also after switching to your second talent group.
+- **Weight sets for Geardon:** choose the set in use, a second set for the tooltip and a set of the equipment manager to compare with; a bear set for druids.
+- **Tank values:** 15 health per stamina as on WoW Forever, tanks count stamina and defense higher.
+- **Data update:** All The Things and ForeverDB 0.89.0 of 7 December plus what our players recorded. The Paladin epic mount's horse feed now points at Merideth Carlson in the Southshore stable instead of the inn. The Silithus war effort quests are hidden as in All The Things until the war effort opens.
+
 ## 1.8.0
 
 - **Drop rates of quest items:** how often a quest item drops, measured by ForeverDB's players, for addons that show it (Questdon from its next version).
