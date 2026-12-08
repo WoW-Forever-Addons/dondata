@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.2
+
+- **Turn-ins on the right map:** 136 quest turn-ins near a zone border showed their "?" on the neighbouring zone (for example Of Love and Family and Little Pamela in the Plaguelands). They now stand on the map of the zone where the NPC is.
+
 ## 1.9.1
 
 - **Repeatable quests:** 22 more quests are known as repeatable (from CMaNGOS), among them the Scourgestones in Chillwind Camp.
