@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.5
+
+- **Craftsman's Writs:** the customer of every writ is now known as its turn-in, so Questdon puts the "?" on the map as soon as the writ is ready (before, only writs someone had already handed in had one).
+
 ## 1.9.4
 
 - **Data update:** quests, quest rates, texts, rares, spawn points and walking paths from our players' recordings (QuestdonNet), All The Things of 9 December, ForeverDB 0.90.0 and the game client of 9 December (build 71346).
