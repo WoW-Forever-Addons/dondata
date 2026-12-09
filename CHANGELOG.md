@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.4
+
+- **Data update:** quests, quest rates, texts, rares, spawn points and walking paths from our players' recordings (QuestdonNet), All The Things of 9 December, ForeverDB 0.90.0 and the game client of 9 December (build 71346).
+
 ## 1.9.3
 
 - **Places of world objects:** the spawn points of Blood of Heroes in the Plaguelands (CMaNGOS classic-db), for Questdon's map.
