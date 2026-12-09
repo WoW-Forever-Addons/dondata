@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.6
+
+- **Craftsman's Writs:** the turn-in of the last 11 writs, read from the game's map when a player accepted them; Questdon now has a "?" for every writ.
+
 ## 1.9.5
 
 - **Craftsman's Writs:** the customer of every writ is now known as its turn-in, so Questdon puts the "?" on the map as soon as the writ is ready (before, only writs someone had already handed in had one).
