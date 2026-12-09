@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.7
+
+- **Craftsman's Writs:** Egan's writ in the Eastern Plaguelands pointed to the wrong spot (8.6, 20.0 instead of 11.4, 26.4); the turn-ins of all writs now come from the places players saw, and from All The Things as it writes them.
+
 ## 1.9.6
 
 - **Craftsman's Writs:** the turn-in of the last 11 writs, read from the game's map when a player accepted them; Questdon now has a "?" for every writ.
