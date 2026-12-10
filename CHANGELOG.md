@@ -1,5 +1,9 @@
 # Changes
 
+## 1.10.0
+
+- **Set bonuses in the gear comparison:** what an item adds to your sets or takes from them now counts in its value. The set data comes from the WoW Forever client: fixed bonuses (stats, spell power, defense, armor and more) count in full, a proc counts with an estimate of how often it is active (its chance, cooldown and duration), and procs when you are hit count for tank specs only. Bonuses that change spells or cooldowns give no points. For other addons: DonDataAPI 7 (GearCompare takes the gear to count sets in, GearSetChange names the sets that change).
+
 ## 1.9.11
 
 - **Retribution Paladin and spell power:** spell power now counts as much as Strength (it counted less than a third of it). Measured on a level 60 Retribution Paladin in Scholomance: Seal of Command, Consecration, Judgements, Holy Strike and Hammer of Wrath grow with spell power, so one point of spell power adds about as much damage as two points of attack power. Items like Arcanoweave Cloak now rank where the Retribution guides put them.

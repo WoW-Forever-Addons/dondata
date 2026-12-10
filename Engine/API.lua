@@ -21,10 +21,14 @@ local _, ns = ...
 --      GearValueFor, GearCompareFor, SetGearTree, GearTrees; GearShownWeights(own, tree) takes a tree; SetGearOverrides
 --      keeps one set of your own numbers per class and tree (before: only the last one); (06.12.2026, before the
 --      release of 6) tree 4 for druids: Bear, a tank set chosen by hand only (SetGearTree, GearSpecs, GearValueFor)
+--   7: (10.12.2026, Daniel: Deathbone Chestplate, "Ja, Setboni einrechnen") set bonuses in the comparison:
+--      GearCompare(a, b, gear) and GearCompareFor(a, b, tree, gear) count what a adds to or takes from your sets
+--      (gear: the links the pieces are counted in, default what you wear) and return the set part third;
+--      GearSetChange(a, b, tree, gear) names the sets that change for a tooltip
 -- The dungeon list (Dungeons, DungeonsForLevel: entrances are Questdon's) and everything about the arrow, the
 -- compass and Questdon's windows stay QuestdonAPI's. The arrow without Questdon: DonMapAPI.
 ---------------------------------------------------------------------------
-local VERSION = 6
+local VERSION = 7
 
 ---------------------------------------------------------------------------
 -- (moved from Questdon's Arrow.lua with the API) the state a quest's places depend on
@@ -452,13 +456,21 @@ end
 -- (3) Is a better than b for the player? a, b: an item link, a list of links (a two-hand weapon against both hands)
 -- or nil (an empty slot). 1, -1 or 0, then the value gain a - b; nil while unknown. Wearing (armor type, level, class)
 -- is the caller's question.
-function API.GearCompare(a, b)
-  local sign, gain = ns.GearCompare(a, b)
+-- (7) gear: a list of links the set pieces are counted in (default what you wear); third return: the part of the gain
+-- from set bonuses
+local function GearList(gear)
+  if type(gear) ~= "table" then return nil end
+  local out = {}
+  for _, link in ipairs(gear) do if type(link) == "string" then out[#out + 1] = link end end
+  return out
+end
+function API.GearCompare(a, b, gear)
+  local sign, gain, setGain = ns.GearCompare(a, b, nil, nil, GearList(gear))
   if #callbacks > 0 then
     Asked()
     if sign == nil then Missed(a) Missed(b) end
   end
-  return sign, gain
+  return sign, gain, setGain
 end
 -- (3) The stat weights for the player (strength, agility, stamina, intellect, spirit; a copy) and the class ID
 -- (26.11.2026) with the secondary weights of the talent tree as named fields (Engine/Gear.lua SPEC_WEIGHTS)
@@ -530,10 +542,25 @@ function API.GearValueFor(link, tree)
   return ns.GearValue(link, w, class)
 end
 -- (6) Like GearCompare, for one tree of the player's class
-function API.GearCompareFor(a, b, tree)
+function API.GearCompareFor(a, b, tree, gear)
   local w, class = ns.GearWeightsFor(tree)
   if not w then return nil end
-  return ns.GearCompare(a, b, w, class)
+  return ns.GearCompare(a, b, w, class, GearList(gear))
+end
+-- (7) The sets that change when a replaces b, for tree (nil: the active one) and gear (as GearCompare): nil when none,
+-- else { { id, name, from, to, pieces, points, hint } } (from/to: pieces with b and with a; points in the tree's
+-- weights; hint: a bonus without points, a changed spell or cooldown, comes or goes); a copy
+function API.GearSetChange(a, b, tree, gear)
+  local w, class
+  if tree ~= nil then w, class = ns.GearWeightsFor(tree) else w, class = ns.GearWeights() end
+  if not w then return nil end
+  local _, changes = ns.GearSetGain(a, b, w, class, GearList(gear))
+  if not changes then return nil end
+  local out = {}
+  for i, c in ipairs(changes) do
+    out[i] = { id = c.id, name = c.name, from = c.from, to = c.to, pieces = c.pieces, points = c.points, hint = c.hint }
+  end
+  return out
 end
 
 -- (5) Lines for a diagnostics report (spec, damage, hit as the game counts it, caps, worth of hit and crit now)

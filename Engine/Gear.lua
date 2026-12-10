@@ -672,12 +672,18 @@ end
 -- Value of an item (link) for the player: total, then the parts stats (with AP and the secondary stats), armor, dps.
 -- nil while unknown (the item is not loaded yet, or the class is unknown). hitBase: your hit without this item (default:
 -- your hit now, less the item's own when you wear it). spellBase: the same for spell hit (melee specs with ssh only).
+local ValueOf
 function ns.GearValue(link, w, class, armorSta, hitBase, spellBase)
   if type(link) ~= "string" then return nil end
   if not w then w, class = ns.GearWeights() end
   if not w then return nil end
   local c = Read(link)
   if not c then return nil end
+  return ValueOf(c, link, w, class, armorSta, hitBase, spellBase)
+end
+-- (10.12.2026) the value of read numbers c (an item's, or a set bonus's: Data/Gear_Sets.lua); link: the item, for
+-- "do you wear it" (nil for a set bonus)
+function ValueOf(c, link, w, class, armorSta, hitBase, spellBase)
   local eq = c.eq or NOEQ
   local stats = 0
   for i = 1, 5 do stats = stats + (w[i] or 0) * c[i] end
@@ -790,7 +796,112 @@ end
 -- Returns 1, -1 or 0 (alike in value, DPS and item level), then the value gain a - b; nil while either is unknown.
 -- Wand against wand: the DPS decides when it differs by 5 % or more. Otherwise the value; when the values are alike,
 -- the DPS, then the item level.
-function ns.GearCompare(a, b, w, class)
+---------------------------------------------------------------------------
+-- (10.12.2026, Daniel with Deathbone Chestplate: Girdle and Sabatons worn, 2/5, the chest makes 3/5; gewählt "Ja,
+-- Setboni einrechnen") Set bonuses. What an item adds to your sets or takes from them counts in the comparison, in
+-- points of the tree's weights (Data/Gear_Sets.lua from Forever's client tables, tools/open/build_gear_sets.py).
+-- Daniel's choices 10.12.2026: a proc counts with its estimated share of time active (u); a proc when hit (tank) only
+-- in the tank rows (those with hps); bonuses that change spells or cooldowns give no points, the tooltip names them
+-- (hint); the points are part of the gain, so the arrow and the percent carry them.
+-- The gear the pieces are counted in: the links given (Geardon: the gear it compares with, an equipment set too),
+-- else what you wear. Side b: that gear; side a: that gear without b, with a. An item counts once per set (two of the
+-- same ring are one piece).
+---------------------------------------------------------------------------
+local setOf -- [itemID] = setID
+local function SetOf(link)
+  if type(link) ~= "string" or not ns.GEAR_SETS then return nil end
+  if not setOf then
+    setOf = {}
+    for id, s in pairs(ns.GEAR_SETS) do
+      for _, item in ipairs(s.i or {}) do setOf[item] = setOf[item] or id end
+    end
+  end
+  return setOf[tonumber(link:match("item:(%d+)")) or -1]
+end
+ns.GearSetOf = SetOf -- (tests)
+local function Links(x)
+  if x == nil then return {} end
+  if type(x) == "string" then return { x } end
+  return x
+end
+local function AnySet(x)
+  for _, link in ipairs(Links(x)) do if SetOf(link) then return true end end
+  return false
+end
+-- pieces per set of a list of links (each item ID once)
+local function Count(list)
+  local n, seen = {}, {}
+  for _, link in ipairs(list) do
+    local s = SetOf(link)
+    local id = s and tonumber(link:match("item:(%d+)"))
+    if id and not seen[id] then
+      seen[id] = true
+      n[s] = (n[s] or 0) + 1
+    end
+  end
+  return n
+end
+-- the value of one bonus for the weights w (0 for a proc when hit outside the tank rows)
+local function BonusValue(bonus, w, class, armorSta, hitBase, spellBase)
+  local k = bonus.k
+  if not k or next(k) == nil then return 0 end
+  if bonus.tank and not w.hps then return 0 end
+  local c = { k.str or 0, k.agi or 0, k.sta or 0, k.int or 0, k.spi or 0, ap = k.ap or 0, rap = k.rap or 0,
+    armor = k.armor or 0, dps = 0, eq = k }
+  return (ValueOf(c, nil, w, class, armorSta, hitBase, spellBase) or 0) * (bonus.u or 1)
+end
+-- Points that a (instead of b) gains or loses through set bonuses, and the sets that change:
+-- { { id, name, from, to, pieces, points, hint } } (from: pieces with b, to: with a; hint: a bonus without points
+-- comes or goes). gear: list of links (default: what you wear).
+function ns.GearSetGain(a, b, w, class, gear, armorSta, hitBase, spellBase)
+  if not ns.GEAR_SETS or not (AnySet(a) or AnySet(b)) then return 0, nil end
+  if not w then w, class = ns.GearWeights() end
+  if not w then return 0, nil end
+  local drop = {}
+  for _, link in ipairs(Links(b)) do drop[link] = true end
+  local base = {}
+  if gear then
+    for _, link in ipairs(gear) do if not drop[link] then base[#base + 1] = link end end
+  else
+    for link in pairs(Worn()) do if not drop[link] then base[#base + 1] = link end end
+  end
+  local sideA, sideB = {}, {}
+  for i, link in ipairs(base) do sideA[i], sideB[i] = link, link end
+  for _, link in ipairs(Links(a)) do sideA[#sideA + 1] = link end
+  for _, link in ipairs(Links(b)) do sideB[#sideB + 1] = link end
+  local na, nb = Count(sideA), Count(sideB)
+  local ids = {}
+  for id in pairs(na) do ids[id] = true end
+  for id in pairs(nb) do ids[id] = true end
+  armorSta = armorSta or ns.GearArmorStamina()
+  local total, changes = 0, nil
+  for id in pairs(ids) do
+    local to, from = na[id] or 0, nb[id] or 0
+    if to ~= from then
+      local s = ns.GEAR_SETS[id]
+      local points, hint, lo, hi = 0, false, math.min(to, from), math.max(to, from)
+      for _, bonus in ipairs(s) do
+        if bonus.t > lo and bonus.t <= hi then
+          local v = BonusValue(bonus, w, class, armorSta, hitBase, spellBase)
+          points = points + (to > from and v or -v)
+          if bonus.m then hint = true end
+        end
+      end
+      if points ~= 0 or hint then
+        total = total + points
+        changes = changes or {}
+        changes[#changes + 1] = { id = id, name = s.n, from = from, to = to, pieces = #(s.i or {}), points = points,
+          hint = hint }
+      end
+    end
+  end
+  if changes then table.sort(changes, function(x, y) return x.id < y.id end) end
+  return total, changes
+end
+
+-- (10.12.2026) gear: the links the set pieces are counted in (see above; default what you wear). Third return: the
+-- part of the gain from set bonuses.
+function ns.GearCompare(a, b, w, class, gear)
   if not w then w, class = ns.GearWeights() end
   if not w then return nil end
   local armorSta = ns.GearArmorStamina()
@@ -811,14 +922,15 @@ function ns.GearCompare(a, b, w, class)
   if not va then return nil end
   local vb, db, lb, wb = Side(b, w, class, armorSta, hitBase, spellBase)
   if not vb then return nil end
-  local gain = va - vb
+  local setGain = ns.GearSetGain(a, b, w, class, gear, armorSta, hitBase, spellBase)
+  local gain = va - vb + setGain
   if wa and wb and math.max(da, db) > 0 and math.abs(da - db) >= WAND_DPS_SHARE * math.max(da, db) then
-    return da > db and 1 or -1, gain
+    return da > db and 1 or -1, gain, setGain
   end
-  if math.abs(gain) >= 0.01 then return gain > 0 and 1 or -1, gain end
-  if math.abs(da - db) >= 0.01 then return da > db and 1 or -1, gain end
-  if la ~= lb then return la > lb and 1 or -1, gain end
-  return 0, gain
+  if math.abs(gain) >= 0.01 then return gain > 0 and 1 or -1, gain, setGain end
+  if math.abs(da - db) >= 0.01 then return da > db and 1 or -1, gain, setGain end
+  if la ~= lb then return la > lb and 1 or -1, gain, setGain end
+  return 0, gain, setGain
 end
 
 -- (26.11.2026) lines for diagnostics (Geardon's /gd diag through DonDataAPI 5 GearDiag): spec, damage, your hit as the
