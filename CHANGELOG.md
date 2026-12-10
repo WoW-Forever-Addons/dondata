@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.10
+
+- **Retribution Paladin and hit:** hit now also counts for the holy spells (Consecration, Judgements, Holy Wrath, Hammer of Wrath, Exorcism), which need spell hit up to 17 % against bosses. About 44 % of Retribution damage comes from them, so hit above the 8 % melee cap still has worth, and items like Arcanoweave Cloak rank higher than before.
+
 ## 1.9.9
 
 - **Protection Paladin gear values:** spell power now counts close to Stamina (it was worth less than Agility). Protection Paladins draw their threat from holy damage, so weapons with spell power rank above weapons with only Agility and Stamina in Geardon's and Questdon's comparisons.

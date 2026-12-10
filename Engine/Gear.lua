@@ -75,10 +75,10 @@ local SPEC_WEIGHTS = {
     [3] = { 1, 1.25, 2, 0, 0.25, ap = 0.467, hp5 = 2, def = 2.187, dodge = 16, parry = 16, block = 6.667, bv = 0.4, hit = 13.333, crit = 6.667, hps = 15 },
   },
   [2] = { -- Holy, Protection, Retribution
-    [0] = { 2, 0, 0.5, 0.5, 0.25, ap = 1, sd = 0.6, sd_holy = 0.6, mp5 = 1, critk = 1.1, hitk = 1.2, wsk = 0.4, cur = 1, agic = 20 },
+    [0] = { 2, 0, 0.5, 0.5, 0.25, ap = 1, sd = 0.6, sd_holy = 0.6, mp5 = 1, critk = 1.1, hitk = 1.2, wsk = 0.4, ssh = 0.44, cur = 1, agic = 20 },
     [1] = { 0, 0, 0.5, 2, 1, heal = 2.222, mp5 = 3.111, critk = 0.8, cur = 4 },
     [2] = { 0.5, 0.75, 2, 0.5, 0.25, sd = 1.6, sd_holy = 1.6, mp5 = 0.8, hp5 = 2, def = 2.827, dodge = 16, parry = 16, block = 6.667, bv = 0.4, hit = 10.667, shit = 5.333, hps = 15 },
-    [3] = { 2, 0, 0.5, 0.5, 0.25, ap = 1, sd = 0.6, sd_holy = 0.6, mp5 = 1, critk = 1.1, hitk = 1.2, wsk = 0.4, cur = 1, agic = 20 },
+    [3] = { 2, 0, 0.5, 0.5, 0.25, ap = 1, sd = 0.6, sd_holy = 0.6, mp5 = 1, critk = 1.1, hitk = 1.2, wsk = 0.4, ssh = 0.44, cur = 1, agic = 20 },
   },
   [3] = { -- Beast Mastery, Marksmanship, Survival
     [0] = { 0, 1.75, 0.5, 1, 0.25, rap = 0.912, mp5 = 1.095, critk = 1.2, hitk = 1.3, cur = 2, agic = 53 },
@@ -671,8 +671,8 @@ end
 
 -- Value of an item (link) for the player: total, then the parts stats (with AP and the secondary stats), armor, dps.
 -- nil while unknown (the item is not loaded yet, or the class is unknown). hitBase: your hit without this item (default:
--- your hit now, less the item's own when you wear it).
-function ns.GearValue(link, w, class, armorSta, hitBase)
+-- your hit now, less the item's own when you wear it). spellBase: the same for spell hit (melee specs with ssh only).
+function ns.GearValue(link, w, class, armorSta, hitBase, spellBase)
   if type(link) ~= "string" then return nil end
   if not w then w, class = ns.GearWeights() end
   if not w then return nil end
@@ -714,7 +714,17 @@ function ns.GearValue(link, w, class, armorSta, hitBase)
       local hit = eq.hit or 0
       local have = mine_ or (melee - (Worn()[link] and hit or 0))
       local room = math.max(0, softCap - have)
-      stats = stats + HitCounted(hit, have, cap, softCap) * hitP + (eq.crit or 0) * critP
+      -- (10.12.2026, Daniel: Arcanoweave Cloak, Retribution at 8.5 % melee hit) ssh: the share of the damage from
+      -- spells (Retribution's holy spells, Daniel's damage meter 44 %); hit counts for the rest against the melee cap
+      -- and for this share against the spell cap, from your spell hit (on Forever hit on items is mostly both)
+      local ssh = w.ssh or 0
+      stats = stats + HitCounted(hit, have, cap, softCap) * hitP * (1 - ssh) + (eq.crit or 0) * critP
+      if ssh > 0 then
+        local shit = eq.shit or 0
+        local _, spellNow = PlayerHit()
+        local sHave = spellBase or (spellNow - (Worn()[link] and shit or 0))
+        stats = stats + HitCounted(shit, sHave, spellCap, softSpell) * hitP * ssh
+      end
       -- weapon skill: wsk of 1 % hit per point, while there is room under the cap
       if room > 0 then stats = stats + (eq.wskill or 0) * (w.wskill or (w.wsk or 0) * hitP) end
       -- Agility's crit (the weights carry only its attack power)
@@ -743,9 +753,9 @@ function ns.GearValue(link, w, class, armorSta, hitBase)
 end
 
 -- hit of one side (a link or a list of links), in percent of the spec's kind
-local function SideHit(x, w)
+local function SideHit(x, w, key)
   if x == nil then return 0 end
-  local key = (w.cur == 3 or w.cur == 4) and "shit" or "hit"
+  key = key or (w.cur == 3 or w.cur == 4) and "shit" or "hit"
   local list = type(x) == "string" and { x } or x
   local h = 0
   for _, link in ipairs(list) do
@@ -757,17 +767,17 @@ end
 
 -- Sum over a side: a link, a list of links (a two-hand weapon against both hands), or nil (an empty slot: 0).
 -- Returns value, dps, ilvl, wand (the side is one wand), known.
-local function Side(x, w, class, armorSta, hitBase)
+local function Side(x, w, class, armorSta, hitBase, spellBase)
   if x == nil then return 0, 0, 0, false, true end
   if type(x) == "string" then
-    local v = ns.GearValue(x, w, class, armorSta, hitBase)
+    local v = ns.GearValue(x, w, class, armorSta, hitBase, spellBase)
     if not v then return nil end
     local c = Read(x)
     return v, c.dps, c.ilvl, c.wand, true
   end
   local v, d, l, n = 0, 0, 0, 0
   for _, link in ipairs(x) do
-    local a = ns.GearValue(link, w, class, armorSta, hitBase)
+    local a = ns.GearValue(link, w, class, armorSta, hitBase, spellBase)
     if not a then return nil end
     local c = Read(link)
     v, d, l, n = v + a, d + c.dps, l + c.ilvl, n + 1
@@ -784,17 +794,22 @@ function ns.GearCompare(a, b, w, class)
   if not w then w, class = ns.GearWeights() end
   if not w then return nil end
   local armorSta = ns.GearArmorStamina()
-  local hitBase
+  local hitBase, spellBase
   if w.cur ~= nil then
     local have = HitOfKind(w)
     -- b worn: its hit is part of yours; b not worn (a question about two bag items): yours as it is
     local worn = Worn()
     local bWorn = b ~= nil and (type(b) ~= "string" or worn[b]) and (type(b) == "string" or worn[b[1] or ""])
     hitBase = have - (bWorn and SideHit(b, w) or 0)
+    -- (10.12.2026) melee specs with a spell share: the same for spell hit
+    if (w.ssh or 0) > 0 then
+      local _, spellNow = PlayerHit()
+      spellBase = spellNow - (bWorn and SideHit(b, w, "shit") or 0)
+    end
   end
-  local va, da, la, wa = Side(a, w, class, armorSta, hitBase)
+  local va, da, la, wa = Side(a, w, class, armorSta, hitBase, spellBase)
   if not va then return nil end
-  local vb, db, lb, wb = Side(b, w, class, armorSta, hitBase)
+  local vb, db, lb, wb = Side(b, w, class, armorSta, hitBase, spellBase)
   if not vb then return nil end
   local gain = va - vb
   if wa and wb and math.max(da, db) > 0 and math.abs(da - db) >= WAND_DPS_SHARE * math.max(da, db) then
