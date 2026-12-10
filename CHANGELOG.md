@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.8
+
+- **Quests that are not on Forever:** classic quests that All The Things does not list for Forever now only show when a player has been offered, accepted or turned in them (or their Horde or Alliance twin). About 375 quests that nobody has ever met in play are gone, among them the Naxxramas quests at Light's Hope Chapel. If a quest giver does offer one, Questdon learns it and it comes back with the next data update.
+
 ## 1.9.7
 
 - **Craftsman's Writs:** Egan's writ in the Eastern Plaguelands pointed to the wrong spot (8.6, 20.0 instead of 11.4, 26.4); the turn-ins of all writs now come from the places players saw, and from All The Things as it writes them.
