@@ -491,10 +491,14 @@ local function WornDPS(slot)
   return c and c.dps or 0
 end
 -- your damage in the spec's currency (cur 1 AP, 2 ranged AP, 3 spell power, 4 healing), see the head of the file
+-- (10.12.2026, Daniel with Blackstone Ring: the second line "Retribution +28 %" while Protection was in use, -7 % with
+-- Retribution in use) kept per currency: before, the active tree's damage was kept and handed to every tree, so a tree
+-- whose hit and crit go by damage (Retribution) got the 1 of a tree with fixed numbers (Protection), and crit and hit
+-- counted almost nothing in the second line
 function ns.GearDamage(cur, level)
-  if cur == nil and mine.dmg then return mine.dmg end
   local w = ns.GearWeights()
   cur = cur or (w and w.cur) or 0
+  if level == nil and mine.dmg and mine.dmg[cur] then return mine.dmg[cur] end
   level = level or Level()
   local d = 0
   if cur == 1 then
@@ -511,7 +515,10 @@ function ns.GearDamage(cur, level)
     d = 10 * level + (ns.Num(Call(rawget(_G, "GetSpellBonusHealing"))) or 0)
   end
   d = math.max(d, 1)
-  if cur == ((w and w.cur) or 0) and level == Level() then mine.dmg = d end
+  if level == Level() then
+    mine.dmg = mine.dmg or {}
+    mine.dmg[cur] = d
+  end
   return d
 end
 -- (26.11.2026) talents with spell hit for one school only: the game's spell hit (GetSpellHitModifier) leaves them out,
@@ -615,7 +622,7 @@ end
 local function HitCrit(w, dmgCur)
   if (w.cur or 0) == 0 then return w.hitFix or w.hit or 0, w.critFix or w.crit or 0, w.shitFix or w.shit or 0 end
   local per = w.cur == 1 and w.ap or w.cur == 2 and w.rap or w.cur == 3 and w.sd or w.heal or 0
-  local d = (dmgCur or ns.GearDamage()) / 100 * per
+  local d = (dmgCur or ns.GearDamage(w.cur)) / 100 * per
   local hitP, critP = (w.hitk or 0) * d, (w.critk or 0) * d
   if w.cur == 3 or w.cur == 4 then
     return w.shitFix or hitP, w.scritFix or critP, 0

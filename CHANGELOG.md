@@ -1,5 +1,9 @@
 # Changes
 
+## 1.10.2
+
+- **Second weight set in the tooltip:** for a tree whose hit and crit depend on your damage (for example Retribution) while another tree is in use (for example Protection), hit and crit counted almost nothing, so items with crit looked much worse there. Each tree now uses its own damage, and the second line agrees with what you see when that tree is in use.
+
 ## 1.10.1
 
 - **Inns and flight masters on neighbouring maps:** a symbol near a zone border now also shows on the next zone's map when that map shows the spot. Nijel's Point's flight master and inn were only on the Stonetalon Mountains map, now they are on the Desolace map too.
