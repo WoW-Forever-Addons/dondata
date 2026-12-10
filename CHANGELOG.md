@@ -1,5 +1,9 @@
 # Changes
 
+## 1.10.1
+
+- **Inns and flight masters on neighbouring maps:** a symbol near a zone border now also shows on the next zone's map when that map shows the spot. Nijel's Point's flight master and inn were only on the Stonetalon Mountains map, now they are on the Desolace map too.
+
 ## 1.10.0
 
 - **Set bonuses in the gear comparison:** what an item adds to your sets or takes from them now counts in its value. The set data comes from the WoW Forever client: fixed bonuses (stats, spell power, defense, armor and more) count in full, a proc counts with an estimate of how often it is active (its chance, cooldown and duration), and procs when you are hit count for tank specs only. Bonuses that change spells or cooldowns give no points. For other addons: DonDataAPI 7 (GearCompare takes the gear to count sets in, GearSetChange names the sets that change).
