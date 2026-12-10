@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.11
+
+- **Retribution Paladin and spell power:** spell power now counts as much as Strength (it counted less than a third of it). Measured on a level 60 Retribution Paladin in Scholomance: Seal of Command, Consecration, Judgements, Holy Strike and Hammer of Wrath grow with spell power, so one point of spell power adds about as much damage as two points of attack power. Items like Arcanoweave Cloak now rank where the Retribution guides put them.
+
 ## 1.9.10
 
 - **Retribution Paladin and hit:** hit now also counts for the holy spells (Consecration, Judgements, Holy Wrath, Hammer of Wrath, Exorcism), which need spell hit up to 17 % against bosses. About 44 % of Retribution damage comes from them, so hit above the 8 % melee cap still has worth, and items like Arcanoweave Cloak rank higher than before.

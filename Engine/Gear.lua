@@ -75,10 +75,10 @@ local SPEC_WEIGHTS = {
     [3] = { 1, 1.25, 2, 0, 0.25, ap = 0.467, hp5 = 2, def = 2.187, dodge = 16, parry = 16, block = 6.667, bv = 0.4, hit = 13.333, crit = 6.667, hps = 15 },
   },
   [2] = { -- Holy, Protection, Retribution
-    [0] = { 2, 0, 0.5, 0.5, 0.25, ap = 1, sd = 0.6, sd_holy = 0.6, mp5 = 1, critk = 1.1, hitk = 1.2, wsk = 0.4, ssh = 0.44, cur = 1, agic = 20 },
+    [0] = { 2, 0, 0.5, 0.5, 0.25, ap = 1, sd = 2, sd_holy = 2, mp5 = 1, critk = 1.1, hitk = 1.2, wsk = 0.4, ssh = 0.44, cur = 1, agic = 20 },
     [1] = { 0, 0, 0.5, 2, 1, heal = 2.222, mp5 = 3.111, critk = 0.8, cur = 4 },
     [2] = { 0.5, 0.75, 2, 0.5, 0.25, sd = 1.6, sd_holy = 1.6, mp5 = 0.8, hp5 = 2, def = 2.827, dodge = 16, parry = 16, block = 6.667, bv = 0.4, hit = 10.667, shit = 5.333, hps = 15 },
-    [3] = { 2, 0, 0.5, 0.5, 0.25, ap = 1, sd = 0.6, sd_holy = 0.6, mp5 = 1, critk = 1.1, hitk = 1.2, wsk = 0.4, ssh = 0.44, cur = 1, agic = 20 },
+    [3] = { 2, 0, 0.5, 0.5, 0.25, ap = 1, sd = 2, sd_holy = 2, mp5 = 1, critk = 1.1, hitk = 1.2, wsk = 0.4, ssh = 0.44, cur = 1, agic = 20 },
   },
   [3] = { -- Beast Mastery, Marksmanship, Survival
     [0] = { 0, 1.75, 0.5, 1, 0.25, rap = 0.912, mp5 = 1.095, critk = 1.2, hitk = 1.3, cur = 2, agic = 53 },
