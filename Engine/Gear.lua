@@ -77,7 +77,7 @@ local SPEC_WEIGHTS = {
   [2] = { -- Holy, Protection, Retribution
     [0] = { 2, 0, 0.5, 0.5, 0.25, ap = 1, sd = 0.6, sd_holy = 0.6, mp5 = 1, critk = 1.1, hitk = 1.2, wsk = 0.4, cur = 1, agic = 20 },
     [1] = { 0, 0, 0.5, 2, 1, heal = 2.222, mp5 = 3.111, critk = 0.8, cur = 4 },
-    [2] = { 0.5, 0.75, 2, 0.5, 0.25, sd = 0.6, sd_holy = 0.6, mp5 = 0.8, hp5 = 2, def = 2.827, dodge = 16, parry = 16, block = 6.667, bv = 0.4, hit = 10.667, shit = 5.333, hps = 15 },
+    [2] = { 0.5, 0.75, 2, 0.5, 0.25, sd = 1.6, sd_holy = 1.6, mp5 = 0.8, hp5 = 2, def = 2.827, dodge = 16, parry = 16, block = 6.667, bv = 0.4, hit = 10.667, shit = 5.333, hps = 15 },
     [3] = { 2, 0, 0.5, 0.5, 0.25, ap = 1, sd = 0.6, sd_holy = 0.6, mp5 = 1, critk = 1.1, hitk = 1.2, wsk = 0.4, cur = 1, agic = 20 },
   },
   [3] = { -- Beast Mastery, Marksmanship, Survival

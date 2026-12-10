@@ -1,5 +1,9 @@
 # Changes
 
+## 1.9.9
+
+- **Protection Paladin gear values:** spell power now counts close to Stamina (it was worth less than Agility). Protection Paladins draw their threat from holy damage, so weapons with spell power rank above weapons with only Agility and Stamina in Geardon's and Questdon's comparisons.
+
 ## 1.9.8
 
 - **Quests that are not on Forever:** classic quests that All The Things does not list for Forever now only show when a player has been offered, accepted or turned in them (or their Horde or Alliance twin). About 375 quests that nobody has ever met in play are gone, among them the Naxxramas quests at Light's Hope Chapel. If a quest giver does offer one, Questdon learns it and it comes back with the next data update.
