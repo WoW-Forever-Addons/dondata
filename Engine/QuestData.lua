@@ -826,6 +826,32 @@ function ns.IsLowLevelQuest(questID, player, knownOnly)
   return false
 end
 
+-- (11.12.2026, CurseForge Miako: "display only the quests for specific level ranges, for example 1-12, then 12-20";
+-- Daniel chose a fixed range from/to) the option "levelRange" with "levelRangeMin"/"levelRangeMax": nil while it is
+-- off, else the two levels in order (a "from" above the "to" is swapped).
+function ns.LevelRange()
+  local d = ns.db
+  if not (d and d.levelRange) then return nil end
+  local lo, hi = tonumber(d.levelRangeMin) or 1, tonumber(d.levelRangeMax) or 60
+  if lo ~= lo then lo = 1 end
+  if hi ~= hi then hi = 60 end
+  lo, hi = math.floor(lo + 0.5), math.floor(hi + 0.5)
+  if lo > hi then lo, hi = hi, lo end
+  return lo, hi
+end
+-- One level rule for available quests: with a level range only the quests whose level lies in it (it replaces the low
+-- level rule, a level 18 character with 1 to 12 sees the quests of level 1 to 12); else low level quests only with
+-- "showLowLevel". The level as for low level quests (the game's first, else the data's); without one never hidden here
+-- (ns.NoLevelHidden decides those). Quests above your own level stay out by ns.CanTakeQuest.
+function ns.LevelHidden(questID, player)
+  local lo, hi = ns.LevelRange()
+  if lo then
+    local lv = KnownGameLevel(questID) or ns.QuestLevel(questID)
+    return lv and (lv < lo or lv > hi) and true or false
+  end
+  return not ns.db.showLowLevel and ns.IsLowLevelQuest(questID, player) and true or false
+end
+
 -- (1.24) A quest without a minimum level in the data that neither the client
 -- (its quest lines) nor a quest giver (offered it to this character, or to
 -- the account at or below this level) confirmed. Hidden on the map, the
@@ -854,7 +880,7 @@ function ns.ShowAsAvailable(questID, player)
   local client = ns.ClientAvailability and ns.ClientAvailability(questID) == true
     and not ns.IsQuestDone(questID) and not ns.InQuestLog(questID)
   if not client and not ns.CanTakeQuest(questID, player) then return false end
-  if not ns.db.showLowLevel and ns.IsLowLevelQuest(questID, player) then return false end
+  if ns.LevelHidden(questID, player) then return false end -- (11.12.2026) low level or outside the level range
   if ns.NoLevelHidden(questID, player) then return false end
   if HiddenRepeatable(questID) then return false end -- (1.3.5) nameplates follow the map
   return true
@@ -1121,8 +1147,9 @@ for _, e in ipairs({ "QUESTLINE_UPDATE", "QUEST_ACCEPTED", "QUEST_REMOVED", "QUE
 end
 -- (21.11.2026, Ruckler) the options as one number instead of eight tostrings joined per call: it goes up when one of
 -- them (or the settings table) differs from the last call
+-- (11.12.2026) and the level range
 local OPT_KEYS = { "showLowLevel", "confirmedOnly", "hideEventQuests", "showNoLevel", "lowLevelRange", "hideRepeatable",
-  "clientRepeatable", "nextConfirmedOnly" }
+  "clientRepeatable", "nextConfirmedOnly", "levelRange", "levelRangeMin", "levelRangeMax" }
 local optSeen, optDB, optKey = {}, nil, 0
 local function AvailOptions()
   local d = ns.db
@@ -1177,7 +1204,7 @@ function AvailableOnMap(mapID, pause)
     local listed = Listed(id)
     local entry
     if listed or ns.CanTakeQuest(id, player) then
-      if not ns.db.showLowLevel and ns.IsLowLevelQuest(id, player) then return end
+      if ns.LevelHidden(id, player) then return end
       if not listed and ns.NoLevelHidden(id, player) then return end
       entry = { confirmed = (listed or ns.OfferConfirmed(id, player.level)) and true or nil }
       -- (1.0) event quests only once confirmed; "confirmedOnly" for every quest
@@ -1212,7 +1239,7 @@ function AvailableOnMap(mapID, pause)
       local ok
       if Q[id] then
         -- known to ATT (maybe with another start map): use its rules
-        ok = not HiddenRepeatable(id) and (Listed(id) or ns.CanTakeQuest(id, player)) and (ns.db.showLowLevel or not ns.IsLowLevelQuest(id, player))
+        ok = not HiddenRepeatable(id) and (Listed(id) or ns.CanTakeQuest(id, player)) and not ns.LevelHidden(id, player)
           and (Listed(id) or not ns.NoLevelHidden(id, player))
           and (Listed(id) or ns.OfferConfirmed(id, player.level) or not ns.db.confirmedOnly) and not EventHidden(id, Listed(id))
       else

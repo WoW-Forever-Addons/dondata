@@ -1,5 +1,9 @@
 # Changes
 
+## 1.10.3
+
+- **Level range for available quests:** the rule behind Questdon's new switch "Only quests of a level range": while it is on, only quests whose level lies between "From level" and "To level" count as available, and it replaces the rule for low level quests.
+
 ## 1.10.2
 
 - **Second weight set in the tooltip:** for a tree whose hit and crit depend on your damage (for example Retribution) while another tree is in use (for example Protection), hit and crit counted almost nothing, so items with crit looked much worse there. Each tree now uses its own damage, and the second line agrees with what you see when that tree is in use.

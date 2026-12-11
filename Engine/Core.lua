@@ -134,6 +134,10 @@ ns.defaults = {
   -- 1.22
   nameplateIcons = true, -- pins above the nameplates of quest mobs (1.3.6: no more ! and ? over NPCs)
   lowLevelRange = 10,    -- a quest is low level this many levels below yours (was fixed)
+  -- (11.12.2026, CurseForge Miako) only the quests of a fixed level range (QuestData.lua ns.LevelHidden), off by default
+  levelRange = false,
+  levelRangeMin = 1,
+  levelRangeMax = 60,
   -- 1.24: quests without a level in the data on the map/minimap/nameplates/panel
   -- even when neither the client nor a quest giver confirmed them (replaces
   -- "noLevelIsLow", see the migration in ADDON_LOADED)
