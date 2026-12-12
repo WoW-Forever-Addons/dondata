@@ -24,7 +24,7 @@ ns.WALKS = {
 [1742]={[1420]={"g9eag9eag8e8g7e1g7dug9dsgcdpgddpggdpgidpgkdqgmdqgndqgodpgpdngqdkgrdigrdhgrddgqdagpd7gnd5gmd4gkd3gid1ghd0gfd3ged4gcd7gad9g8dag5dcg4ddg2deg1dhg0dkfzdkfydmfxdnfydpg0dpg2drg3dtg5dtg7dug7dwg7e0g7e5g8e8"}}, -- Deathguard Bartholomew
 [2039]={[1438]={"asm5asm4asm3asm4asm6atm7avm8awm9awm9aumaatmbasmdarmbasmaatm7"}}, -- Ursal the Mauler
 [2198]={[1453]={"fnkmfekzfil7exlwf7mif8mrf6n9f0nkewnqemnwe8o2e1nndtnjdjnid5o6csogciodcao7c7ntc7njc9msc9mjcambcmlxcxlncwlbcnkockk8cajpcnj9d1isdaiedahudihhdth4djgie5fre9fmexfbfcg1ftfifeeqffe9fre0g3eegsdkgjd0gtcoh5cchgczhpdihze1ige7itdxitdxj3dnjdddjrcxk1d9k4dojve2jgeojxfmk6fbkgfaksfql6gel6gqkxh2knhgk8h6jygrjdhfj7h9izhkili1idhthtili5j7hjjzh1kkgsk3gpjxgek4g0ke"}}, -- Crier Goodman (seen 4)
-[2417]={[1416]={"9sf29xey9zf2a3fba7f8a3exafeoaneoaueaaxe6axe0b2dkb5d4bdcvb6ctb5d9awe7aredalenafeoa3ex9zen9veq9yex9sf29tf49wf4"}}, -- Grel'borg the Miser (seen 2)
+[2417]={[1416]={"9sf29xey9zf2a3fba7f8a3exafeoaneoaueaaxe6axe0b2dkb5d4bdcvb6ctb5d9awe7aredalenafeoa3ex9zen9veq9yex9sf29tf49wf4"}}, -- Grel'borg the Miser (seen 3)
 [2449]={[1424]={"91b291ax91ax92an92ah93aa93a5929y929y93a493aa92ak92aq91au92b294b195b19cau9har9har9qar9uar9zata2awa4aya2aw9yat9uar9qar9kar9far9cav97az93b4"}}, -- Citizen Wilkes
 [2451]={[1424]={"9zcya0cva0csa0cn9zck9wcg9vcf9sck9qco9ncr9lcu9icy9hd19hd39jd39md79od79rd99td79wd69yd2a0cz"}}, -- Farmer Kalaba
 [2452]={[1416]={"8qec8ve88ve08vds8vdp8sdl8ndn8fdr8cdx88e685ef85ef81eq7wfa7zfj81fq83fw82g882gf81gn81gv81h686he89hl8eht8fhx8ji28dhy8dhr8bho86hk84h983gz82gq82gj82g982fw80fq7zfl7xf97zey84et87el8bej8kef8neh"}}, -- Skhowl
@@ -78,7 +78,7 @@ ns.WALKS = {
 [5934]={[1445]={"11p014oz17ow1aot1cox1dp31cp71ap917p711p00yp00yp00uoy0sov0rop0qon0ros0toy0xp0"}}, -- Heartrazor
 [6170]={[1431]={"kjlgklliknlmkmltkllxklm1kmlykmltknlnkmli"}}, -- Gutspill (seen 4)
 [6175]={[1455]={"6hh764fb62ee62ee66g56hh76hh773iu7sk58wlp90lu90luadmtaun3bxndbxndaun29kmb8rlp7mjs6mhr6hh7"}}, -- John Turner (seen 11)
-[6176]={[1416]={"mdilm9ikm2iim0i9m1hwm3hfm8hdmchim8hdm3hfm1hwm0i9m2iim9ik"}}, -- Bath'rah the Windwatcher
+[6176]={[1416]={"mdilm9ikm2iim0i9m1hwm3hfm8hdmchim8hdm3hfm1hwm0i9m2iim9ik"}}, -- Bath'rah the Windwatcher (seen 2)
 [6182]={[1436]={"bmorblopbjolbjopbjopbgosbgosbfoobiomblonboonbtolbtolbvojbwokbtolbtolbooo"}}, -- Daphne Stilwell (seen 2)
 [6494]={[1413]={"h5c8h3cah3cah7cch9cdhacgh9cihbcdhdcahec8hgc8hhc8hjcbhlcahmcbhncdhpcchscahtc9hvc8hxc8hwc8hucchrchhqcnhpcrhocshpcnhqcihpcdhncdhmcchmcahlcahkcahjcbhicahic9hhc8hfc8hdc8hac8h8c7"}}, -- Tazan (seen 1)
 [6497]={[1421]={"dt8ydu97dw9fdz9ke39re69xe7a4e6a7dxafdtaidnandhasdaazd8b2d2b9d7b4d9b0dgatdlaodrakdvage5a9e7a6e7a0e49ue09mdx9hdu99dt91dt8rdt8hdt89dt7zdu7sdw7hdz78e56wea6mee6cei64eo5ueu5lew5ef154f64tfa4jfg48fk42fo3ufv3mg13hg93cgf39gp37gy33h92xhi2rhq2lhy2gi62aie22im1rit1fiz10j20pj40dj602j800ja00jc00je00jh00ji00jm00jp00ju00ju00jx00k600kd00kl00kt00l100l900ld00lh00lo00ls00lt00lq00ln00li00lf00lb00l800l600l600l600l600l600l700la00ld00lh00lm00lp00ls00lt00lq00lj00lf00lb00l300kv00kn00kf00k700jz00jr00jn00jj00jh00je00jc00ja00j800j700j50cj30nj00xiv1cin1pif20i729i02fhs2khj2qhb2wh032gr36gh39gb3bg33gfx3kfq3sfl40fh46fb4hf74qf152ex5cev5iep5sek62ef69eb6je66te075dx7edv7pdu7wdt87dt8edt8o"}}, -- Astor Hadren
@@ -86,7 +86,7 @@ ns.WALKS = {
 [7051]={[1436]={"jbkkjbkhjakmjbkpjcksjdkwjhl0jml2jql1jtkxjukvjxkpjykjjxkcjxkfjykmjwksjvkvjrl0jol2jkl1jfkzjdkvjbkrjakojbkk"}}, -- Malformed Defias Drone
 [7149]={[1448]={"ef6vej6rep6oer6heq66eq5zep5meo5fej5bee59ea58e45be255dz52dv50dr52do57dm5cdj5jdk5rdl5zdi63de68da6ad56dd16icy6pcz6wd172d374d778d97bdb7hdc7ndg7vdh82di88dn88dr84dn88di88dh82dg7vdc7ndb7hd97bd778d374d172cz6wcy6pd16id56dda6ade68di63dl5zdk5rdj5jdm5cdo57dr52dv50dz52e255e45bea58ee59ej5beo5fep5meq5zeq66er6hep6oej6ref6vec6x"}}, -- Withered Protector (seen 1)
 [7318]={[1438]={"ckg8cig3clg0cog0cog8"}}, -- Rageclaw
-[7363]={[1419]={"efa0ega0ed9zec9yed9veg9seh9pej9kel9eem99eo9cer9fet9gev9oew9uexa2ev9yev9yeua3era1ek9weg9w"}}, -- Kum'isha the Collector
+[7363]={[1419]={"efa0ega0ed9zec9yed9veg9seh9pej9kel9eem99eo9cer9fet9gev9oew9uexa2ev9yev9yeua3era1ek9weg9w"}}, -- Kum'isha the Collector (seen 1)
 [7777]={[1444]={"l3c3l4c3l6c2l7c2l8c1l9c0l9c0lac0lbc0lcc1ldc0lcc1lbc1lac0l9bzl8bxl7bwl6bvl6bwl7bxl8bzl8c0l7c1l5c3l4c3l3c4l2c4l1c4kzc4kyc5kwc5kuc5ksc6krc6kpc6kpc5kpc7kqc7kqc7kuc6kxc5kzc5kzc4l0c4l1c4"}}, -- Rok Orhan
 [7846]={[1419]={"e8dxdxe6dheddde0cydjcycscyclcycecybucyb8d7awdfandlaje0afejaaena7eqa5ewa1f49wf79ufa9hfa9cfl8zfl8jfi8bfc7wf27oeq7oeh78e66we36ndy6ldo6fdh6bdc67d860d75yd55vd45sd25ocy5gcq5kcq5qcu63cr68cn6gck6rcf74cf7mcf82cc8ccc8kcc8scg9bcm9mcx9rdb9ydjacdoaldqandzapeaaremb5eub6eyb6f1baf4befabbfgb8fnbefobmfqbvfubyg1c4g5cbg5chg3cig0ckfxcmftcpfqcrfcd0f5daf0dgetdmeldw"}}, -- Teremus the Devourer
 [7847]={[1446]={"h6amh8amh9amhbakhcaihdaghfaehhafhjafhkafhmaghlaehlachla9hla6hka3hka3hk9xhk9xhk9thj9ohj9ohk9lhl9hhn9ahn97hn92ho8who8whn90hm94hj95hg94hg94he98hd9chb9fh99jh79mh79mh59qh59uh39wgy9zgxa0gva4gua7gsa9goaagnabgmahgmahgiaoggaqgdaugdaxgeazgeb2geb6gfb8ggbcgibfgibhgkbjgnbhgpbdgsb8gsb8gwb1gyaygyayh1ath4am"}}, -- Caliph Scorpidsting (seen 3)

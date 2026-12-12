@@ -1,5 +1,10 @@
 # Changes
 
+## 1.11.0
+
+- **Town symbols:** vendors and trainers for Questdon's new switch (repair, food and drink, reagents, ammunition, stable masters, class and profession trainers), taken from Finddon's NPC list.
+- **Data update:** quests, spawns, rares, paths and walks with our players' latest recordings (3,790 new facts) and All The Things of 12 December, ForeverDB 0.90.1.
+
 ## 1.10.3
 
 - **Level range for available quests:** the rule behind Questdon's new switch "Only quests of a level range": while it is on, only quests whose level lies between "From level" and "To level" count as available, and it replaces the rule for low level quests.
