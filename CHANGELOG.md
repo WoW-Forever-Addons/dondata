@@ -1,5 +1,9 @@
 # Changes
 
+## 1.11.1
+
+- **Transmog:** the transmogrifiers of Stormwind, Orgrimmar and Dalaran as town symbols for Questdon, Spellweaver Thaldris with the real name and title.
+
 ## 1.11.0
 
 - **Town symbols:** vendors and trainers for Questdon's new switch (repair, food and drink, reagents, ammunition, stable masters, class and profession trainers), taken from Finddon's NPC list.
