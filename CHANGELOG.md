@@ -1,5 +1,10 @@
 # Changes
 
+## 1.11.2
+
+- **Data update:** quests, objectives, spawns and texts from All The Things of 15 December, game build 71427 and our players' latest recordings (nearly 4,000 new facts).
+- **Cleaner objectives:** creatures that only drop an item of another quest no longer show as targets of a quest (for example Harvest Watchers for Goretusk Liver Pie, Princess for Pie for Billy).
+
 ## 1.11.1
 
 - **Transmog:** the transmogrifiers of Stormwind, Orgrimmar and Dalaran as town symbols for Questdon, Spellweaver Thaldris with the real name and title.

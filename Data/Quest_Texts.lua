@@ -1046,6 +1046,8 @@ n10837=High Executor Derrington
 n10838=Commander Ashlam Valorfist
 n10839=Argent Officer Garush
 n10840=Argent Officer Pureheart
+n10856=Argent Quartermaster Hasana
+n10857=Argent Quartermaster Lightspark
 n10918=Lorax
 n10920=Kelek Skykeeper
 n10921=Taronn Redfeather
@@ -4320,7 +4322,9 @@ ns.QUEST_TEXTS.enUS = {
 [5501]={o="Bring 10 Kodo Bones from the Kodo Graveyard to Bibbly F'utzbuckle at Kormek's Hut.",r={"Kodo Bone (10)"},s="Bibbly F'utzbuckle",e="Bibbly F'utzbuckle"},
 [5502]={o="Return your ward to the Orgrimmar orphanage by handing in the Orcish Orphan Whistle to Orphan Matron Battlewail in the Valley of Honor.",r={"Orcish Orphan Whistle (1)"},s="Orcish Orphan",e="Orphan Matron Battlewail"},
 [5503]={s="Duke Nicholas Zverenhoff",e="Duke Nicholas Zverenhoff"},
+[5504]={o="Bring 10 Argent Dawn Valor Tokens to Quartermaster Hasana at the Bulwark, Western Plaguelands.",r={"Argent Dawn Valor Token (10)"},s="Argent Quartermaster Hasana",e="Argent Quartermaster Hasana"},
 [5505]={s="Alchemist Arbington",e="Alchemist Arbington"},
+[5507]={o="Bring 10 Argent Dawn Valor Tokens to Quartermaster Lightspark at Chillwind Camp, Western Plaguelands.",r={"Argent Dawn Valor Token (10)"},s="Argent Quartermaster Lightspark",e="Argent Quartermaster Lightspark"},
 [5508]={r={"Corruptor's Scourgestone (1)"},s="Duke Nicholas Zverenhoff",e="Duke Nicholas Zverenhoff"},
 [5509]={r={"Invader's Scourgestone (10)"},s="Duke Nicholas Zverenhoff",e="Duke Nicholas Zverenhoff"},
 [5510]={r={"Minion's Scourgestone (20)"},s="Duke Nicholas Zverenhoff",e="Duke Nicholas Zverenhoff"},
@@ -4668,6 +4672,8 @@ ns.QUEST_TEXTS.enUS = {
 [6964]={o="Speak with Sagorne Creststrider in the Valley of Wisdom of Orgrimmar about the Feast of Winter Veil.",s="Furmund",e="Sagorne Creststrider"},
 [6981]={o="Travel to Ratchet to find someone that can tell you more about the glowing shard. Then, deliver the shard as you are directed.",r={"Glowing Shard (1)"},e="Falla Sagewind"},
 [6982]={o="Bring 10 Coldtooth Supplies to the Alliance Quartermaster in Dun Baldar.",r={"Coldtooth Supplies (10)"},s="Stormpike Quartermaster",e="Stormpike Quartermaster"},
+[6983]={o="Locate and return the Stolen Treats to Kaymard Copperpinch in Orgrimmar. It was last thought to be in the possession of the Abominable Greench, found somewhere in the snowy regions of the Alterac Mountains.",r={"Stolen Treats (1)"},s="Strange Snowman",e="Kaymard Copperpinch"},
+[6984]={o="Speak with Great-father Winter in Orgrimmar.",s="Kaymard Copperpinch",e="Great-father Winter"},
 [6985]={o="Bring 10 Irondeep Supplies to the Horde Quartermaster in Frostwolf Keep.",r={"Irondeep Supplies (10)"},s="Frostwolf Quartermaster",e="Frostwolf Quartermaster"},
 [7001]={o="Locate a Frostwolf in Alterac Valley. Use the Frostwolf Muzzle when you are near the Frostwolf to 'tame' the beast. Once tamed, the Frostwolf will follow you back to the Frostwolf Stable Master. Speak with the Frostwolf Stable Master to earn credit for the capture.",s="Frostwolf Stable Master",e="Frostwolf Stable Master"},
 [7002]={o="null",r={"Alterac Ram Hide (1)"},s="Frostwolf Wolf Rider Commander",e="Frostwolf Wolf Rider Commander"},
@@ -4676,13 +4682,16 @@ ns.QUEST_TEXTS.enUS = {
 [7022]={o="Speak with Greatfather Winter; he is located near the Smokywood Pastures vendor area in Ironforge.",s="Nardstrum Copperpinch",e="Greatfather Winter"},
 [7023]={o="Speak with Greatfather Winter; he is located near the Smokywood Pastures vendor area in Ironforge.",s="Nardstrum Copperpinch",e="Greatfather Winter"},
 [7024]={o="Speak with Greatfather Winter; he is located near the Smokywood Pastures vendor area in Orgrimmar.",s="Nardstrum Copperpinch",e="Greatfather Winter"},
+[7025]={o="Bring 5 Gingerbread Cookies and an Ice Cold Milk to Greatfather Winter in Ironforge.",r={"Gingerbread Cookie (5)","Ice Cold Milk (1)"},s="Greatfather Winter",e="Greatfather Winter"},
 [7026]={o="null",r={"Frostwolf Hide (1)"},s="Stormpike Ram Rider Commander",e="Stormpike Ram Rider Commander"},
 [7027]={o="Locate an Alterac Ram in Alterac Valley. Use the Stormpike Training Collar when you are near the Alterac Ram to 'tame' the beast. Once tamed, the Alterac Ram will follow you back to the Stable Master. Speak with the Stable Master to earn credit for the capture.",s="Stormpike Stable Master",e="Stormpike Stable Master"},
 [7028]={o="Collect 25 Theradric Crystal Carvings for Willow in Desolace.",r={"Theradric Crystal Carving (15)"},s="Willow",e="Willow"},
 [7029]={o="Fill the Coated Cerulean Vial at the orange crystal pool in Maraudon. Use the Filled Cerulean Vial on the Vylestem Vines to force the corrupted Noxxious Scion to emerge. Heal 8 plants by killing these Noxxious Scion, then return to Vark Battlescar in Shadowprey Village.",r={"Vylestem Vines healed (8)","Filled Cerulean Vial (1)"},s="Vark Battlescar",e="Vark Battlescar"},
 [7041]={o="Fill the Coated Cerulean Vial at the orange crystal pool in Maraudon. Use the Filled Cerulean Vial on the Vylestem Vines to force the corrupted Noxxious Scion to emerge. Heal 8 plants by killing these Noxxious Scion, then return to Talendria in Nijel's Point.",r={"Vylestem Vines healed (8)","Filled Cerulean Vial (1)"},s="Talendria",e="Talendria"},
 [7042]={o="Locate the Smokywood Pastures investigator that has gone missing in the snowy regions of the Alterac Mountains.",s="Wulmort Jinglepocket",e="The Abominable Greench"},
+[7043]={o="Locate and return the Stolen Treats to Wulmort Jinglepocket in Ironforge. It was last thought to be in the possession of the Abominable Greench, found somewhere in the snowy regions of the Alterac Mountains.",r={"Stolen Treats (1)"},s="Strange Snowman",e="Wulmort Jinglepocket"},
 [7044]={o="Recover the two parts of the Scepter of Celebras: the Celebrian Rod and the Celebrian Diamond. Find a way to speak with Celebras.",r={"Celebrian Diamond (1)","Celebrian Rod (1)"},s="Cavindra",e="Celebras the Redeemed"},
+[7045]={o="Speak with Greatfather Winter in Ironforge.",s="Wulmort Jinglepocket",e="Greatfather Winter"},
 [7046]={o="Assist Celebras the Redeemed while he creates the Scepter of Celebras. Speak with him when the ritual is complete.",s="Celebras the Redeemed",e="Celebras the Redeemed"},
 [7061]={o="Feel free to read the book, \"The Feast of Winter Veil\", to learn more about the holiday. When you are finished with the book, deliver it to Cairne Bloodhoof in Thunder Bluff.",r={"The Feast of Winter Veil (1)"},s="Sagorne Creststrider",e="Cairne Bloodhoof"},
 [7062]={o="Speak with Historian Karnik at the Explorer's League in Ironforge about the Feast of Winter Veil.",s="Goli Krumn",e="Historian Karnik"},
