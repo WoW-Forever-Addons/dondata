@@ -16,7 +16,7 @@ ns.WALKS = {
 [738]={[1434]={"ak0yak0yak10am11an12an14al17al19am1cao1daq1eas1eau1fav1gax1nax1sax1wax1zaz24b228b32bb52db72cb72cb72cb42bb025ax20ax1tax1max1has1far1eap1eao1ean1ean1dam1cal1aal19al17al15al14al12ak11ak0zak0y"}}, -- Private Thorsen (seen 1)
 [840]={[1431]={"k49hke91kc93k39qk2ack6aokib0knb8kpbhkscbkqblklb4khayk5ank2adk09xk09xjz9x"}}, -- Watcher Backus (seen 3)
 [1137]={[1426]={"aud7avd7azd6b2d6b4d5b6d3b7d0b8cxb9cubacsbccqbdcpbecnbdcqbbcsbbcsbacub9cyb9d1b8d4b7d7b7d9b7dcb6dcb5deb3dgb0dhaydjavdkaudlasdkardhardeasdbatd9","bqdqbsdqbudrbudubudxbudzbwdybxdxbydxc0dwc1duc2dsc2dpc3dmc2dlc1dkc0djbzdkbzdmbydnbwdobvdobudnbudmbtdkbsdlbsdlbsdnbsdpbrdq"}}, -- Edan the Howler
-[1271]={[1426]={"amf0aiexadetabesacepaceladefafecaie8ake4aheaaeedadeiademaeepafeuagevaiexakeyapf1aqf2apf2apf1apf2"}}, -- Old Icebeard (seen 1)
+[1271]={[1426]={"amf0aiexadetabesacepaceladefafecaie8ake4aheaaeedadeiademaeepafeuagevaiexakeyapf1aqf2apf2apf1apf2"}}, -- Old Icebeard (seen 2)
 [1340]={[1432]={"9ida9cdj98do95dr93dt96dr99dn9edh9id99nd49rd29wcza1cwa5cua8cuaccsadcpadclaecdadc2aabta7boabbvacc0adc6aecdaecjaecnaccraacua5cva1cv9ycx9vd09rd19ld5"}}, -- Mountaineer Kadrell (seen 2)
 [1388]={[1426]={"hecthccwhbczhad3h9d5hcdghbdlhcdehad8had6h7d4h4d3h9d3had1hccwhdcuhfcs"}}, -- Vagash (seen 1)
 [1721]={[1453]={"l9hpl2hqkwhikjhdkbh9jsggjlg3jsfrk4fdk9fakdffkhfbkkfgkqfmkuftkzg2l3g7l5gfl8gll7gqlagtl4gvl1hbl2hh"}}, -- Nikova Raskol (seen 4)

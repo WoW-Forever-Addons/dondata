@@ -1,5 +1,10 @@
 # Changes
 
+## 1.11.3
+
+- **Data update:** quests, objectives, spawns and texts from All The Things of 19 December, ForeverDB 0.91.2, game build 71542 and our players' latest recordings (about 2,200 new facts).
+- **Shimmer Stout:** offered after The Perfect Stout again. Rejold's New Brew leads to it but is no longer required.
+
 ## 1.11.2
 
 - **Data update:** quests, objectives, spawns and texts from All The Things of 15 December, game build 71427 and our players' latest recordings (nearly 4,000 new facts).
