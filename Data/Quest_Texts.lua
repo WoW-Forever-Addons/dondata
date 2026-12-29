@@ -204,6 +204,7 @@ n1442=Helgrum the Swift
 n1443=Fel'zerul
 n1444=Brother Kristoff
 n1449=Witch Doctor Unbagwa
+n1460=Unger Statforth
 n1466=Gretta Finespindle
 n1470=Ghak Healtouch
 n1480=Caitlin Grassman
@@ -750,6 +751,7 @@ n5939=Vira Younghoof
 n5941=Lau'Tiki
 n5943=Rawrk
 n5955=Tooga
+n5994=Zayus
 n6015=Torta
 n6018=Ur'kyo
 n6019=Hornizz Brimbuzzle
@@ -782,6 +784,7 @@ n6244=Takar the Seer
 n6247=Doan Karhan
 n6251=Strahad Farsan
 n6266=Menara Voidrender
+n6272=Innkeeper Janene
 n6286=Zarrin
 n6287=Radnaal Maneweaver
 n6289=Rand Rhobart
@@ -816,8 +819,10 @@ n6746=Innkeeper Pala
 n6747=Innkeeper Kauth
 n6766=Ravenholdt Guard
 n6768=Lord Jorach Ravenholdt
+n6777=Zan Shivsproket
 n6784=Calvin Montague
 n6786=Ukor
+n6791=Innkeeper Wiley
 n6806=Tannok Frosthammer
 n6826=Talvash del Kissel
 n6868=Jarkal Mossmeld
@@ -853,6 +858,7 @@ n7623=Dispatch Commander Ruag
 n7643=Bengor
 n7683=Alessandro Luca
 n7724=Senior Surveyor Fizzledowser
+n7729=Spirit of Kirith
 n7740=Gracina Spiritmight
 n7750=Corporal Thund Splithoof
 n7763=Curgle Cranklehop
@@ -1093,6 +1099,7 @@ n11146=Ironus Coldsteel
 n11177=Okothos Ironrager
 n11178=Borgosh Corebender
 n11183=Blixxrak
+n11185=Xizzer Fizzbolt
 n11188=Evie Whirlbrew
 n11191=Lilith the Lithe
 n11192=Kilram
@@ -1224,6 +1231,7 @@ n14567=Derotain Mudsipper
 n14624=Master Smith Burninate
 n14626=Taskmaster Scrange
 n14627=Hansel Heavyhands
+n14628=Evonice Sootsmoker
 n14634=Lookout Captain Lolo Longstriker
 n14637=Zorbin Fandazzle
 n14722=Clavicus Knavingham
@@ -1368,6 +1376,7 @@ n41861=Fayran Elthas
 n205729=Boarton Shadetotem
 n211022=Owen Thadd
 n211033=Garion Wendell
+n214954=Rix Xizzix
 n215643=Tokal
 n216289=Orokai
 n217300=Skonk
@@ -1382,6 +1391,7 @@ n228216=Nami
 n230317=Mokvar
 n230319=Deliana
 n235903=Ekkal
+n236573=Gatekeeper Rageroar
 n239822=Commander Truesong
 n239831=Saria Fairmoon
 n240482=Berdun Cliffbrew
@@ -1416,6 +1426,7 @@ n249235=Kaylaena Springwhisper
 n249363=Yala Windwatcher
 n249549=Fenwick Togglespring
 n249713=Odd Child
+n249853=Lorekeeper Nok
 n249968=Hnaz Blunderflame
 n250686=Tabitha Heartweaver
 n251001=Deathguard Kristof
@@ -1523,7 +1534,10 @@ n257250=Marshal Ryan
 n257296=Muggol Breezebeard
 n257304=Alyce
 n257315=Ash'alari
+n257316=Cowardly Peon
 n257317=Grembly
+n257322=Murache
+n257425=Ziv'al
 n257446=Teo Hammerstorm
 n257551=Valreaa Valewind
 n257554=Halaan Hawk-Eye
@@ -1549,6 +1563,7 @@ n259023=Veyric Thunderhame
 n259049=Robbie Holmsby
 n259051=Watcher Fredericks
 n259057=Dunston Willis
+n259084=Denaaris Stargale
 n259118=Muln Earthfury
 n259119=Alaana Stormwalker
 n259158=Fuzzle
@@ -1608,6 +1623,7 @@ n264795=Marn Euhorn
 n264936=Earthseer Farsen
 n264943=Afadra Dunwall
 n265003=Thom Filch
+n265375=Veteran of the Third War
 n265586=Thylaen
 n265756=Genn Fairweather
 n265809=Brakk
@@ -1622,6 +1638,7 @@ n266524=Lieutenant Connar
 n266593=Sergeant Danneth
 n266803=Quintus Wainworth
 n266847=Anastasia Miller
+n266861=Nelanna Keeneye
 n266881=Pa'zula
 n266940=Turroc
 n267008=Leonid Barthalomew the Revered
@@ -1635,9 +1652,12 @@ n267158=Jereman
 n267214=Va'xug Firefure
 n267309=Bainham
 n267310=Gur'ak
+n267525=Wizzik Dustfizz
 n268425=Ranath Nightstride
 n268557=Olana Brighthoof
 n268568=Roy Lewells
+n268592=Olariaan Swiftburn
+n268606=Thera Duskwhisper
 n268682=Migi
 n268684=Thra
 n268705=Aka'rai
@@ -1667,10 +1687,10 @@ n272054=Avatar of Saeyleenan
 n272526=Glix Xizzix
 n272633=Nuara Tremorhoof
 n273017=Fendaal Windstone
-n275276=Nizook Boof
 n275657=Heglan Shadeeye
 n275683=Sentinel Eralya Leafshadow
 n275789=Malah Longwind
+n276110=Knight of Mourning
 n277182=Ahab Wheathoof
 n278088=Abigail Lawson
 q172=Orcish Orphan
@@ -1691,7 +1711,6 @@ q1800=Orcish Orphan
 q2200=Remains of a Paladin
 q2284=Remains of a Paladin
 q2398=Baelog
-q2721=Spirit of Kirith
 q3523=Belnistrasz
 q3525=Belnistrasz
 q3981=Commander Gor'shak
@@ -1781,6 +1800,7 @@ q7635=Stoma the Ancient
 q7636=Vartrus the Ancient
 q7643=Ancient Equine Spirit
 q7647=Darkreaver's Fallen Charger
+q7651=Lorekeeper Lydros
 q7703=Captain Kromcrush
 q8619=Elder Morndeep
 q8635=Elder Splitrock
@@ -1795,12 +1815,14 @@ q8949=Falrin Treeshaper
 q8950=Falrin Treeshaper
 q8995=Spirit of Lord Valthalak
 q91794=Kal'tinzan
+q92102=Veteran of the Third War
 q92446=Zet'gan
 q92592=Zet'gan
 q92609=Zet'gan
 q93786=Krom'rosh
 q93787=Krom'rosh
 q93788=Kreza Darkthorn
+q93971=Krom'rosh
 q93976=Friz Frazzlespark
 q94480=Gorg
 q94481=Gorg
@@ -3225,7 +3247,7 @@ ns.QUEST_TEXTS.enUS = {
 [1646]={o="Speak to Tiza Battleforge in Ironforge.",e="Tiza Battleforge"},
 [1647]={o="Search the outer ring of Ironforge for John Turner.",s="Tiza Battleforge",e="John Turner"},
 [1648]={o="Bring 10 Linen Cloth to John Turner in Ironforge.",r={"Linen Cloth (10)"},s="John Turner",e="John Turner"},
-[1649]={o="Speak to Duthorian Rall in Stormwind.",e="Duthorian Rall"},
+[1649]={o="Speak to Duthorian Rall in Stormwind.",s="Duthorian Rall",e="Duthorian Rall"},
 [1650]={o="Find Daphne Stilwell in Westfall.",s="Duthorian Rall",e="Daphne Stilwell"},
 [1651]={o="Defend Daphne Stilwell from the Defias attack. Neither of your spirits must be released from their mortal coils if you wish to succeed. After you are successful, speak to Daphne Stilwell again.",s="Daphne Stilwell",e="Daphne Stilwell"},
 [1652]={o="Speak to Duthorian Rall in Stormwind.",s="Daphne Stilwell",e="Duthorian Rall"},
@@ -3836,7 +3858,7 @@ ns.QUEST_TEXTS.enUS = {
 [3824]={o="Find Gor'tesh, somewhere to the west of Dreadmaul Rock. Kill Gor'tesh and then take Gor'tesh's Lopped Off Head back to Oralius in Burning Steppes.",r={"Gor'tesh's Lopped Off Head (1)"},s="Oralius",e="Oralius"},
 [3825]={o="Take Gor'tesh's Lopped Off Head and place it at the top of Dreadmaul Rock. Look for a soft dirt mound to plant the pike.",r={"Gor'tesh Head Planted (1)"},s="Oralius",e="Oralius"},
 [3841]={o="Speak to Quentin in Thousand Needles.",r={"Unhatched Sprite Darter Egg (1)"},s="Kindal Moonweaver",e="Quentin"},
-[3842]={o="Bring Elixirs of Lesser Fortitude to Quentin in Thousand Needles.",r={"Elixir of Fortitude (2)"},s="Quentin",e="Quentin"},
+[3842]={o="Bring 2 Elixirs of Lesser Fortitude to Quentin in Thousand Needles.",r={"Elixir of Fortitude (2)"},s="Quentin",e="Quentin"},
 [3843]={o="Take your Fragile Sprite Darter Egg to the Hinterlands and speak to Agnar Beastamer, but hurry, you only have 1 hour to find him before the hatchling within the egg dies.",r={"Fragile Sprite Darter Egg (1)"},s="Quentin",e="Agnar Beastamer"},
 [3844]={o="Look around in the pond for a clue about who this wrecked raft may belong to."},
 [3845]={o="Examine the items inside the pack and bring them to their owner.",r={"Large Compass (1)","Curled Map Parchment (1)","Lion-headed Key (1)"},e="Linken"},
@@ -3930,7 +3952,7 @@ ns.QUEST_TEXTS.enUS = {
 [4147]={o="Travel to Marvon Rivetseeker's workshop in Ratchet.",s="Larion",e="Liv Rizzlefix"},
 [4148]={r={"Bloodpetal Sprout (1)"},s="Larion",e="Larion"},
 [4161]={o="Collect 7 Small Spider Legs for Zarrin in Dolanaar.",r={"Small Spider Leg (7)"},s="Zarrin",e="Zarrin"},
-[4181]={o="If you wish to learn more about Goblin Engineering, take the Manual of Engineering Disciplines to Nixx Sprocketspring in Gadgetzan.",r={"Manual of Engineering Disciplines (1)"},s="Lilliam Sparkspindle",e="Nixx Sprocketspring"},
+[4181]={o="If you wish to learn more about Goblin Engineering, take the Manual of Engineering Disciplines to Nixx Sprocketspring in Gadgetzan.",r={"Manual of Engineering Disciplines (1)"},s="Springspindle Fizzlegear",e="Nixx Sprocketspring"},
 [4182]={o="Slay 15 Black Broodlings, 10 Black Dragonspawn, 4 Black Wyrmkin and 1 Black Drake. Return to Helendis Riverhorn when the task is complete.",r={"Black Broodling (15)","Black Dragonspawn (10)","Black Drake (1)","Black Wyrmkin (4)"},s="Helendis Riverhorn",e="Helendis Riverhorn"},
 [4183]={o="Travel to Lakeshire and deliver Helendis Riverhorn's Letter to Magistrate Solomon.",r={"Helendis Riverhorn's Letter (1)"},s="Helendis Riverhorn",e="Magistrate Solomon"},
 [4184]={o="Travel to Stormwind and deliver Solomon's Plea to Highlord Bolvar Fordragon. Bolvar resides in Stormwind Keep.",r={"Solomon's Plea to Bolvar (1)"},s="Magistrate Solomon",e="Highlord Bolvar Fordragon"},
@@ -4178,12 +4200,12 @@ ns.QUEST_TEXTS.enUS = {
 [5060]={r={"Dalson Cabinet Key (1)"}},
 [5061]={o="Return to Darnassus and show Mathrengyl Bearwalker the Pendant of the Sea Lion.",r={"Pendant of the Sea Lion (1)"},s="Dendrite Starblaze",e="Mathrengyl Bearwalker"},
 [5062]={o="Gather 10 bushels of Incendia Agave, and then consult Magatha Grimtotem on Elder Rise in Thunderbluff.",r={"Incendia Agave (10)"},s="Motega Firemane",e="Magatha Grimtotem"},
-[5063]={o="In order to create the Cap of the Scarlet Savant, you will be required to bring the following items back to Malyfous Darkhammer: 1 Pristine Hide of the Beast; 5 Frayed Abomination Stitchings; 8 Arcane Crystals; 5 Enchanted Scarlet Thread. You will also be required to pay 50 gold pieces for the crafting of the item.",r={"Pristine Hide of the Beast (1)","Frayed Abomination Stitching (5)","Arcane Crystal (8)","Enchanted Scarlet Thread (5)"},e="Malyfous Darkhammer"},
+[5063]={o="In order to create the Cap of the Scarlet Savant, you will be required to bring the following items back to Malyfous Darkhammer: 1 Pristine Hide of the Beast; 5 Frayed Abomination Stitchings; 8 Arcane Crystals; 5 Enchanted Scarlet Thread. You will also be required to pay 50 gold pieces for the craft",r={"Pristine Hide of the Beast (1)","Frayed Abomination Stitching (5)","Arcane Crystal (8)","Enchanted Scarlet Thread (5)"},e="Malyfous Darkhammer"},
 [5064]={o="Locate and retrieve the three Secret Notes in Darkcloud Pinnacle.",r={"Secret Note #1 (1)","Secret Note #2 (1)","Secret Note #3 (1)"},s="Cliffwatcher Longhorn",e="Cliffwatcher Longhorn"},
 [5065]={o="Bring the Third and Fourth Mosh'aru Tablets to Prospector Ironboot in Tanaris.",r={"Third Mosh'aru Tablet (1)","Fourth Mosh'aru Tablet (1)"},s="Prospector Ironboot",e="Prospector Ironboot"},
 [5066]={o="Seek out Commander Ashlam Valorfist. His base camp is located at Chillwind Camp, north of the Alterac Mountains.",s="Crier Goodman",e="Commander Ashlam Valorfist"},
-[5067]={o="In order to create the Leggings of Arcana, you will be required to bring the following items back to Malyfous Darkhammer: 1 Pristine Hide of the Beast; 5 Frayed Abomination Stitchings; 5 Arcanite Bars; 5 Frostwhisper's Embalming Fluid. You will also be required to pay 50 gold pieces for the crafting of the item.",r={"Pristine Hide of the Beast (1)","Frayed Abomination Stitching (5)","Arcanite Bar (5)","Frostwhisper's Embalming Fluid (5)"},e="Malyfous Darkhammer"},
-[5068]={o="In order to create the Breastplate of Bloodthirst, you will be required to bring the following items back to Malyfous Darkhammer: 1 Pristine Hide of the Beast; 10 Frayed Abomination Stitchings; 5 Arcanite Bars; 5 Skin of Shadow. You will also be required to pay 50 gold pieces for the crafting of the item.",r={"Pristine Hide of the Beast (1)","Frayed Abomination Stitching (10)","Arcanite Bar (5)","Skin of Shadow (5)"},e="Malyfous Darkhammer"},
+[5067]={o="In order to create the Leggings of Arcana, you will be required to bring the following items back to Malyfous Darkhammer: 1 Pristine Hide of the Beast; 5 Frayed Abomination Stitchings; 5 Arcanite Bars; 5 Frostwhisper's Embalming Fluid. You will also be required to pay 50 gold pieces for the crafting",r={"Pristine Hide of the Beast (1)","Frayed Abomination Stitching (5)","Arcanite Bar (5)","Frostwhisper's Embalming Fluid (5)"},e="Malyfous Darkhammer"},
+[5068]={o="In order to create the Breastplate of Bloodthirst, you will be required to bring the following items back to Malyfous Darkhammer: 1 Pristine Hide of the Beast; 10 Frayed Abomination Stitchings; 5 Arcanite Bars; 5 Skin of Shadow. You will also be required to pay 50 gold pieces for the crafting of the",r={"Pristine Hide of the Beast (1)","Frayed Abomination Stitching (10)","Arcanite Bar (5)","Skin of Shadow (5)"},e="Malyfous Darkhammer"},
 [5081]={o="Travel to Blackrock Spire and destroy War Master Voone, Highlord Omokk, and Overlord Wyrmthalak. Return to Marshal Maxwell when the job is done.",r={"War Master Voone (1)","Highlord Omokk (1)","Overlord Wyrmthalak (1)"},s="Marshal Maxwell",e="Marshal Maxwell"},
 [5082]={o="Donova Snowden in Winterspring wants you to kill 8 Winterfall Pathfinders, 8 Winterfall Den Watchers, and 8 Winterfall Totemics.",r={"Winterfall Pathfinder (8)","Winterfall Den Watcher (8)","Winterfall Totemic (8)"},s="Donova Snowden",e="Donova Snowden"},
 [5083]={o="Bring the Empty Firewater Flask to Donova Snowden in Winterspring.",r={"Empty Firewater Flask (1)"},e="Donova Snowden"},
@@ -4385,13 +4407,13 @@ ns.QUEST_TEXTS.enUS = {
 [5634]={o="Speak to High Priest Rohan in Ironforge.",s="Lariia",e="High Priestess Laurena"},
 [5635]={o="Speak to High Priest Rohan in Ironforge.",s="Priestess Josetta",e="High Priestess Laurena"},
 [5636]={o="Speak to High Priest Rohan in Ironforge.",s="Laurna Morninglight",e="High Priestess Laurena"},
-[5637]={o="Speak to High Priest Rohan in Ironforge.",s="Priestess Josetta",e="High Priestess Laurena"},
+[5637]={o="Speak to High Priest Rohan in Ironforge.",s="Maxan Anvol",e="High Priestess Laurena"},
 [5638]={o="Speak to High Priest Rohan in Ironforge.",s="Nara Meideros",e="High Priestess Laurena"},
 [5639]={o="Speak to High Priestess Laurena in Stormwind.",s="High Priest Rohan",e="High Priestess Laurena"},
 [5640]={o="Speak to High Priest Rohan in Stormwind."},
 [5641]={o="Speak to High Priest Rohan in Ironforge.",s="High Priestess Laurena",e="High Priest Rohan"},
 [5642]={o="Speak to Ur'kyo in Orgrimmar.",s="Miles Welsh",e="Ur'kyo"},
-[5643]={o="Speak to Ur'kyo in Orgrimmar.",s="Father Lankester",e="Ur'kyo"},
+[5643]={o="Speak to Ur'kyo in Orgrimmar.",s="Aelthalyste",e="Ur'kyo"},
 [5644]={o="Speak to Aelthalyste in the Undercity.",s="Zayus",e="Aelthalyste"},
 [5645]={o="Speak to High Priest Rohan in Ironforge.",s="Toldren Deepiron",e="High Priest Rohan"},
 [5646]={o="Speak to Aelthalyste in the Undercity.",s="Ur'kyo",e="Aelthalyste"},
@@ -4512,7 +4534,7 @@ ns.QUEST_TEXTS.enUS = {
 [6072]={o="Speak with Dazalar in Dolanaar.",s="Ayanna Everstride",e="Dazalar"},
 [6073]={o="Speak with Dazalar in Dolanaar.",s="Dorion",e="Dazalar"},
 [6074]={o="Speak with Grif Wildheart in Kharanos.",s="Olmin Burningbeard",e="Grif Wildheart"},
-[6075]={o="Speak with Grif Wildheart in Kharanos.",s="Regnus Thundergranite",e="Grif Wildheart"},
+[6075]={o="Speak with Grif Wildheart in Kharanos.",s="Tristane Shadowstone",e="Grif Wildheart"},
 [6076]={o="Speak with Grif Wildheart in Kharanos.",s="Einris Brightspear",e="Grif Wildheart"},
 [6081]={o="Speak with Ormak Grimshot in Orgrimmar.",s="Thotar",e="Ormak Grimshot"},
 [6082]={o="Use the Taming Rod to tame an Armored Scorpid. Practice your skills, then return to Thotar at Razor Hill.",r={"Taming Rod (1)"},s="Thotar",e="Thotar"},
@@ -4680,6 +4702,7 @@ ns.QUEST_TEXTS.enUS = {
 [6942]={r={"Frostwolf Soldier's Medal (1)"},s="Wing Commander Slidore",e="Wing Commander Slidore"},
 [6943]={r={"Frostwolf Commander's Medal (1)"},s="Wing Commander Ichman",e="Wing Commander Ichman"},
 [6961]={o="Speak with Greatfather Winter; he is located near the Smokywood Pastures vendor area in Orgrimmar.",s="Kaymard Copperpinch",e="Great-father Winter"},
+[6962]={o="Bring 5 Gingerbread Cookies and an Ice Cold Milk to Greatfather Winter in Orgrimmar.",r={"Gingerbread Cookie (5)","Ice Cold Milk (1)"},s="Great-father Winter",e="Great-father Winter"},
 [6963]={o="Locate the Smokywood Pastures investigator that has gone missing in the snowy regions of the Alterac Mountains.",s="Kaymard Copperpinch",e="Strange Snowman"},
 [6964]={o="Speak with Sagorne Creststrider in the Valley of Wisdom of Orgrimmar about the Feast of Winter Veil.",s="Furmund",e="Sagorne Creststrider"},
 [6981]={o="Travel to Ratchet to find someone that can tell you more about the glowing shard. Then, deliver the shard as you are directed.",r={"Glowing Shard (1)"},e="Falla Sagewind"},
@@ -4818,6 +4841,7 @@ ns.QUEST_TEXTS.enUS = {
 [7646]={o="Bring an Azerothian Diamond and a Pristine Black Diamond to Lord Grayson Shadowbreaker in the Cathedral District of Stormwind.",r={"Azerothian Diamond (1)","Pristine Black Diamond (1)"},s="Lord Grayson Shadowbreaker",e="Lord Grayson Shadowbreaker"},
 [7647]={o="Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance. Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver. Defeat him and reclaim the lost soul of the fallen charger. Give the Charger's Redeemed",r={"Charger's Redeemed Soul (1)","Blessed Arcanite Barding (1)"},s="Lord Grayson Shadowbreaker",e="Darkreaver's Fallen Charger"},
 [7648]={o="Take the Arcanite Barding to Lord Grayson Shadowbreaker in Stormwind's Cathedral District for his inspection.",r={"Arcanite Barding (1)"},s="Grimand Elmore",e="Lord Grayson Shadowbreaker"},
+[7651]={o="Return the book to its rightful owners.",r={"Enchanted Thorium Platemail (1)"},e="Lorekeeper Lydros"},
 [7652]={s="Derotain Mudsipper",e="Derotain Mudsipper"},
 [7653]={r={"Thorium Bar (20)"},s="Derotain Mudsipper",e="Derotain Mudsipper"},
 [7654]={r={"Thorium Bar (40)"},s="Derotain Mudsipper",e="Derotain Mudsipper"},
@@ -4980,7 +5004,7 @@ ns.QUEST_TEXTS.enUS = {
 [8229]={s="Grinkle",e="Barrus"},
 [8231]={o="Bring 6 Wavethrasher Scales to Ogtinc in Azshara. Ogtinc resides atop the cliffs northeast the Ruins of Eldarath.",r={"Wavethrasher Scales (6)"},s="Ogtinc",e="Ogtinc"},
 [8232]={o="Bring the Tooth of Morphaz to Ogtinc in Azshara. Ogtinc resides atop the cliffs northeast the Ruins of Eldarath.",r={"Tooth of Morphaz (1)"},s="Ogtinc",e="Ogtinc"},
-[8233]={o="Speak with Lord Jorach Ravenholdt in Ravenholdt Manor.",s="Osborne the Night Man",e="Lord Jorach Ravenholdt"},
+[8233]={o="Speak with Lord Jorach Ravenholdt in Ravenholdt Manor.",s="Miles Dexter",e="Lord Jorach Ravenholdt"},
 [8234]={o="Retrieve the Sealed Azure Bag from the Timbermaw Shaman in Azshara. Then take the bag to Archmage Xylem, also found in Azshara.",r={"Sealed Azure Bag (1)"},s="Lord Jorach Ravenholdt",e="Archmage Xylem"},
 [8235]={o="Bring 10 Encoded Fragments to Archmage Xylem in Azshara.",r={"Encoded Fragment (10)"},s="Archmage Xylem",e="Archmage Xylem"},
 [8236]={o="Return the Azure Key to Lord Jorach Ravenholdt.",r={"Azure Key (1)"},s="Archmage Xylem",e="Lord Jorach Ravenholdt"},
@@ -5107,7 +5131,7 @@ ns.QUEST_TEXTS.enUS = {
 [8412]={o="Bring the pieces for the spirit totem to Bath'rah the Windwatcher.",r={"Bloodshot Spider Eye (8)","Thick Black Claw (8)"},s="Bath'rah the Windwatcher",e="Bath'rah the Windwatcher"},
 [8413]={o="Bring the voodoo feathers to Bath'rah the Windwatcher.",r={"Amber Voodoo Feather (2)","Blue Voodoo Feather (2)","Green Voodoo Feather (2)"},s="Bath'rah the Windwatcher",e="Bath'rah the Windwatcher"},
 [8414]={o="Collect 20 Minion's Scourgestones and bring them to High Priest Thel'danis in the Western Plaguelands.",r={"Minion's Scourgestone (20)"},s="Commander Ashlam Valorfist",e="High Priest Thel'danis"},
-[8415]={o="Speak to Commander Ashlam Valorfist at Chillwind Point.",s="Lord Grayson Shadowbreaker",e="Commander Ashlam Valorfist"},
+[8415]={o="Speak to Commander Ashlam Valorfist at Chillwind Point.",s="Brandur Ironhammer",e="Commander Ashlam Valorfist"},
 [8416]={o="Bring the Inert Scourgestone to Commander Ashlan Valorfist in Chillwind Point.",r={"Inert Scourgestone (1)"},s="High Priest Thel'danis",e="Commander Ashlam Valorfist"},
 [8417]={o="Speak with the Fallen Hero of the Horde at the entrance to the Blasted Lands.",s="Wu Shen",e="Fallen Hero of the Horde"},
 [8418]={o="Bring the voodoo feathers to Ashlam Valorfist.",r={"Amber Voodoo Feather (2)","Blue Voodoo Feather (2)","Green Voodoo Feather (2)"},s="Commander Ashlam Valorfist",e="Commander Ashlam Valorfist"},
@@ -5260,16 +5284,32 @@ ns.QUEST_TEXTS.enUS = {
 [8923]={o="Take the Sealed Venom Container to Mux Manascrambler in Gadgetzan.",r={"Sealed Venom Container (1)"},s="Mokvar",e="Mux Manascrambler"},
 [8924]={o="Use the Ectoplasmic Distiller near incorporeal undead to collect 12 Scorched Ectoplasms in Silithus, 12 Frozen Ectoplasms in Winterspring and 12 Stable Ectoplasms in the Eastern Plaguelands. Bring them along with the Ectoplasmic Distiller back to Mux Manascrambler in Gadgetzan.",r={"Scorched Ectoplasm (12)","Frozen Ectoplasm (12)","Stable Ectoplasm (12)","Ectoplasmic Distiller (1)"},s="Mux Manascrambler",e="Mux Manascrambler"},
 [8925]={o="Find Magma Lord Bokk in the Burning Steppes, obtain his Magma Core and bring it to Mux Manascrambler in Gadgetzan.",r={"Magma Core (1)"},s="Mux Manascrambler",e="Mux Manascrambler"},
+[8926]={o="Bring a Wildheart Belt and a set of Wildheart Gloves Deliana in Ironforge.",r={"Wildheart Belt (1)","Wildheart Gloves (1)"},s="Deliana",e="Deliana"},
+[8927]={o="Bring a Wildheart Belt and a set of Wildheart Gloves to Mokvar in Orgrimmar.",r={"Wildheart Belt (1)","Wildheart Gloves (1)"},s="Mokvar",e="Mokvar"},
 [8928]={o="Search for an imp inside a cave at the entrance of Darkwhisper Gorge in southern Winterspring, purchase a Fel Elemental Rod and return to Mux Manascrambler in Gadgetzan.",r={"Fel Elemental Rod (1)"},s="Mux Manascrambler",e="Mux Manascrambler"},
 [8929]={o="Use the Extra-Dimensional Ghost Revealer at the entrance to Stratholme and speak with the ghost of Anthion Harmon.",s="Deliana",e="Anthion Harmon"},
 [8930]={o="Use the Extra-Dimensional Ghost Revealer at the entrance to Stratholme and speak with the ghost of Anthion Harmon.",s="Mokvar",e="Anthion Harmon"},
+[8931]={o="Bring a Beaststalker's Belt and a set of Beaststalker's Gloves to Deliana in Ironforge.",r={"Beaststalker's Belt (1)","Beaststalker's Gloves (1)"},s="Deliana",e="Deliana"},
+[8932]={o="Bring a Magister's Belt and a set of Magister's Gloves to Deliana in Ironforge.",r={"Magister's Belt (1)","Magister's Gloves (1)"},s="Deliana",e="Deliana"},
+[8933]={o="Bring a Lightforge Belt and a set of Lightforge Gauntlets to Deliana in Ironforge.",r={"Lightforge Belt (1)","Lightforge Gauntlets (1)"},s="Deliana",e="Deliana"},
+[8934]={o="Bring a Devout Belt and a set of Devout Gloves to Deliana in Ironforge.",r={"Devout Belt (1)","Devout Gloves (1)"},s="Deliana",e="Deliana"},
+[8935]={o="Bring a Shadowcraft Belt and a set of Shadowcraft Gloves to Deliana in Ironforge.",r={"Shadowcraft Belt (1)","Shadowcraft Gloves (1)"},s="Deliana",e="Deliana"},
+[8936]={o="Bring a Dreadmist Belt and a set of Dreadmist Wraps to Deliana in Ironforge.",r={"Dreadmist Belt (1)","Dreadmist Wraps (1)"},s="Deliana",e="Deliana"},
+[8937]={o="Bring a Belt of Valor and a set of Gauntlets of Valor to Deliana in Ironforge.",r={"Belt of Valor (1)","Gauntlets of Valor (1)"},s="Deliana",e="Deliana"},
+[8938]={o="Bring a Beaststalker's Belt and a set of Beaststalker's Gloves to Mokvar in Orgrimmar.",r={"Beaststalker's Belt (1)","Beaststalker's Gloves (1)"},s="Mokvar",e="Mokvar"},
+[8939]={o="Bring a Magister's Belt and a set of Magister's Gloves to Mokvar in Orgrimmar.",r={"Magister's Belt (1)","Magister's Gloves (1)"},s="Mokvar",e="Mokvar"},
+[8940]={o="Bring a Devout Belt and a set of Devout Gloves to Mokvar in Orgrimmar.",r={"Devout Belt (1)","Devout Gloves (1)"},s="Mokvar",e="Mokvar"},
+[8941]={o="Bring a Shadowcraft Belt and a set of Shadowcraft Gloves to Mokvar in Orgrimmar.",r={"Shadowcraft Belt (1)","Shadowcraft Gloves (1)"},s="Mokvar",e="Mokvar"},
+[8942]={o="Bring a Cord of the Elements and a set of Gauntlets of the Elements to Mokvar in Orgrimmar.",r={"Cord of Elements (1)","Gauntlets of Elements (1)"},s="Mokvar",e="Mokvar"},
+[8943]={o="Bring a Dreadmist Belt and a set of Dreadmist Wraps to Mokvar in Orgrimmar.",r={"Dreadmist Belt (1)","Dreadmist Wraps (1)"},s="Mokvar",e="Mokvar"},
+[8944]={o="Bring a Belt of Valor and a set of Gauntlets of Valor to Mokvar in Orgrimmar.",r={"Belt of Valor (1)","Gauntlets of Valor (1)"},s="Mokvar",e="Mokvar"},
 [8945]={o="Go into Stratholme and rescue Ysida Harmon from Baron Rivendare.",r={"Ysida Freed (1)"},s="Anthion Harmon",e="Ysida Harmon"},
 [8946]={o="Bring Ysida's Locket to Anthion Harmon in Eastern Plaguelands.",r={"Ysida's Locket (1)"},s="Ysida Harmon",e="Anthion Harmon"},
 [8947]={o="Bring 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides to Anthion Harmon in the Eastern Plaguelands.",r={"Dark Iron Bar (3)","Enchanted Leather (20)","Mooncloth (3)","Cured Rugged Hide (4)"},s="Anthion Harmon",e="Anthion Harmon"},
 [8948]={o="Take the incomplete Banner of Provocation to Falrin Treeshaper at the library in Dire Maul.",r={"Incomplete Banner of Provocation (1)"},s="Anthion Harmon",e="Falrin Treeshaper"},
 [8949]={o="Collect 25 Ogre Warbeads from Ogres inside Dire Maul or Blackrock Spire and return to Falrin Treeshaper inside the Athenaeum in Dire Maul.",r={"Ogre Warbeads (25)"},s="Falrin Treeshaper",e="Falrin Treeshaper"},
 [8950]={o="Bring the following to Falrin Treeshaper inside Dire Maul: 1 Jeering Spectre's Essence, 4 Dark Runes and 8 Large Brilliant Shards.",r={"Jeering Spectre's Essence (1)","Dark Rune (4)","Large Brilliant Shard (8)"},s="Falrin Treeshaper",e="Falrin Treeshaper"},
-[8960]={o="Travel to Blackrock Mountain and use the Extra-Dimensional Ghost Revealer to find Bodley near Blackrock Spire.",s="Deliana",e="Bodley"},
+[8960]={o="Travel to Blackrock Mountain and use the Extra-Dimensional Ghost Revealer to find Bodley near Blackrock Spire.",s="Mokvar",e="Bodley"},
 [8961]={o="Gather the Incendicite of Incendius, the Ember of Emberseer and the Ash of Asharell, along with a Hallowed Brazier, and return them to Bodley inside Blackrock Mountain.",r={"Incendicite of Incendius (1)","Ember of Emberseer (1)","Cinder of Cynders (1)","Hallowed Brazier (1)"},s="Bodley",e="Bodley"},
 [8962]={o="Acquire Druidical Remains and return them to Bodley inside Blackrock Mountain.",r={"Druidical Remains (1)"},s="Bodley",e="Bodley"},
 [8963]={o="Acquire a Starbreeze Village Relic and return it to Bodley inside Blackrock Mountain.",r={"Starbreeze Village Relic (1)"},s="Bodley",e="Bodley"},
@@ -5341,8 +5381,8 @@ ns.QUEST_TEXTS.enUS = {
 [9422]={o="Find and deliver Silithyst to the Silithyst Extractor then speak with General Kirika at the Horde encampment near Hive'Regal.",r={"Deliver Silithyst (1)"},s="General Kirika",e="General Kirika"},
 [9664]={o="Capture Crown Guard Tower, Eastwall Tower, Northpass Tower and Plaguewood Tower in the Eastern Plaguelands, then return to Emmisary Whitebeard at Light's Hope Chapel.",r={"Capture Crown Guard Tower (1)","Capture Eastwall Tower (1)","Capture Northpass Tower (1)","Capture Plaguewood Tower (1)"},s="Emmisary Whitebeard",e="Emmisary Whitebeard"},
 [9665]={o="Capture Crown Guard Tower, Eastwall Tower, Northpass Tower and Plaguewood Tower in the Eastern Plaguelands, then return to Emmisary Gormok at Light's Hope Chapel.",r={"Capture Crown Guard Tower (1)","Capture Eastwall Tower (1)","Capture Northpass Tower (1)","Capture Plaguewood Tower (1)"},s="Emmisary Gormok",e="Emmisary Gormok"},
-[65593]={o="Bring the hearts of Avelina Lilly and Isaac Pearson to Carendin Halgar in the Temple of the Damned.",s="Godrick Farsan"},
-[65597]={o="Using the Lovers' Hearts, summon and subdue an incubus, then return the Lovers' Hearts to Carendin Halgar in the Magic Quarter of the Undercity."},
+[65593]={o="Bring the hearts of Avelina Lilly and Isaac Pearson to Carendin Halgar in the Temple of the Damned.",s="Godrick Farsan",e="Carendin Halgar"},
+[65597]={o="Using the Lovers' Hearts, summon and subdue an incubus, then return the Lovers' Hearts to Carendin Halgar in the Magic Quarter of the Undercity.",s="Carendin Halgar",e="Carendin Halgar"},
 [65601]={o="Speak with Magar in Orgrimmar.",s="Cazul",e="Magar"},
 [65602]={o="Retrieve the Wooden Figurine and bring it to Gakin the Darkbinder in the Mage Quarter of Stormwind.",s="Takar the Seer",e="Gakin the Darkbinder"},
 [65603]={o="Using the Wooden Figurine, summon and subdue an incubus, then return the Wooden Figurine to Gakin the Darkbinder in the Slaughtered Lamb.",s="Gakin the Darkbinder",e="Gakin the Darkbinder"},
@@ -5351,7 +5391,7 @@ ns.QUEST_TEXTS.enUS = {
 [76156]={o="Sneak into the Venture Company mine southeast of Thunder Bluff and collect 5 Seaforium Mining Charges from carts of blasting supplies, then return them to Boarton Shadetotem in Thunder Bluff.",s="Boarton Shadetotem",e="Boarton Shadetotem"},
 [76160]={o="Gather 8 Windfury Cones north of Thunder Bluff, use them with the Mortar and Pestle, then return to Boarton Shadetotem in Thunder Bluff with the result.",s="Boarton Shadetotem",e="Boarton Shadetotem"},
 [76240]={o="Buy or catch a Raw Brilliant Smallfish, then use the Knife Set to fillet it in front of Boarton Shadetotem in Thunder Bluff.",s="Boarton Shadetotem",e="Boarton Shadetotem"},
-[78088]={o="Bring the Althalaxx Orb to Delgren the Purifier at Maestra's Post in Ashenvale."},
+[78088]={o="Bring the Althalaxx Orb to Delgren the Purifier at Maestra's Post in Ashenvale.",e="Delgren the Purifier"},
 [78089]={o="Bring the Althalaxx Orb to Katherine the Pure in Stormwind.",s="Delgren the Purifier",e="Katherine the Pure"},
 [78090]={o="Find the warlock sanctum within Stormwind and seek advice on the orb.",s="Katherine the Pure",e="Ursula Deline"},
 [78091]={o="Collect 14 Summoner's Salt from Blackrock Summoners in Redridge Mountains, then return to Ursula Deline in Stormwind.",s="Ursula Deline",e="Ursula Deline"},
@@ -5390,7 +5430,7 @@ ns.QUEST_TEXTS.enUS = {
 [79242]={o="Find Illari Duskfeather on the coast of Arathi Highlands, and get access to her cache of stolen loot.",s="Tokal"},
 [79358]={o="Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Veyric Thunderhame in Arathi Highlands.",s="Veyric Thunderhame",e="Veyric Thunderhame"},
 [79360]={o="Defeat Charlga Razorflank in Razorfen Kraul and collect information on the quilboar's plans.",s="Prate Cloudseer",e="Rau Cliffrunner"},
-[79361]={o="Collect Twisted Fire Totems, Twisted Earth Totems, Twisted Air Totems, and Twisted Water Totems for Prate Cloudseer in Thousand Needles.",s="Prate Cloudseer",e="Prate Cloudseer"},
+[79361]={o="Collect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.",s="Prate Cloudseer",e="Prate Cloudseer"},
 [79362]={o="Find Grant's Mace on one of the skeletons in Raven Hill Cemetery then return to Sirra Von'Indie in Darkshire for more information.",e="Sirra Von'Indi"},
 [79363]={o="Defeat 7 Defias Night Blades and 7 Defias Enchanters in Addle's Stead then return to Sirra Von'Indi in Darkshire for more information.",e="Sirra Von'Indi"},
 [79364]={o="Speak with Prate Cloudseer in Thousand Needles.",s="Rau Cliffrunner",e="Prate Cloudseer"},
@@ -5398,19 +5438,19 @@ ns.QUEST_TEXTS.enUS = {
 [79366]={o="Use the Twisted Totems to put an end to the quilboar ritual.",s="Prate Cloudseer",e="Rau Cliffrunner"},
 [79442]={o="Deliver the Eye of the Tempest to Bath'rah the Windwatcher in Alterac Mountains.",s="Rau Cliffrunner",e="Bath'rah the Windwatcher"},
 [79535]={e="Garion Wendell"},
-[79536]={e="Garion Wendell"},
+[79536]={e="Owen Thadd"},
 [79624]={o="Find an ogre who can read the Illegible Recipe.",e="Skonk"},
 [79677]={o="Gather the ingredients for Skonk's dish, then bring them to him in Arathi Highlands",s="Skonk",e="Skonk"},
 [79678]={o="Taste test the recipe with Skonk.",s="Skonk",e="Skonk"},
-[79939]={o="Recover clues about the recent battle at Mannoroc Coven, and return the Broken Warhammer to Katherine the Pure in Stormwind."},
-[79940]={o="Speak with Katherine the Pure and learn more about the broken hammer."},
-[79945]={o="Bring the Orders from the Grand Crusader back to Katherine the Pure."},
-[79946]={o="Speak with Katherine to learn more about Aeonas, and then find him in the Scarlet Monastery."},
+[79939]={o="Recover clues about the recent battle at Mannoroc Coven, and return the Broken Warhammer to Katherine the Pure in Stormwind.",e="Katherine the Pure"},
+[79940]={o="Speak with Katherine the Pure and learn more about the broken hammer.",s="Katherine the Pure",e="Katherine the Pure"},
+[79945]={o="Bring the Orders from the Grand Crusader back to Katherine the Pure.",e="Katherine the Pure"},
+[79946]={o="Speak with Katherine to learn more about Aeonas, and then find him in the Scarlet Monastery.",s="Katherine the Pure"},
 [79947]={e="Owen Thadd"},
 [79948]={e="Owen Thadd"},
 [79949]={e="Owen Thadd"},
-[79950]={e="Owen Thadd"},
-[79951]={e="Owen Thadd"},
+[79950]={e="Garion Wendell"},
+[79951]={e="Garion Wendell"},
 [79952]={e="Owen Thadd"},
 [79963]={o="Heal Aeonas."},
 [79970]={o="Meet Aeonas at the Cathedral of Light in Stormwind."},
@@ -5418,16 +5458,16 @@ ns.QUEST_TEXTS.enUS = {
 [79975]={o="Water spray dampens the air, the view is incredible."},
 [79976]={o="Whoever was here, you just missed them."},
 [79980]={o="Find what awaits you."},
-[80411]={o="Find The Talisman of Kazdor inside of Zul'Farrak. Then, bring it to Fahrad at Ravenholdt Manor. You must complete the job alone.",s="Fahrad"},
-[80453]={o="Bring the Talisman of Kazdor to Zan Shivsprocket in the basement of Ravenholdt Manor."},
+[80411]={o="Find The Talisman of Kazdor inside of Zul'Farrak. Then, bring it to Fahrad at Ravenholdt Manor. You must complete the job alone.",s="Fahrad",e="Fahrad"},
+[80453]={o="Bring the Talisman of Kazdor to Zan Shivsprocket in the basement of Ravenholdt Manor.",s="Fahrad",e="Zan Shivsproket"},
 [80454]={o="Take the Modified Talisman to Caius' dead drop near Pyrewood Village.",s="Zan Shivsproket"},
 [80455]={o="Report back to Fahrad at Ravenholdt Manor.",e="Fahrad"},
 [80526]={o="Speak to Fahrad when you're ready to hear his plan.",s="Fahrad",e="Fahrad"},
 [81570]={o="Bring a Moonsteel Broadsword to Jarl in Dustwallow Marsh."},
-[81762]={o="Speak with Katherine the Pure at the Cathedral of Light in Stormwind."},
-[81764]={o="Travel to Theramore and find the mysterious merchant."},
-[81765]={o="Speak with Elrick to learn more."},
-[81766]={o="Bring the missive to Katherine the Pure at the Cathedral of Light in Stormwind."},
+[81762]={o="Speak with Katherine the Pure at the Cathedral of Light in Stormwind.",e="Katherine the Pure"},
+[81764]={o="Travel to Theramore and find the mysterious merchant.",s="Katherine the Pure"},
+[81765]={o="Speak with Elrick to learn more.",e="Innkeeper Janene"},
+[81766]={o="Bring the missive to Katherine the Pure at the Cathedral of Light in Stormwind.",e="Katherine the Pure"},
 [81790]={o="Use the hints in Gregory's Note to determine where to find the magical components needed for the ritual. You will need help from allies for this."},
 [81885]={o="Speak with Gregory to begin the ritual."},
 [81900]={o="Find an expert on the beasts of the Blasted Lands.",e="Bloodmage Lynnore"},
@@ -5444,7 +5484,7 @@ ns.QUEST_TEXTS.enUS = {
 [82062]={o="Speak with the Rugged Traveler."},
 [82084]={o="Track down and collect the spellbook materials requested by the librarian.",s="Owen Thadd",e="Owen Thadd"},
 [82135]={o="Bring the Mannoroc Echoing Orb to Katherine the Pure in Stormwind."},
-[82208]={e="Owen Thadd"},
+[82208]={e="Garion Wendell"},
 [82656]={o="Bring 2 Turtle Scale Breastplates, 2 Turtle Scale Gloves, and a Wildvine to Jangdor Swiftstrider in Camp Mojache."},
 [82657]={o="Bring 2 Turtle Scale Breastplates, 2 Turtle Scale Gloves, and a Wildvine to Pratt McGrubben in Feathermoon Stronghold."},
 [83934]={o="Bring a Tarnished Undermine Real to Pix Xizzix in Booty Bay.",s="Pix Xizzix",e="Pix Xizzix"},
@@ -5453,32 +5493,41 @@ ns.QUEST_TEXTS.enUS = {
 [84138]={o="Explain the book situation to Doctor Jurgens' colleague, Nami, in Winterspring.",e="Nami"},
 [84146]={o="Locate the Red Bag that Nami in Everlook lost in a zeppelin mishap over Burning Steppes.",s="Nami"},
 [84147]={o="Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Wildheart Bracers to Deliana in Ironforge.",s="Deliana",e="Deliana"},
+[84148]={o="Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Beaststalker's Bindings to Deliana in Ironforge.",s="Deliana",e="Deliana"},
 [84149]={o="Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Magister's Bindings to Deliana in Ironforge.",s="Deliana"},
 [84150]={o="Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Lightforge Bracers to Deliana in Ironforge.",e="Deliana"},
 [84151]={o="Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with 1 set of Devout Bracers to Deliana in Ironforge.",s="Deliana",e="Deliana"},
 [84152]={o="Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Shadowcraft Bracers to Deliana in Ironforge.",s="Deliana",e="Deliana"},
-[84154]={o="Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Bracers of Valor to Deliana in Ironforge.",s="Deliana"},
-[84155]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Wildheart Bracers to Mokvar in Orgrimmar.",s="Mokvar"},
+[84153]={o="Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Dreadmist Bracers to Deliana in Ironforge.",s="Deliana",e="Deliana"},
+[84154]={o="Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Bracers of Valor to Deliana in Ironforge.",s="Deliana",e="Deliana"},
+[84155]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Wildheart Bracers to Mokvar in Orgrimmar.",s="Mokvar",e="Mokvar"},
 [84156]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Beaststalker's Bindings to Mokvar in Orgrimmar.",s="Mokvar",e="Mokvar"},
 [84157]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Magister's Bindings to Mokvar in Orgrimmar.",s="Mokvar",e="Mokvar"},
+[84158]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Devout Bracers to Mokvar in Orgrimmar.",s="Mokvar",e="Mokvar"},
 [84159]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Shadowcraft Bracers to Mokvar in Orgrimmar.",s="Mokvar",e="Mokvar"},
 [84160]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Bindings of the Elements to Mokvar in Orgrimmar."},
+[84161]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Dreadmist Bracers to Mokvar in Orgrimmar.",s="Mokvar"},
 [84162]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Bracers of Valor to Mokvar in Orgrimmar.",s="Mokvar",e="Mokvar"},
+[84163]={o="Bring a Wildheart Belt and a set of Wildheart Gloves Deliana in Ironforge.",s="Deliana",e="Deliana"},
+[84164]={o="Bring a Beaststalker's Belt and a set of Beaststalker's Gloves to Deliana in Ironforge.",s="Deliana",e="Deliana"},
 [84166]={o="Bring a Lightforge Belt and a set of Lightforge Gauntlets to Deliana in Ironforge."},
+[84168]={o="Bring a Shadowcraft Belt and a set of Shadowcraft Gloves to Deliana in Ironforge.",s="Deliana",e="Deliana"},
+[84172]={o="Bring a Beaststalker's Belt and a set of Beaststalker's Gloves to Mokvar in Orgrimmar.",s="Mokvar",e="Mokvar"},
 [84176]={o="Bring a Cord of the Elements and a set of Gauntlets of the Elements to Mokvar in Orgrimmar."},
 [84182]={o="Return to Deliana in Ironforge with a set of Lightforge Boots, Lightforge Legplates and Lightforge Spaulders.",s="Anthion Harmon",e="Deliana"},
 [84192]={o="Return to Mokvar in Orgimmar with a set of Boots of Elements, Kilt of Elements and Pauldrons of Elements."},
 [84198]={o="Give Deliana your Lightforge Helm and Lightforge Breastplate."},
 [84208]={o="Give Mokvar your Coif of Elements and Vest of Elements."},
-[84211]={o="Recover the rest of the materials and return to Nami in Everlook."},
-[84212]={o="Return to the D.E.L.T.A lab with the book Jurgens was looking for."},
+[84211]={o="Recover the rest of the materials and return to Nami in Everlook.",e="Nami"},
+[84212]={o="Return to the D.E.L.T.A lab with the book Jurgens was looking for.",s="Nami"},
 [84213]={o="Use the Distant Communication Device to send the signal to Jurgens at either Tirisfal Glades or Westfall Then, assist him in demonstrating the capabilities of his elecro transmitter."},
 [84318]={o="Find Orthas' missing hammer in Corrin's Crossing."},
 [84319]={o="Orthas needs you to recover his missing armor from the corpse of an Abomination somewhere in Plaguewood."},
 [84330]={o="Obtain a Necrotic Runestone from Maleki the Pallid in Stratholme, then find the Rotting Dwarf Corpse near the Undercroft in southwestern Eastern Plaguelands."},
 [84377]={o="Take the Head of Rend Blackhand to Master Mathias Shaw in Stormwind.",e="Master Mathias Shaw"},
+[84394]={e="Oran Snakewrithe"},
 [84395]={e="Oran Snakewrithe"},
-[84396]={e="Oran Snakewrithe"},
+[84396]={e="Jennea Cannon"},
 [84397]={e="Oran Snakewrithe"},
 [84398]={e="Oran Snakewrithe"},
 [84399]={e="Oran Snakewrithe"},
@@ -5500,22 +5549,22 @@ ns.QUEST_TEXTS.enUS = {
 [86667]={o="Deliver a Jar of Snow to Norric Lochthane at his house on the northwest coast of the Loch.",s="Grenhild Darktalon",e="Norric Lochthane"},
 [86746]={o="Kill 5 Legashi Satyr, 5 Legashi Rogues, and 5 Legashi Hellcallers for Ekkal at the Ruins of Eldarth.",s="Ekkal",e="Ekkal"},
 [86747]={o="<NO LOG DESCRIPTION>",e="Ekkal"},
-[86752]={o="Speak with Gatekeeper Rageroar at Ursolan.",s="Ekkal"},
+[86752]={o="Speak with Gatekeeper Rageroar at Ursolan.",s="Ekkal",e="Gatekeeper Rageroar"},
 [86757]={o="Bring 6 Jagged Orc Swords and 4 Curved Orc Daggers to Shandrina.",s="Shandrina",e="Shandrina"},
 [86758]={o="Find and defeat the crocolisk Daggerfang and bring back Marek's knife.",s="Marek Ironheart",e="Marek Ironheart"},
 [86776]={o="Bring Bronze Bars to Morhan Coppertongue.",s="Morhan Coppertongue",e="Morhan Coppertongue"},
 [86777]={o="Kill Master Feardred, and bring his amulet to Korsa."},
 [86784]={o="Collect 6 Dry Branches and bring them to Eleanor Shackleton.",s="Deathguard Bartholomew",e="Eleanor Shackleton"},
-[86791]={o="Find the Blackmaw scouting party near the Legashi camps east of Ursolan."},
+[86791]={o="Find the Blackmaw scouting party near the Legashi camps east of Ursolan.",s="Gatekeeper Rageroar"},
 [86792]={o="Kill Legashi Hellraisers, Legashi Soulstealers, and Legashi Blackguards for Korsa outside Legashi Stronghold."},
 [86796]={o="Help Graal break out of Legashi Stronghold, then inform Korsa outside Legashi Stronghold."},
-[86797]={o="Return to Gatekeeper Rageroar at Ursolan."},
-[86798]={o="Speak to Gorn One Eye in Timbermaw Hold and ask him to provide reinforcements.",e="Gorn One Eye"},
+[86797]={o="Return to Gatekeeper Rageroar at Ursolan.",e="Gatekeeper Rageroar"},
+[86798]={o="Speak to Gorn One Eye in Timbermaw Hold and ask him to provide reinforcements.",s="Gatekeeper Rageroar",e="Gorn One Eye"},
 [86799]={o="Speak to Elder Bramblesnap about Furze's illness."},
 [86804]={o="Find a way to get Legashi Firewater in the Legashi Encampment."},
 [86812]={o="Use the Satyrweed Tincture on Mosshoof Coursers or Thunderhead Skystormers after weakening them."},
 [86813]={o="Administer Bramblesnap's Panacea to Furze."},
-[86814]={o="Plant the Timbermaw War Banner at the Legashi Stronghold in Azshara. Kill Prince Halanox, report your victory to Gatekeeper Rageroar at Ursolan.",s="Gorn One Eye"},
+[86814]={o="Plant the Timbermaw War Banner at the Legashi Stronghold in Azshara. Kill Prince Halanox, report your victory to Gatekeeper Rageroar at Ursolan.",s="Gorn One Eye",e="Gatekeeper Rageroar"},
 [86925]={o="Find a Legashi Firewater Recipe from satyr in the Legashi Encampment."},
 [86926]={o="Bring Satyrweed and a Fel Mote to the Legashi Cauldron in the Legashi Encampment."},
 [86927]={o="Bring the Legashi Firewater to Elder Bramblesnap at Ursolan."},
@@ -5540,10 +5589,10 @@ ns.QUEST_TEXTS.enUS = {
 [89013]={o="Gather 5 Wild Honey from Wasp Nests using Berdun's Pellet Gun.",s="Berdun Cliffbrew",e="Berdun Cliffbrew"},
 [89015]={o="Bring a Mammoth Shark Steak to Berdun Cliffbrew at Talrendis Point in Azshara.",s="Berdun Cliffbrew"},
 [89037]={o="Take the Memory Crystal from Razorgill near the Tower of Eldara, and bring it to Saria Fairmoon in Azshara.",s="Saria Fairmoon",e="Saria Fairmoon"},
-[89038]={o="Search for the Mark of the Queen among the ruins of the Ravencrest Monument, and bring it to Saria Fairmoon in Azshara.",s="Saria Fairmoon"},
-[89053]={o="See what Saria has to show you."},
+[89038]={o="Search for the Mark of the Queen among the ruins of the Ravencrest Monument, and bring it to Saria Fairmoon in Azshara.",s="Saria Fairmoon",e="Saria Fairmoon"},
+[89053]={o="See what Saria has to show you.",s="Saria Fairmoon"},
 [89228]={o="Fish up 10 Winter Squid for Berdun Cliffbrew at Talrendis Point, in Azshara.",s="Berdun Cliffbrew",e="Berdun Cliffbrew"},
-[89470]={o="Bring Saria's Knapsack back to Commander Truesong at Talrendis Point."},
+[89470]={o="Bring Saria's Knapsack back to Commander Truesong at Talrendis Point.",e="Commander Truesong"},
 [90487]={o="Travel west from the hermit's cave to find an outpost of ancients and dryads on the lower slopes of Mount Hyjal.",s="Ketharas",e="Fraxinus"},
 [90647]={o="Bring the Staff of the Mountain to Tiala Whitemane at the Summit of Eternity.",s="Ketharas",e="Tiala Whitemane"},
 [90702]={o="Search the area for the grave's missing contents.",e="Sefira Everbright"},
@@ -5567,7 +5616,7 @@ ns.QUEST_TEXTS.enUS = {
 [91538]={o="Bring the Sin'dorei Tome of Summoning back to Jediga in Valormok.",s="Sin'dorei Tome of Summoning",e="Jediga"},
 [91547]={o="Bring the Sin'dorei Tome of Summoning to Zevrost in Orgrimmar.",s="Jediga",e="Zevrost"},
 [91548]={o="Use the Sin'dorei Tome of Summoning to summon Vek'zol at the Altar of Storms in the Blasted Lands. Bring the Heart of Vek'zol to Zevrost in Orgrimmar.",s="Zevrost",e="Zevrost"},
-[91564]={o="Bring Mithril Casings and Mechanical Repair Kit to Hnaz Blunderflame."},
+[91564]={o="Bring Mithril Casings and Mechanical Repair Kit to Hnaz Blunderflame.",s="Hnaz Blunderflame"},
 [91568]={o="Dig up 10 Highborne Treasure Fragments with the Treasure Trowel 3000 for Izvi Glidfizz in Valormok.",s="Izvi Gildfizz",e="Izvi Gildfizz"},
 [91569]={o="Bring a Mana-Siphoning Wand to Izvi Gildfizz at Valormok.",s="Izvi Gildfizz",e="Izvi Gildfizz"},
 [91607]={o="Find someone to appraise the Humongous Crystal.",e="Izvi Gildfizz"},
@@ -5609,15 +5658,15 @@ ns.QUEST_TEXTS.enUS = {
 [91860]={o="Investigate Fenris Isle to the east and learn the fate of the Earthen Ring traveling party.",s="Deathguard Baldren"},
 [91861]={o="Investigate Fenris Keep to the north and attempt to locate the missing member of the Earthen Ring party.",e="Lumina Windsinger"},
 [91862]={o="Retrieve the Fenris Isle Key from the Rot Hide Gnolls and use it to free Lumina Windsinger.",s="Lumina Windsinger",e="Lumina Windsinger"},
-[91877]={o="Find Maerion Thaelemaches somewhere on Mount Hyjal."},
+[91877]={o="Find Maerion Thaelemaches somewhere on Mount Hyjal.",s="Loramus Thalipedes",e="Maerion Thaelemaches"},
 [91881]={o="Meet Sefira Everbright at the outpost.",s="Curious Crow",e="Sefira Everbright"},
-[91882]={o="Search Mount Hyjal for remnants of the Grand Alliance.",s="Ambassador Ardalan"},
+[91882]={o="Search Mount Hyjal for remnants of the Grand Alliance.",s="Ambassador Ardalan",e="Sefira Everbright"},
 [91883]={o="Slay Zarrat Wormwing and return Omnuron's Spear.",s="Skylord Omnuron",e="Skylord Omnuron"},
 [91899]={e="Marcy Baker"},
 [91900]={e="Dokimi"},
 [91901]={e="Dokimi"},
 [91902]={e="Dokimi"},
-[91904]={e="Dokimi"},
+[91904]={e="Marcy Baker"},
 [91905]={e="Marcy Baker"},
 [91906]={e="Dokimi"},
 [91907]={e="Dokimi"},
@@ -5634,15 +5683,15 @@ ns.QUEST_TEXTS.enUS = {
 [92017]={o="Collect 5 Grand Hippogryph Feathers and 3 Oily Chimaera Hair for Marn.",s="Marn Euhorn",e="Marn Euhorn"},
 [92020]={o="Take Hol'anyee's Big Book of Big Lizards to a druid at the summit of Mount Hyjal.",s="Hol'anyee Marshal",e="Tiala Whitemane"},
 [92064]={o="Break the tree branch to free Fenwick Togglespring.",s="Fenwick Togglespring",e="Fenwick Togglespring"},
-[92065]={o="Bring Varrox Bleakhoof's Head to Gatekeeper Rageroar at Ursolan."},
-[92066]={o="Find the Totem of Ursoc and the Totem of Ursol inside Blackmaw Hold. Then, return them to Lorekeeper Nok at Ursolan."},
+[92065]={o="Bring Varrox Bleakhoof's Head to Gatekeeper Rageroar at Ursolan.",s="Gatekeeper Rageroar",e="Gatekeeper Rageroar"},
+[92066]={o="Find the Totem of Ursoc and the Totem of Ursol inside Blackmaw Hold. Then, return them to Lorekeeper Nok at Ursolan.",s="Lorekeeper Nok",e="Lorekeeper Nok"},
 [92067]={o="<NO LOG DESCRIPTION>"},
 [92069]={o="Bring the Claws of the Great Bear and the Tusks of the Unbroken to Ogtinc, in Azshara.",s="Ogtinc",e="Ogtinc"},
 [92070]={o="Find the owner of the Feathered Charm Necklace."},
-[92094]={o="Wennzut Togglespring lost sight of his brother, Fenwick, floating in his parachute into Hyjal. Look for where he may have ended up."},
+[92094]={o="Wennzut Togglespring lost sight of his brother, Fenwick, floating in his parachute into Hyjal. Look for where he may have ended up.",e="Fenwick Togglespring"},
 [92100]={o="Find the Veteran of the Third War's scabbard near Elderwild.",s="Veteran of the Third War"},
 [92101]={o="Find the Veteran of the Third War's markings of significance on the Great Lift.",s="Veteran of the Third War"},
-[92102]={o="Use the Embroidered Scabbard to meet the Veteran of the Third War in Mount Hyjal near the broken cannon in Mourning's Rest."},
+[92102]={o="Use the Embroidered Scabbard to meet the Veteran of the Third War in Mount Hyjal near the broken cannon in Mourning's Rest.",s="Veteran of the Third War",e="Veteran of the Third War"},
 [92109]={o="Bring 5 Empty Vials, 5 Silverleaf, and 5 Peacebloom to the young, aspiring alchemist inside the barn of Moonbrook in Westfall.",s="Odd Child",e="Odd Child"},
 [92110]={o="Gather 3 Murloc Eyes for the young, aspiring alchemist inside the barn of Moonbrook in Westfall.",s="Odd Child",e="Odd Child"},
 [92111]={o="Enter Barkskin Burrow and find the furbolg they call Osi.",s="Brerufa",e="Osi Mistpaw"},
@@ -5792,7 +5841,7 @@ ns.QUEST_TEXTS.enUS = {
 [92959]={o="Hunt down and destroy the corrupted ancient Sunderbark, then plant a seed in his remains.",s="Fraxinus",e="Fraxinus"},
 [92960]={o="Retrieve 6 Ephemeral Essences for Elaena Moonwhisper.",s="Elaena Moonwhisper",e="Elaena Moonwhisper"},
 [93016]={o="Speak with Mordent Evenshade in Shen'dralas for information about the crystals you repaired.",s="Mordent Evenshade",e="Mordent Evenshade"},
-[93030]={o="Speak with the Knight of Mourning to learn more about his unfinished quest."},
+[93030]={o="Speak with the Knight of Mourning to learn more about his unfinished quest.",s="Knight of Mourning",e="Knight of Mourning"},
 [93034]={o="Improve your reputation with the Gelkis, and locate Nerlokh near the Valley of Bones far east of Gelkis Village.",s="Uthek the Wise",e="Nerlokh"},
 [93035]={o="Maintain your reputation with the Gelkis Clan and slay 6 Undead Ravagers, then return to Nerlokh at the southern entrance to Valley of Bones.",s="Nerlokh",e="Nerlokh"},
 [93036]={o="Speak with Sania Silverstream in Shen'dar Village.",s="Constable Aonda",e="Sania Silverstream"},
@@ -5808,7 +5857,7 @@ ns.QUEST_TEXTS.enUS = {
 [93089]={o="Speak with Elaadrin Evengale when you are prepared to leave Zephras Isle.",s="Talaanis Shadowsong",e="Elaadrin Evengale"},
 [93090]={o="Speak with Ayessa Dawnsinger when you are prepared to leave Zephras Isle.",s="Talaanis Shadowsong",e="Ayessa Dawnsinger"},
 [93122]={o="Maintain your reputation with the Gelkis, and investigate centaur points of interest within Shen'dralas. Then return to Nerlokh at the entrance of Valley of Bones with your findings."},
-[93125]={o="Maintain your reputation with the Gelkis, and escort Rokren out of the Outcast Hideaway. Then inform Nerlokh near the Valley of Bones about what happened.",e="Nerlokh"},
+[93125]={o="Maintain your reputation with the Gelkis, and escort Rokren out of the Outcast Hideaway. Then inform Nerlokh near the Valley of Bones about what happened.",s="Rokren",e="Nerlokh"},
 [93127]={o="Reactivate the sentinel stones north, west, and south around the Blackthorne cultists.",s="Tiala Whitemane",e="Tiala Whitemane"},
 [93128]={o="Maintain your reputation with the Gelkis, and slay Khan Jhen at Magram Village. Once you have succeeded, report to Uthek the Wise in Gelkis Village in Desolace.",s="Nerlokh",e="Uthek the Wise"},
 [93129]={o="Maintain your reputation with the Magram, and bring 6 Stolen Supplies back to Hagiak at the Magram Front.",s="Hagiak",e="Hagiak"},
@@ -5853,9 +5902,9 @@ ns.QUEST_TEXTS.enUS = {
 [93521]={o="Take Ve'han's Research Notes to Tiala Whitemane.",e="Tiala Whitemane"},
 [93546]={o="Search for Spectral Iron Deposits around Shen'dralas and collect 10 Spectral Iron Ore. Return to Vindael in Shen'dralas once you have found enough.",s="Vindael",e="Vindael"},
 [93547]={o="Plant thorn seeds near the inn, the storage tower, and the grouping of trees at the loyalist druid camp.",s="Tiala Whitemane",e="Tiala Whitemane"},
-[93551]={o="Use the Embroidered Scabbard to meet the Veteran of the Third War in Mount Hyjal near the broken cannon in Mourning's Rest."},
+[93551]={o="Use the Embroidered Scabbard to meet the Veteran of the Third War in Mount Hyjal near the broken cannon in Mourning's Rest.",s="Veteran of the Third War",e="Veteran of the Third War"},
 [93552]={o="Collect 15 Windstone Clusters from Raw Windstones in Thendal Grove.",s="Dalia the Collector",e="Dalia the Collector"},
-[93567]={o="Allow the Veteran of the Third War to tell his story at the broken cannon in Mourning's Rest."},
+[93567]={o="Allow the Veteran of the Third War to tell his story at the broken cannon in Mourning's Rest.",s="Veteran of the Third War",e="Veteran of the Third War"},
 [93568]={o="Return the Partially Digested Collar to someone who knows about it. Presumably, they can be found in or near Shen'dralas in Desolace.",e="Liranne"},
 [93572]={o="Protect the draenei refugees as they pass through Kum'isha's rift to Outland. None of the refugees may die."},
 [93574]={o="Find someone interested in Corpsefeeder's Carapace.",e="Kog'thug the Brave"},
@@ -5865,7 +5914,7 @@ ns.QUEST_TEXTS.enUS = {
 [93601]={o="Seek out a quilboar of significance at the Bristleback Retreat.",s="Woodwyrd",e="Kog'thug the Brave"},
 [93604]={o="Venture to Razorfen Downs and acquire Virulent Blood of Agamaggan, then return it to Kog'thug the Brave at Bristleback Retreat in the Desolace. Kog'thug felt it worth reminding that the Blood of Agamaggan inside Razorfen Kraul would not be sufficient.",s="Kog'thug the Brave",e="Kog'thug the Brave"},
 [93606]={o="Quell the quilboar's quarrel by bringing Quolga a Benevolent Bouquet and the Virulent Blood of Agamaggan. The flowers to make the bouquet can be acquired at the Forlorn Gardens, near Shen'dralas in the Desolace.",s="Kog'thug the Brave"},
-[93609]={o="Bring the Forlorn Necklace to Mithera at the temple of Shen'dralas in the Desolace."},
+[93609]={o="Bring the Forlorn Necklace to Mithera at the temple of Shen'dralas in the Desolace.",e="Mithera"},
 [93615]={o="Find Shalla'kal's kittens in the wilds of Mount Hyjal.",s="Shalla'kal",e="Shalla'kal"},
 [93617]={o="Dissuade stags from acting as predators.",s="Kala'th",e="Kala'th"},
 [93644]={o="The text suggests the author of this journal may be somewhere in Shen'dralas.",e="Mordent Evenshade"},
@@ -5873,8 +5922,8 @@ ns.QUEST_TEXTS.enUS = {
 [93678]={o="Take Azore's transcribed notes back to Magtoor at the Harborage in Swamp of Sorrows.",s="Azore Aldamort",e="Magtoor"},
 [93679]={o="Watch Onku's vision with Magtoor.",s="Magtoor",e="Magtoor"},
 [93680]={o="Acquire the Dalaran Sewer Key for Magus Wordeen Voidglare in Tarren Mill.",s="Magus Wordeen Voidglare",e="Magus Wordeen Voidglare"},
-[93684]={o="Find the draenei searching for draenethyst in the Blasted Lands.",s="Magtoor"},
-[93685]={o="Find a Flawless Draenethyst Sphere in the Blasted Lands, and bring it to Kum'isha the Collector. Be warned, this gem is one of the rarest crystals in all of Azeroth. Any creature in these lands could be holding a Flawless Draenethyst Sphere."},
+[93684]={o="Find the draenei searching for draenethyst in the Blasted Lands.",s="Magtoor",e="Kum'isha the Collector"},
+[93685]={o="Find a Flawless Draenethyst Sphere in the Blasted Lands, and bring it to Kum'isha the Collector. Be warned, this gem is one of the rarest crystals in all of Azeroth. Any creature in these lands could be holding a Flawless Draenethyst Sphere.",s="Kum'isha the Collector"},
 [93735]={o="Find Riaani Nightwind on the west side of Valanaar.",s="Ayessa Dawnsinger",e="Riaani Nightwind"},
 [93736]={o="Gather 10 Wind Hollow Essences from Wind Hollows in the Shadowgale Forest.",s="Endaria Mistgaze",e="Endaria Mistgaze"},
 [93737]={o="Speak with Riaani Nightwind and listen to what he has to say.",s="Riaani Nightwind",e="Riaani Nightwind"},
@@ -5912,7 +5961,7 @@ ns.QUEST_TEXTS.enUS = {
 [93952]={o="Defeat 9 Deadwood Den Guardians and return to Brerufa.",s="Brerufa",e="Brerufa"},
 [93958]={o="Speak with Valennia Stormfist inside the inner sanctum at the Shrine of Akir.",s="Hyusaa Quickbreeze",e="Valennia Stormfist"},
 [93963]={o="Speak with Randal Emerson in Stormwind Keep to receive further instructions. Use the instructions received to locate and speak with King Magni Bronzebeard, High Tinker Mekkatorque, and Tyrande Whisperwind.",s="Highlord Bolvar Fordragon",e="Highlord Bolvar Fordragon"},
-[93971]={o="Bring the report to Krom'rosh at Rog'mar."},
+[93971]={o="Bring the report to Krom'rosh at Rog'mar.",e="Krom'rosh"},
 [93976]={o="Deliver the blade to Kreza Darkthorn's acquaintance at the docks east of Rog'mar.",s="Kreza Darkthorn",e="Friz Frazzlespark"},
 [94003]={o="Reclaim the Skybreaker Bulwark from Zaal Stormshield at the Shrine of Akir.",s="Seena Skybreaker",e="Seena Skybreaker"},
 [94004]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
@@ -5930,7 +5979,7 @@ ns.QUEST_TEXTS.enUS = {
 [94219]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Kixxle"},
 [94220]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94221]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Muggol Breezebeard"},
-[94222]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94222]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Cowardly Peon"},
 [94223]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94224]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94225]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Ziz Fizziks"},
@@ -5948,7 +5997,7 @@ ns.QUEST_TEXTS.enUS = {
 [94237]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Kixxle"},
 [94238]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94239]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Alyce"},
-[94240]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94240]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Murache"},
 [94241]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Kzixx"},
 [94242]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Kris Legace"},
 [94243]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Ziz Fizziks"},
@@ -5957,7 +6006,7 @@ ns.QUEST_TEXTS.enUS = {
 [94246]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Kixxle"},
 [94247]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94248]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Alyce"},
-[94249]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94249]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Cowardly Peon"},
 [94250]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Kzixx"},
 [94251]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Bath'rah the Windwatcher"},
 [94252]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Ziz Fizziks"},
@@ -5979,13 +6028,13 @@ ns.QUEST_TEXTS.enUS = {
 [94268]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94269]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Bibbly F'utzbuckle"},
 [94270]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
-[94271]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94271]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Taronn Redfeather"},
 [94272]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94273]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Meliri"},
 [94274]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Spek"},
 [94275]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94276]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
-[94277]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94277]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Spigot Operator Luglunket"},
 [94278]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94279]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94280]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
@@ -5993,21 +6042,21 @@ ns.QUEST_TEXTS.enUS = {
 [94282]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="The Ravenous"},
 [94283]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Jessir Moonbow"},
 [94284]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Scout Raroul"},
-[94285]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94285]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Narianna"},
 [94286]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Spek"},
 [94287]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Durganon"},
 [94288]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Bullets Bigblast"},
-[94289]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94289]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Jhordy Lapforge"},
 [94290]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Rhapsody Shindigger"},
 [94291]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Gibbert"},
-[94292]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94292]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Garek"},
 [94293]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Azore Aldamort"},
 [94294]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="The Ravenous"},
 [94295]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Ivy Leafrunner"},
-[94296]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94296]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Scout Raroul"},
 [94297]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Narianna"},
-[94298]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
-[94299]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94298]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Spek"},
+[94299]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Evonice Sootsmoker"},
 [94300]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94301]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Yeh'kinya"},
 [94302]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
@@ -6025,10 +6074,10 @@ ns.QUEST_TEXTS.enUS = {
 [94314]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94315]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94316]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",s="Archmage Xylem",e="Archmage Xylem"},
-[94317]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94317]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Kum'isha the Collector"},
 [94318]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Gorzeeki Wildeyes"},
 [94319]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
-[94320]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94320]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Adon"},
 [94321]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94322]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Jarund Stoutstrider"},
 [94323]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
@@ -6041,7 +6090,7 @@ ns.QUEST_TEXTS.enUS = {
 [94330]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94331]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94332]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
-[94333]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94333]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Xizzer Fizzbolt"},
 [94334]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94335]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94336]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
@@ -6051,7 +6100,7 @@ ns.QUEST_TEXTS.enUS = {
 [94340]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Khur Hornstriker"},
 [94341]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94342]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
-[94343]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94343]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Ziv'al"},
 [94344]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94345]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94346]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
@@ -6061,7 +6110,7 @@ ns.QUEST_TEXTS.enUS = {
 [94350]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94351]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Blixxrak"},
 [94352]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Joy Ar'nareth"},
-[94353]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
+[94353]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Kum'isha the Collector"},
 [94354]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94355]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."},
 [94356]={o="Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",e="Egan"},
@@ -6201,8 +6250,8 @@ ns.QUEST_TEXTS.enUS = {
 [94929]={o="Bring the Shipment to Demar Brant at Farholde Keep in the Riverglades.",s="Watcher Biggs",e="Demar Brant"},
 [94930]={o="Deliver the Lost Shipping Crate to Friz Frazzlespark at Powderfuse Port in the Riverglades.",e="Friz Frazzlespark"},
 [94931]={o="Recover 8 Saw Blades from the gnoll camps in Bristle Hills for Halligan Turner at the lumber mill.",s="Halligan Turner",e="Halligan Turner"},
-[94946]={o="Take the skycutter ship from Zephras Isle to Dalaran City and speak with Danaaris Stargale when you arrive.",s="Elaadrin Evengale"},
-[94947]={o="Take the Skyborne Portal to Stormwind and report to Bolvar Fordragon in Stormwind Keep.",e="Highlord Bolvar Fordragon"},
+[94946]={o="Take the skycutter ship from Zephras Isle to Dalaran City and speak with Danaaris Stargale when you arrive.",s="Elaadrin Evengale",e="Denaaris Stargale"},
+[94947]={o="Take the Skyborne Portal to Stormwind and report to Bolvar Fordragon in Stormwind Keep.",s="Denaaris Stargale",e="Highlord Bolvar Fordragon"},
 [94961]={o="Bring 20 Twilight Finger Bones to Fuzzle.",s="Fuzzle",e="Fuzzle"},
 [94962]={o="Defeat Bonegnaw in the Bloodmaster's Ring.",s="Jezap Jinglesprocket",e="Jezap Jinglesprocket"},
 [94963]={o="<Fuzzle snarls.>",s="Fuzzle"},
@@ -6454,7 +6503,7 @@ ns.QUEST_TEXTS.enUS = {
 [96083]={o="Speak to Sister Rowland at the chapel in Farholde Keep.",s="Brother Lowley",e="Sister Rowland"},
 [96084]={o="Collect a sample of drinking water from the plains for Sister Rowland at the chapel in Farholde Keep.",s="Sister Rowland",e="Sister Rowland"},
 [96085]={o="Find whatever creature is causing the drinking water contamination and eliminate it. Then, return to Sister Rowland at the chapel in Farholde Keep.",s="Sister Rowland",e="Sister Rowland"},
-[96087]={o="Acquire Headmaster's Records from Darkmaster Gandling, Grain Shipment Orders from Baron Rivendare, and Dathrohan's Correspondence from Grand Crusader Saidan Dathrohan, and bring them to Pix Xizzix in Booty Bay."},
+[96087]={o="Acquire Headmaster's Records from Darkmaster Gandling, Grain Shipment Orders from Baron Rivendare, and Dathrohan's Correspondence from Grand Crusader Saidan Dathrohan, and bring them to Pix Xizzix in Booty Bay.",s="Pix Xizzix",e="Pix Xizzix"},
 [96088]={o="Acquire Ysera's Tear from the Shade of Eranikus in the Sunken Temple, a Mark of Xavius from Varrox Bleakhoof in Blackmaw Hold, and Freya's Sigil from Nanaya in the Shaper's Terrace, and bring them to Pix Xizzix in Booty Bay.",s="Pix Xizzix",e="Pix Xizzix"},
 [96101]={o="Sit near Raan's Basic Campfire and wait until you receive the Boosted Rest buff.",s="Raan Wildwind",e="Raan Wildwind"},
 [96102]={o="Speak with Snang in Orgrimmar to learn to craft a camping item for your profession once you have shown proficiency in your skill.",s="Brakk",e="Snang"},
@@ -6487,7 +6536,8 @@ ns.QUEST_TEXTS.enUS = {
 [96261]={o="Kill Broodmother Valraxx at Gloomrise.",s="Muln Earthfury",e="Muln Earthfury"},
 [96262]={o="Collect 10 Prickly Pinecones under healthy trees.",s="Curious Crow",e="Curious Crow"},
 [96264]={o="Defeat Charlga Razorflank in Razorfen Kraul and collect information on the quilboar's plans.",s="Veyric Thunderhame",e="Veyric Thunderhame"},
-[96265]={o="Take the Corrupted Gemstone to Thera Duskwhisper in Winterspring."},
+[96265]={o="Take the Corrupted Gemstone to Thera Duskwhisper in Winterspring.",e="Thera Duskwhisper"},
+[96266]={s="Thera Duskwhisper"},
 [96294]={o="Bring the letter you recovered from Broodmother Valraxx to Muln Earthfury at Skywatcher Plateau.",e="Muln Earthfury"},
 [96296]={o="Find and remove 6 Corrupted Knots from the trees nearby.",e="Phoebe Highfeather"},
 [96301]={o="Enter the Well of Eternity and observe its effects on the Venom-dripping Heart.",s="Marn Euhorn",e="Marn Euhorn"},
@@ -6499,7 +6549,11 @@ ns.QUEST_TEXTS.enUS = {
 [96334]={o="Enter Alcaz Prison and collect 8 Blood Red Bandanas from the human guards there.",s="Sergeant Ulka",e="Eitrigg"},
 [96335]={o="Recover the Alcaz Shackle Key from The Questioner in Alcaz Prison."},
 [96337]={o="Use the note provided by Mason Connery to find his hidden treasure."},
+[96339]={e="Innkeeper Wiley"},
 [96369]={o="Report back to Commander Folkar."},
+[96376]={e="Nazgrel"},
+[96377]={e="Renzik \"The Shiv\""},
+[96379]={e="Rix Xizzix"},
 [96381]={o="Enter the Alcaz Prison and slay 15 Strashasz Soldiers, 8 Strashaz Enchantresses, and bring the head of Tidemistress Ca'zass to Sully McCleary.",s="Sully McCleary",e="Sully McCleary"},
 [96390]={o="Slay 10 Dark Iron Spies in Dun Morogh.",s="Earthseer Farsen",e="Earthseer Farsen"},
 [96391]={o="Deliver the Dark Iron Map to Earthseer Farsen in Dun Morogh.",e="Earthseer Farsen"},
@@ -6511,12 +6565,12 @@ ns.QUEST_TEXTS.enUS = {
 [96408]={o="Investigate the campsite overlooking the Gol'Bolar Quarry.",s="Beldin Steelgrill",e="Earthseer Farsen"},
 [96435]={o="Throw the warlock bones onto the bone pile near the slime pools.",s="Felflick"},
 [96438]={o="Investigate the battle at the Mannoroc Coven in Desolace.",s="Katherine the Pure"},
-[96449]={o="Use the Old Dingy at Menethil Harbor to search for Aeonas."},
-[96476]={o="Search for signs of Aeonas the Vindicated at the Emerald Sanctuary in Felwood."},
+[96449]={o="Use the Old Dingy at Menethil Harbor to search for Aeonas.",s="Harold Riggs"},
+[96476]={o="Search for signs of Aeonas the Vindicated at the Emerald Sanctuary in Felwood.",s="Katherine the Pure"},
 [96494]={o="Find the Blackthorne reinforcement point at the entrance to Hyjal Summit.",s="Johun \"Punchy\" Dillas",e="Johun \"Punchy\" Dillas"},
 [96529]={o="Bring the Blackthorne Information to Master Mathias Shaw in Stormwind.",s="Johun \"Punchy\" Dillas",e="Master Mathias Shaw"},
 [96550]={o="Use the Embroidered Scabbard to speak with the war veteran and hear his story at the overlook in Elderwild.",e="Veteran of the Third War"},
-[96558]={o="Recover the Battle Cache buried on Mount Hyjal."},
+[96558]={o="Recover the Battle Cache buried on Mount Hyjal.",s="Veteran of the Third War"},
 [96559]={o="Locate Fenwick Togglespring's Pilot Survival Kit.",s="Fenwick Togglespring",e="Personal Survival Pack"},
 [96561]={o="Find the fishing pond near the destroyed Alliance lumbermill in the Cradle of Tranquility."},
 [96601]={o="Find something special and return to your befriended chicken. When you find it, /cheer at it before trying to give it what you have found.",s="Wild Chicken",e="Wild Chicken"},
@@ -6583,12 +6637,14 @@ ns.QUEST_TEXTS.enUS = {
 [96897]={o="Kill 8 Dark Neophytes and 8 Dark Enforcers in Tirisfal Glades.",s="Hadric Harlson",e="Hadric Harlson"},
 [96898]={o="Gather 12 Necrotic Crystal Fragments in Tirisfal Glades.",s="Hadric Harlson",e="Hadric Harlson"},
 [96899]={o="Meet Leonid Barthalomew at Bandarion Keep in Tirisfal Glades.",s="Hadric Harlson",e="Leonid Barthalomew the Revered"},
-[96912]={o="Win 10 duels."},
-[96913]={o="Complete 3 Warsong Gulch battles."},
-[96914]={o="Kill 25 players of the enemy faction in Warsong Gulch."},
-[96915]={o="Complete 3 Arathi Basin battles."},
-[96916]={o="Kill 25 players of the enemy faction in Arathi Basin."},
-[96917]={o="Complete 3 Darkspear Islands battles."},
+[96912]={o="Win 10 duels.",s="Wizzik Dustfizz",e="Wizzik Dustfizz"},
+[96913]={o="Complete 3 Warsong Gulch battles.",s="Wizzik Dustfizz",e="Wizzik Dustfizz"},
+[96914]={o="Kill 25 players of the enemy faction in Warsong Gulch.",s="Wizzik Dustfizz",e="Wizzik Dustfizz"},
+[96915]={o="Complete 3 Arathi Basin battles.",s="Wizzik Dustfizz",e="Wizzik Dustfizz"},
+[96916]={o="Kill 25 players of the enemy faction in Arathi Basin.",s="Wizzik Dustfizz",e="Wizzik Dustfizz"},
+[96917]={o="Complete 3 Darkspear Islands battles.",s="Wizzik Dustfizz",e="Wizzik Dustfizz"},
+[96918]={s="Wizzik Dustfizz",e="Wizzik Dustfizz"},
+[96919]={s="Wizzik Dustfizz",e="Wizzik Dustfizz"},
 [96930]={o="Return to the Curious Crow.",s="Ketharas",e="Curious Crow"},
 [96931]={o="Touch the Crow Effigy on the bridge overlooking the Cradle of Tranquility to call the Wild God, Jereman.",s="Curious Crow",e="Jereman"},
 [96939]={o="Speak to the Wild God, Marrosis.",s="Jereman",e="Marrosis"},
@@ -6635,20 +6691,20 @@ ns.QUEST_TEXTS.enUS = {
 [97168]={o="If you are interested in helping Eldrun Stormbreaker in Ironforge, bring him an Azerothian Diamond and a Pristine Black Diamond."},
 [97169]={o="Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance. Doing so will bring forth spirits you must fight. Defeating these spirits will summon forth Death Knight Darkreaver; defeat him. Bring Darkreaver's Head to Eldrun Stormbreaker in the Forlorn Caverns, Ironforge",s="Eldrun Stormbreaker"},
 [97170]={o="Learn the Apprentice Riding skill from Randal Hunter.",s="Randal Hunter",e="Katie Hunter"},
-[97171]={o="Inspect the riding horses to choose your first mount."},
+[97171]={o="Inspect the riding horses to choose your first mount.",s="Unger Statforth",e="Unger Statforth"},
 [97173]={o="Recover a Blackmaw Ritual Totem from Blackmaw Hold.",s="Archmage Timear",e="Archmage Timear"},
 [97174]={o="Speak with Danitha Morr at Bandarion Keep in Tirisfal Glades.",s="Garen Largo",e="Danitha Morr"},
-[97175]={o="Travel to Orgrimmar and get High Priest Zayus's Exorcism Censer. You will need to make a donation of 150 gold in order to secure it.",s="Danitha Morr"},
+[97175]={o="Travel to Orgrimmar and get High Priest Zayus's Exorcism Censer. You will need to make a donation of 150 gold in order to secure it.",s="Danitha Morr",e="Zayus"},
 [97176]={o="Use the Exorcism Censer to drive out the tormented spirits in Terrordale. When you have destroyed 25 Terrordale Spirits, return to Danitha Morr at Bandarion Keep in Tirisfal Glades.",s="Danitha Morr",e="Danitha Morr"},
 [97177]={o="Return the Exorcism Censer to Danitha Morr at Bandarion Keep in Tirisfal Glades.",e="Danitha Morr"},
 [97178]={o="Speak with Ott at the village of Tarren Mill in the Hillsbrad Foothills.",s="Danitha Morr",e="Ott"},
-[97179]={o="Bring 40 Runecloth, 6 Arcanite Bars, 10 Arthas' Tears, 5 Stratholme Holy Water vials, and 150 gold to Ott in Hillsbrad Foothills."},
-[97180]={o="Take the Arcanite Barding to Danitha Morr at Bandarion Keep for inspection."},
-[97182]={o="Acquire special horse feed used for feeding a spirit horse. Nathanos Blightcaller in Eastern Plaguelands may be able to provide such a feed. Travel to the Dire Maul in Feralas and slay Tendris Warpwood. Doing so will free the Ancient Equine Spirit. Feed it the special horse feed to soothe it. Lastly"},
-[97183]={o="Return with the Blessed Arcanite Barding to Danitha Morr at Bandarion Keep in Tirisfal Glades."},
-[97184]={o="Bring an Azerothian Diamond and a Pristine Black Diamond to Danitha Morr at Bandarion Keep in Tirisfal Glades."},
-[97185]={o="Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance. Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver. Defeat him and reclaim the lost soul of the fallen charger. Give the Spirit of Retributi"},
-[97186]={o="Retrieve 20 Enriched Manna Biscuits for Nathanos Blightcaller in Eastern Plaguelands. The Argent Dawn is known as the sole purveyor of the biscuits. You'll also need to provide Blightcaller with 50 gold for his time."},
+[97179]={o="Bring 40 Runecloth, 6 Arcanite Bars, 10 Arthas' Tears, 5 Stratholme Holy Water vials, and 150 gold to Ott in Hillsbrad Foothills.",s="Ott",e="Ott"},
+[97180]={o="Take the Arcanite Barding to Danitha Morr at Bandarion Keep for inspection.",s="Ott",e="Danitha Morr"},
+[97182]={o="Acquire special horse feed used for feeding a spirit horse. Nathanos Blightcaller in Eastern Plaguelands may be able to provide such a feed. Travel to the Dire Maul in Feralas and slay Tendris Warpwood. Doing so will free the Ancient Equine Spirit. Feed it the special horse feed to soothe it. Lastly",s="Danitha Morr"},
+[97183]={o="Return with the Blessed Arcanite Barding to Danitha Morr at Bandarion Keep in Tirisfal Glades.",e="Danitha Morr"},
+[97184]={o="Bring an Azerothian Diamond and a Pristine Black Diamond to Danitha Morr at Bandarion Keep in Tirisfal Glades.",s="Danitha Morr",e="Danitha Morr"},
+[97185]={o="Use the Divination Scryer in the heart of the Great Ossuary's basement in the Scholomance. Doing so will bring forth the spirits you must judge. Defeating these spirits will summon forth Death Knight Darkreaver. Defeat him and reclaim the lost soul of the fallen charger. Give the Spirit of Retributi",s="Danitha Morr"},
+[97186]={o="Retrieve 20 Enriched Manna Biscuits for Nathanos Blightcaller in Eastern Plaguelands. The Argent Dawn is known as the sole purveyor of the biscuits. You'll also need to provide Blightcaller with 50 gold for his time.",s="Nathanos Blightcaller",e="Nathanos Blightcaller"},
 [97188]={o="Learn the Apprentice Riding skill from Binjy Featherwhistle.",s="Binjy Featherwhistle",e="Milli Featherwhistle"},
 [97194]={o="Learn the Apprentice Riding skill from Kildar.",s="Kildar",e="Ogunaro Wolfrunner"},
 [97196]={o="Recover The Coldbringer's Eye from Razorfen Downs.",s="Sutara Plainstalker",e="Sutara Plainstalker"},
@@ -6663,21 +6719,23 @@ ns.QUEST_TEXTS.enUS = {
 [97223]={o="Bring Eggs of the Bloodtalon Matriarch to Xar'Ti in Sen'jin Village.",s="Xar'Ti",e="Xar'Ti"},
 [97225]={o="Collect 8 Forgotten Loa Idols from the Echo Isles. Bring them to Master Gadrin in Sen'jin Village.",s="Master Vornal",e="Master Gadrin"},
 [97234]={o="Bring the wrapped reading material to the Stormwind library.",s="Roy Lewells",e="Donyal Tovald"},
+[97235]={o="Acquire 8 Enchanted Thorium Bars for Nelanna Keeneye in Winterspring.",s="Nelanna Keeneye",e="Nelanna Keeneye"},
 [97236]={o="Deliver the Fang of Githyiss to someone interested in the study of spiders in Aldrassil.",e="Gilshalan Windwalker"},
 [97237]={o="Find each of the reading materials located somewhere in the library and then return to Roy Lewells in Stormwind's Park.",s="Donyal Tovald",e="Roy Lewells"},
 [97242]={o="Take some cuttings from the Cattails and Speargrass growing around the water flows in the Valley of Honor and return to Kor'geld in Yelmak's Alchemy and Potions.",s="Kor'geld",e="Kor'geld"},
-[97243]={o="Bring the Torch of Dormant Flame to Olariaan Swiftburn at the Shrine of Flames in the Gustberry Lowlands."},
-[97244]={o="Slay Skypriest Faladiel in the Gustberry Lowlands and collect Faladiel's Heart."},
-[97245]={o="Find the home of Kuramaa in the Shen'dar Highlands, and defeat the spirit in combat. Bring Kuramaa's Mask to Olariaan Swiftburn in the Gustberry Lowlands when you are victorious."},
+[97243]={o="Bring the Torch of Dormant Flame to Olariaan Swiftburn at the Shrine of Flames in the Gustberry Lowlands.",e="Olariaan Swiftburn"},
+[97244]={o="Slay Skypriest Faladiel in the Gustberry Lowlands and collect Faladiel's Heart.",s="Olariaan Swiftburn",e="Olariaan Swiftburn"},
+[97245]={o="Find the home of Kuramaa in the Shen'dar Highlands, and defeat the spirit in combat. Bring Kuramaa's Mask to Olariaan Swiftburn in the Gustberry Lowlands when you are victorious.",s="Olariaan Swiftburn",e="Olariaan Swiftburn"},
 [97246]={o="Visit Borstan's Firepit and tell him Thatog wants you to deliver Migi's lunch to him personally.",s="Thatog",e="Borstan"},
 [97249]={o="Bring Migi's Lunch to him behind Grommash Hold.",s="Borstan",e="Migi"},
 [97250]={o="Slay Alliance soldiers encroaching into the Barrens at the border to Dustwallow Marsh, then return to Grunt Logmar at Camp Taurajo.",s="Grunt Logmar",e="Grunt Logmar"},
 [97253]={o="Collect 5 Handfuls of Complicated Parts from the upper pirate camp south of Ratchet, then return to Wrenix the Wretched in Ratchet.",s="Wrenix the Wretched",e="Wrenix the Wretched"},
-[97257]={o="Wait for Olariaan to begin the ritual at the Brazier of Offering and follow his instructions. You must deliver the Eternal Flame to Valanaar before the timer runs out."},
+[97257]={o="Wait for Olariaan to begin the ritual at the Brazier of Offering and follow his instructions. You must deliver the Eternal Flame to Valanaar before the timer runs out.",s="Olariaan Swiftburn"},
 [97263]={o="Deliver Eldrun's misplaced package.",e="Eldrun Stormbreaker"},
 [97264]={o="Remove Elder Shardtooth from nearby areas, then return to Sarna Brownhorn.",s="Sar Browneye",e="Sar Browneye"},
 [97265]={o="Defeat a variety of Hatefury satyr at Sargeron in Desolace and then return to Aka'rai in Shadowprey Village.",s="Aka'rai",e="Aka'rai"},
-[97267]={o="Bring the Unsullied Owl Statuette to someone interested."},
+[97266]={e="Nelanna Keeneye"},
+[97267]={o="Bring the Unsullied Owl Statuette to someone interested.",e="Thera Duskwhisper"},
 [97270]={o="Speak with Griniblix the Spectator above the Maul in Dire Maul."},
 [97275]={o="Give Yelmak's Potion to Whuut.",s="Yelmak",e="Whuut"},
 [97277]={o="Find Grund and Gozwin's camp in the hills to the northwest. Recover Gozwin's Mechanic's Log and kill the Snow Leopard Prowler.",s="Grund Drokda",e="Grund Drokda"},
@@ -6694,17 +6752,17 @@ ns.QUEST_TEXTS.enUS = {
 [97292]={o="Inject the Hissing Serum into the system above Othmar's body for Master Apothecary Faranell.",s="Master Apothecary Faranell",e="Master Apothecary Faranell"},
 [97319]={o="Find the missing cousin somewhere on Mount Hyjal.",s="Argent Officer Garush",e="Thark Gorax"},
 [97326]={o="Return 8 Smooth Boulders to Thra behind Grommash Hold.",s="Thra",e="Thra"},
-[97327]={o="Enter Blackmaw Hold and recover Blackmaw Pouches for Ekkal at the Ruins of Eldarath in Azshara.",s="Ekkal",e="Ekkal"},
+[97327]={o="Enter Blackmaw Hold and recover 5 Blackmaw Pouches for Ekkal at the Ruins of Eldarath in Azshara.",s="Ekkal",e="Ekkal"},
 [97328]={o="Recover 8 Stolen Shipments from the Ruins of Zul'Kunda in Stranglethorn Vale and return your haul to someone in Booty Bay.",e="Wharfmaster Lozgil"},
 [97329]={o="Bring the Primitive Key obtained from the trolls at the Ruins of Zul'kunda in Stranglethorn Vale to Zimmix Sputterspark.",s="Zimmix Sputterspark",e="Zimmix Sputterspark"},
 [97331]={o="Escort Zimmix Sputterspark away from the Ruins of Zul'Kunda then tell Wharfmaster Lozgil in Booty Bay of your successful rescue.",s="Zimmix Sputterspark",e="Wharfmaster Lozgil"},
 [97332]={o="Deliver the Twice Reordered Package to Wharfmaster Whizzbuzz at Powderfuse Port in the Riverglades.",s="Wharfmaster Lozgil",e="Wharfmaster Whizzbuzz"},
 [97378]={o="Bring Mirrorscale's Wing to Melor Stonehoof in Thunder Bluff.",s="Melor Stonehoof",e="Melor Stonehoof"},
 [97386]={o="Commander Aggro'gosh of the Grom'gol base camp wants you to kill ogres at the Mosh'Ogg Ogre Mount.",s="Commander Aggro'gosh",e="Commander Aggro'gosh"},
-[97403]={o="Kill Chillwind Ravagers and return to Rilan Howard in northern Winterspring.",e="Rilan Howard"},
-[97404]={o="Kill the old shardtooth matriarchs, Kuroma and Kamuro, and return their heads to Sarna Brownhorn.",s="Sar Browneye"},
+[97403]={o="Kill Chillwind Ravagers and return to Rilan Howard in northern Winterspring.",s="Rilan Howard",e="Rilan Howard"},
+[97404]={o="Kill the old shardtooth matriarchs, Kuroma and Kamuro, and return their heads to Sarna Brownhorn.",s="Sar Browneye",e="Sar Browneye"},
 [97405]={o="Knaz Blunderflame wants you to kill Mosh'Ogg Spellcrafters, Mosh'Ogg Warmongers, Mosh'Ogg Maulers, and Mosh'Ogg Shaman at the Mosh'Ogg Ogre Mount.",s="Knaz Blunderflame",e="Knaz Blunderflame"},
-[97411]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Lightforge Bracers to Mokvar in Orgrimmar.",s="Mokvar"},
+[97411]={o="Acquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Lightforge Bracers to Mokvar in Orgrimmar.",s="Mokvar",e="Mokvar"},
 [97412]={o="Bring a Lightforge Belt and a set of Lightforge Gauntlets to Mokvar in Orgrimmar."},
 [97413]={o="Return to Mokvar in Orgrimmar with a set of Lightforge Boots, Lightforge Legplates and Lightforge Spaulders."},
 [97414]={o="Give Mokvar your Lightforge Helm and Lightforge Breastplate."},
@@ -6727,7 +6785,7 @@ ns.QUEST_TEXTS.enUS = {
 [97583]={o="Purchase Nutritious Slime Sludge and return to your befriended excitable slime. If it seems tired, try dancing with it again to catch its attention.",s="Excitable Slime",e="Excitable Slime"},
 [97617]={o="Recover 8 Unstudied Artifacts, an Explorers' League Mining Helmet, and a Pristine Mattock and bring them to Dorgaron at the border of Loch Modan and the Badlands.",s="Dorgaron",e="Dorgaron"},
 [97663]={o="Slay ogres in the Dustbowl for Mus'hale's Stolen Supplies and use them to collect rubbings of the nearby stone etchings, then return to Mus'hale at Kargath.",s="Mus'hale",e="Mus'hale"},
-[97821]={o="Find someone in the Badlands that would be interested in this discovery."},
+[97821]={o="Find someone in the Badlands that would be interested in this discovery.",e="Mus'hale"},
 [97883]={o="Bring the Head of Rend Blackhand to Major Mattingly in Stormwind.",s="Master Mathias Shaw",e="Major Mattingly"},
 [97884]={o="Travel to Sunnyglade in the Riverglades and recover the tome of Tremayne Family Blacksmithing Techniques.",s="Mirelle Tremayne",e="Mirelle Tremayne"},
 [97891]={o="Bring the Unstable Potion to Doctor Martin Felben in the Apothecarium within the time limit.",s="Alessandro Luca",e="Doctor Martin Felben"},
@@ -6853,7 +6911,7 @@ ns.QUEST_TEXTS.enUS = {
 [98252]={o="Show Va'xug's Eye of Kilrogg the way back to the main Ashenvale road.",s="Va'xug Firefure",e="Eye of Kilrogg"},
 [98282]={o="Collect an Unruptured Stalker Gland from Thelgen Rock for Caitlin Grassman in Menethil Harbor.",s="Caitlin Grassman",e="Caitlin Grassman"},
 [98283]={o="Bring Carnage's Head to Rethiel the Greenwarden in The Green Belt.",s="Rethiel the Greenwarden",e="Rethiel the Greenwarden"},
-[98284]={o="Speak with Nasalanna Windsinger in Shen'dar Village to learn to craft a camping item for your profession once you have shown proficiency in your skill.",s="Raan Wildwind"},
+[98284]={o="Speak with Nasalanna Windsinger in Shen'dar Village to learn to craft a camping item for your profession once you have shown proficiency in your skill.",s="Raan Wildwind",e="Nasalanna Windsinger"},
 [98285]={o="Speak with the Strange Hermit in Shadowgale Forest to learn to craft a camping item for your profession once you have shown proficiency in your skill.",s="Strange Hermit",e="Strange Hermit"},
 [98286]={o="Speak with Nasalanna Windsinger in Shen'dar Village to learn to craft a camping item for your profession once you have shown proficiency in your skill.",s="Raan Wildwind",e="Nasalanna Windsinger"},
 [98287]={o="Speak with Sprite Jumpsprocket in Stormwind to learn to craft a camping item for your profession once you have shown proficiency in your skill."},
@@ -6927,6 +6985,7 @@ ns.QUEST_TEXTS.enUS = {
 [98894]={e="Horde Warbringer"},
 [98895]={o="Bring 3 Darkspear Islands Marks of Honor to an Alliance Brigadier General outside the battlegrounds.",s="Alliance Brigadier General",e="Alliance Brigadier General"},
 [98897]={o="Bring 3 Darkspear Islands Marks of Honor to an Alliance Brigadier General outside the battlegrounds.",s="Alliance Brigadier General"},
+[98898]={e="Alliance Brigadier General"},
 [98899]={o="Bring 3 Darkspear Islands Marks of Honor to an Alliance Brigadier General outside the battlegrounds.",s="Alliance Brigadier General",e="Alliance Brigadier General"},
 [98901]={o="Bring 3 Darkspear Islands Marks of Honor to an Alliance Brigadier General outside the battlegrounds.",s="Alliance Brigadier General",e="Alliance Brigadier General"},
 [98902]={e="Alliance Brigadier General"},
@@ -6934,9 +6993,9 @@ ns.QUEST_TEXTS.enUS = {
 [98904]={o="Win a Darkspear Islands battleground and return back to Brelinda McFarry at Northwatch Hold."},
 [98905]={o="Win a Darkspear Islands battleground and return back to Brelinda McFarry at Northwatch Hold."},
 [98906]={o="Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast.",s="Nizook Boof"},
-[98907]={o="Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast."},
-[98908]={o="Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast.",s="Nizook Boof",e="Nizook Boof"},
-[98919]={o="Win in Darkspear Islands while holding at least three bases at the same time, then return to Nizook Boof at The Merchant Coast."},
+[98907]={o="Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast.",s="Nizook Boof"},
+[98908]={o="Win a Darkspear Islands battleground and return back to Nizook Boof at The Merchant Coast.",s="Nizook Boof"},
+[98919]={o="Win in Darkspear Islands while holding at least three bases at the same time, then return to Nizook Boof at The Merchant Coast.",s="Nizook Boof"},
 [99046]={o="Search for Sentinel Eralya Leafshadow on the road leading to the Oracle Glade.",s="Sentinel Kyra Starsong",e="Sentinel Eralya Leafshadow"},
 [99047]={o="Seek aid from Byancie in Dolanaar for Sentinel Eralya Leafshadow.",s="Sentinel Eralya Leafshadow",e="Byancie"},
 [99048]={o="Find Heglan Shadeeye north of Tiragarde Keep.",s="Orgnil Soulscar",e="Heglan Shadeeye"},
@@ -6971,22 +7030,22 @@ ns.QUEST_TEXTS.enUS = {
 [99160]={o="Destroy 10 minor ice elementals.",s="Father Gavin",e="Father Gavin"},
 [99161]={o="Kill Avala and retrieve its core.",s="Father Gavin",e="Father Gavin"},
 [99162]={o="Collect the rifles of fallen mountaineers.",s="Father Gavin",e="Father Gavin"},
-[99187]={o="Travel to Blackmaw Hold in Kalimdor, and recover the Reliquary of Tyr."},
+[99187]={o="Travel to Blackmaw Hold in Kalimdor, and recover the Reliquary of Tyr.",s="Knight of Mourning"},
 [99201]={o="Learn the Journeyman Riding skill from Xar'ti."},
 [99202]={o="Learn the Journeyman Riding skill from Kar Stormsinger."},
 [99203]={o="Learn the Journeyman Riding skill from Genn Fairweather.",s="Genn Fairweather"},
-[99204]={o="Learn the Journeyman Riding skill from Kildar."},
-[99205]={o="Learn the Journeyman Riding skill from Jartsam."},
+[99204]={o="Learn the Journeyman Riding skill from Kildar.",s="Kildar",e="Ogunaro Wolfrunner"},
+[99205]={o="Learn the Journeyman Riding skill from Jartsam.",s="Jartsam",e="Lelanai"},
 [99206]={o="Learn the Journeyman Riding skill from Randal Hunter."},
-[99207]={o="Learn the Journeyman Riding skill from Binjy Featherwhistle."},
+[99207]={o="Learn the Journeyman Riding skill from Binjy Featherwhistle.",s="Binjy Featherwhistle"},
 [99208]={o="Learn the Journeyman Riding skill from Velma Warnam."},
 [99209]={o="Learn the Journeyman Riding skill from Ultham Ironhorn."},
 [99210]={o="Inspect the armored riding rams to choose your epic mount."},
 [99211]={o="Inspect the armored undead riding warhorses to choose your epic mount."},
 [99212]={o="Inspect the upgraded riding mechanostriders to choose your epic mount."},
 [99213]={o="Inspect the armored riding horses to choose your epic mount."},
-[99214]={o="Inspect the armored riding sabers to choose your epic mount."},
-[99215]={o="Inspect the armored riding wolves to choose your epic mount."},
+[99214]={o="Inspect the armored riding sabers to choose your epic mount.",s="Lelanai",e="Lelanai"},
+[99215]={o="Inspect the armored riding wolves to choose your epic mount.",s="Ogunaro Wolfrunner",e="Ogunaro Wolfrunner"},
 [99216]={o="Inspect the armored riding striders to choose your epic mount."},
 [99217]={o="Inspect the armored riding kodos to choose your epic mount."},
 [99218]={o="Inspect the armored riding raptors to choose your epic mount."},

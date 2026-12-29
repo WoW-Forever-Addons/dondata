@@ -5,7 +5,7 @@
 -- tenths of a map percent (0-999); a walk runs from its last point back to its first.
 local _, ns = ...
 ns.WALKS = {
-[330]={[1429]={"jdm7jem3jelwjdltj8lsj6lxj5m3j7m7jam9"}}, -- Princess (seen 2)
+[330]={[1429]={"jdm7jem3jelwjdltj8lsj6lxj5m3j7m7jam9"}}, -- Princess (seen 3)
 [391]={[1436]={"85l386le86lm88m089m58am98dmf8hml8jmo8qmt8umv91my93mz98n29an49hnd9lnk9nno9qnr9snr9tnp9unn9uni9rne9nnc9lnb9in99dn497n191mz8xmx8sms8lmn8hmi8emd8bm586lr85lh84la82kv82km81kg80k77wk07rju7pjp7njk7mjf7kj67jix7jiq7iil7gie7dib7aid7dio7fis7iiw7nj07sj17wj47xj87yjd7xjk7zjv80k280k780kj81kq82kw84l2"}}, -- Old Murk-Eye (seen 2)
 [464]={[1433]={"2ujv2ujy2wk52xk336jn3djg3fjc36jb2sjh2jjm"}}, -- Guard Parker (seen 7)
 [511]={[1431]={"mhk0mgjxmgjvmgjumgjumgjxmfjvmgjwmhjwmgjtmgjtmhjvmgjumgjtmhjsmhjvmgjvmgjvmgjwmhjwmijymgjzmgjxmgjtmgjtmgjumhjumjjxmhjymdjtm8jom5jfm0jblwj2lqjflqjrlvjvluk0lzk9m6kam8k6m5k0m8jpmejt"}}, -- Insane Ghoul (seen 1)
@@ -22,7 +22,7 @@ ns.WALKS = {
 [1721]={[1453]={"l9hpl2hqkwhikjhdkbh9jsggjlg3jsfrk4fdk9fakdffkhfbkkfgkqfmkuftkzg2l3g7l5gfl8gll7gqlagtl4gvl1hbl2hh"}}, -- Nikova Raskol (seen 4)
 [1737]={[1420]={"8vim8uit8tit8sir8tit8uit8vil8rij8jik8uij"}}, -- Deathguard Oliver
 [1742]={[1420]={"g9eag9eag8e8g7e1g7dug9dsgcdpgddpggdpgidpgkdqgmdqgndqgodpgpdngqdkgrdigrdhgrddgqdagpd7gnd5gmd4gkd3gid1ghd0gfd3ged4gcd7gad9g8dag5dcg4ddg2deg1dhg0dkfzdkfydmfxdnfydpg0dpg2drg3dtg5dtg7dug7dwg7e0g7e5g8e8"}}, -- Deathguard Bartholomew
-[2039]={[1438]={"asm5asm4asm3asm4asm6atm7avm8awm9awm9aumaatmbasmdarmbasmaatm7"}}, -- Ursal the Mauler
+[2039]={[1438]={"asm5asm4asm3asm4asm6atm7avm8awm9awm9aumaatmbasmdarmbasmaatm7"}}, -- Ursal the Mauler (seen 1)
 [2198]={[1453]={"fnkmfekzfil7exlwf7mif8mrf6n9f0nkewnqemnwe8o2e1nndtnjdjnid5o6csogciodcao7c7ntc7njc9msc9mjcambcmlxcxlncwlbcnkockk8cajpcnj9d1isdaiedahudihhdth4djgie5fre9fmexfbfcg1ftfifeeqffe9fre0g3eegsdkgjd0gtcoh5cchgczhpdihze1ige7itdxitdxj3dnjdddjrcxk1d9k4dojve2jgeojxfmk6fbkgfaksfql6gel6gqkxh2knhgk8h6jygrjdhfj7h9izhkili1idhthtili5j7hjjzh1kkgsk3gpjxgek4g0ke"}}, -- Crier Goodman (seen 4)
 [2417]={[1416]={"9sf29xey9zf2a3fba7f8a3exafeoaneoaueaaxe6axe0b2dkb5d4bdcvb6ctb5d9awe7aredalenafeoa3ex9zen9veq9yex9sf29tf49wf4"}}, -- Grel'borg the Miser (seen 3)
 [2449]={[1424]={"91b291ax91ax92an92ah93aa93a5929y929y93a493aa92ak92aq91au92b294b195b19cau9har9har9qar9uar9zata2awa4aya2aw9yat9uar9qar9kar9far9cav97az93b4"}}, -- Citizen Wilkes
@@ -85,7 +85,7 @@ ns.WALKS = {
 [6909]={[1438]={"ab6cac6gad6kae6oae6oaf6paf6qaf6saf6saf6qaf6paf6oae6kad6hac6dad6cae69af67ag66ag65ag64af60ae5zae5xae5vae5xae5zaf60ag64ag65ag66af67ae69ad6cac6d"}}, -- Sethir the Ancient
 [7051]={[1436]={"jbkkjbkhjakmjbkpjcksjdkwjhl0jml2jql1jtkxjukvjxkpjykjjxkcjxkfjykmjwksjvkvjrl0jol2jkl1jfkzjdkvjbkrjakojbkk"}}, -- Malformed Defias Drone
 [7149]={[1448]={"ef6vej6rep6oer6heq66eq5zep5meo5fej5bee59ea58e45be255dz52dv50dr52do57dm5cdj5jdk5rdl5zdi63de68da6ad56dd16icy6pcz6wd172d374d778d97bdb7hdc7ndg7vdh82di88dn88dr84dn88di88dh82dg7vdc7ndb7hd97bd778d374d172cz6wcy6pd16id56dda6ade68di63dl5zdk5rdj5jdm5cdo57dr52dv50dz52e255e45bea58ee59ej5beo5fep5meq5zeq66er6hep6oej6ref6vec6x"}}, -- Withered Protector (seen 1)
-[7318]={[1438]={"ckg8cig3clg0cog0cog8"}}, -- Rageclaw
+[7318]={[1438]={"ckg8cig3clg0cog0cog8"}}, -- Rageclaw (seen 1)
 [7363]={[1419]={"efa0ega0ed9zec9yed9veg9seh9pej9kel9eem99eo9cer9fet9gev9oew9uexa2ev9yev9yeua3era1ek9weg9w"}}, -- Kum'isha the Collector (seen 1)
 [7777]={[1444]={"l3c3l4c3l6c2l7c2l8c1l9c0l9c0lac0lbc0lcc1ldc0lcc1lbc1lac0l9bzl8bxl7bwl6bvl6bwl7bxl8bzl8c0l7c1l5c3l4c3l3c4l2c4l1c4kzc4kyc5kwc5kuc5ksc6krc6kpc6kpc5kpc7kqc7kqc7kuc6kxc5kzc5kzc4l0c4l1c4"}}, -- Rok Orhan
 [7846]={[1419]={"e8dxdxe6dheddde0cydjcycscyclcycecybucyb8d7awdfandlaje0afejaaena7eqa5ewa1f49wf79ufa9hfa9cfl8zfl8jfi8bfc7wf27oeq7oeh78e66we36ndy6ldo6fdh6bdc67d860d75yd55vd45sd25ocy5gcq5kcq5qcu63cr68cn6gck6rcf74cf7mcf82cc8ccc8kcc8scg9bcm9mcx9rdb9ydjacdoaldqandzapeaaremb5eub6eyb6f1baf4befabbfgb8fnbefobmfqbvfubyg1c4g5cbg5chg3cig0ckfxcmftcpfqcrfcd0f5daf0dgetdmeldw"}}, -- Teremus the Devourer
@@ -114,6 +114,7 @@ ns.WALKS = {
 [10881]={[1456]={"cbgcc0fubfezaxeeale7aaeea2eya7foabgiaih4avhnbdh5btglbzfubfezaxedale6aaeda4eya7fpabgkawhnbtgic3gtc5hvcaiwclj8d0j4ddiudmiidrhwdthde7h4ebh5elh7eqh7f1h8fbh8fnh9fvgofug6fkf7fyf4gcergfe1g7dofxdefjdcf4djeqdzeneheyewfcf6fmf9fug3fwgofoh9fbh9f1h9emh8e6h5dshgdrhzdlijd1j3clj9caixc4hvc2gu"}}, -- Bluff Runner Windstrider
 [11406]={[1455]={"6v2a6r1s6o1s6g206g206q1p6s1q71237b267i217i216v2a"}}, -- High Priest Rohan (seen 1)
 [11611]={[1422]={"fb6kfb6kfb6jfa6hf96gf96hf96hf96jf96jf96kfa6lfb6kfb6kfc6jfc6hfb6gfb6ffa6ffa6ff96gf86if86jf96kf96lfb6lfc6lfc6kfc6ifc6hfb6ffa6ffa6if86kf66lf56mf76lf96jfa6hfb6ffb6ffc6hfc6ifc6kfb6lf96lf96lf86jf86if96gf96ffa6ffb6ffc6hfc6ifc6kfb6kfa6kf96kf96jf96hf96hf96gfa6hfb6j"}}, -- Cavalier Durgen (seen 1)
+[11688]={[1443]={"8hgv8jh48ghf8chf87hd82hc7zhh7uhh7rhf7rhc7qh57oh57phg7lhi7ohn7rhw7ti17wi27xhz7xht7vhk7vhc7wh67qh77qhe7vhe7yhe81he7yhe7vhe7qhe7qh77wh67vhc7vhj7xht7xhz7wi27ti17rhw7ohn7lhi7phg7oh57qh57rhc7rhf7uhh7zhh82hc87hd8chf8ghf8jh48hgv8ggq"}}, -- Cursed Centaur
 [11754]={[1452]={"guamgwamgyanh1aoh2aoh5aph1anh4aoh2amh1algzalgyangwam"}}, -- Meggi Peppinrocker (seen 1)
 [11804]={[1451]={"bcbrbebtbhbwbjbzbmc4bncabqcdbtcdbvccbyc9bzc3bybybubwbrbwbqc0boc5bmcabmccbkchbiclbfcpbccsbacsb7crb6cqb4cnb4clb4cgb3cdb2c9b2c6b1c4azc1axbyawbvaubvarbyaqc1apc2apbyaqbuaqbqaqbnasbmavblazbmb2bob4bqb6bub8bybbbw"}}, -- Twilight Keeper Havunth
 [11896]={[1423]={"d96xd76xd56xd36yd06ycx6ycu6yct6zcq6zcs6zcu6ycy6zd06zd36zd66yd86xdb6xdd6xdg6wdj6wdm6xdo6ydp6ydr6ydt6zdv6zdx6ze06ze270e470e670e86zeb6zed6zeg6zei6yek6yen6yep6zes71ew74f076f379f67bf87efb7hfe7jfh7kfk7mfn7ofl7mfi7kff7gfb7df97cf77af479f176ey75ew73et71ep6yem6yek6yeh6zee6zea70e870e671e471e271e071dx70du6zds6ydq6ydn6xdk6vdi6wdd6x"}}, -- Borelgore
@@ -125,9 +126,9 @@ ns.WALKS = {
 [12433]={[1421]={"9x2b9w2a9t299r289p269m279o279r279t299x269z299x259v289w2a9y2ca02g9y2d"}}, -- Krethis Shadowspinner
 [12676]={[1440]={"kujgkwjgkzjgl1jfl2jfl4jbl5j8l6j4l6iyl6isl7iplainlcipldirleivlciylaj0l8j2l6j6l4j9l3jcl3jckyjfkwjfkujgkrjgknjhkmjikhjkkfjlkbjmk8jmk5jmk3jlk1jkjyjjjxjijujgjvjejwjbjxjejxjhjyjjk0jmk2jok6jsk7jtkajrkbjpkdjmkgjlkkjkknjlkqjmksjmktji"}}, -- Sharptalon
 [12677]={[1440]={"fyflfwfkfufjfrfifofgflfffifefgfefcfdf9fbf7faf4f9f6f7f9f9fcfafdfbfhfefkfffnfhfqfiftfjfvfkfyflg1fjg3fjg4fig5fhg8ffgafdgcfcgef8ggf3gif0ghf3gef6gdf8gcfegaffg7fhg5fig2fjg1fj"}}, -- Shadumbra
-[12678]={[1440]={"b2i6b6iebcigbhiabmi6bqi1bthtbvhlbyhjc0hpc5hrc1hqbzhjbvhkbuhqbrhzboi4bii9bdifb7ifb2i8b1hzb1hrb2hib1hpb1hwb2i5b6iebbigbhihbjiqbmiyboj3bsj0bxj0c1ixc5j4c2iybyj0buj0bpj3bmj0bjisbiiibdigb7ifb2i7b1hyb1hrb2hib1hpb1hx"}}, -- Ursangous
+[12678]={[1440]={"b2i6b6iebcigbhiabmi6bqi1bthtbvhlbyhjc0hpc5hrc1hqbzhjbvhkbuhqbrhzboi4bii9bdifb7ifb2i8b1hzb1hrb2hib1hpb1hwb2i5b6iebbigbhihbjiqbmiyboj3bsj0bxj0c1ixc5j4c2iybyj0buj0bpj3bmj0bjisbiiibdigb7ifb2i7b1hyb1hrb2hib1hpb1hx"}}, -- Ursangous (seen 1)
 [12759]={[1440]={"ctjocvjocyjoczjmd2jmd4jkd6jkd8jkd9jidajfddjddfjcdjjbdgjddgjhdjjmdljodojodrjodvjmdyjke1jke1jre3jte7jreajpedjpegjreijseijwehk1eijweijsegjredjpeajpe7jre3jte1jre1jkdyjkdvjmdrjodojodljodjjmdgjhdgjddjjbdfjcddjddajfd9jid8jkd6jkd4jkd2jmczjmcyjocvjoctjocrjn"}}, -- Tideress
-[12864]={[1440]={"mpexmmf1mhf6mdfam8fdm3fdm0felzfelxfelufglxfelyfem0fem4fem8fdmdfamif5moeymueqn0ejn4eenaeanee7nie5nne3nse2nxe0o5dyobdvohdroldooodlosdgoxdbp1d7p5d2pbcyphcwpncwptcypxd0q1d2q4d4q7d6qad8qad8qad8q7d6q5d4q3d3q0d1pwczppcxpkcwpdcwp6d2p0d7ovdcotdfoqdjomdnohdqoedtoadwo4dynxe0nte1npe2nje4nee7n9ebmyelmuep"}}, -- Warsong Outrider (seen 1)
+[12864]={[1440]={"mpexmmf1mhf6mdfam8fdm3fdm0felzfelxfelufglxfelyfem0fem4fem8fdmdfamif5moeymueqn0ejn4eenaeanee7nie5nne3nse2nxe0o5dyobdvohdroldooodlosdgoxdbp1d7p5d2pbcyphcwpncwptcypxd0q1d2q4d4q7d6qad8qad8qad8q7d6q5d4q3d3q0d1pwczppcxpkcwpdcwp6d2p0d7ovdcotdfoqdjomdnohdqoedtoadwo4dynxe0nte1npe2nje4nee7n9ebmyelmuep"}}, -- Warsong Outrider (seen 2)
 [12899]={[1437]={"mqdemndimjdhmndimrdamvdamvdfmxdhn3dkn8dsncdvnidtnmdwnoe3nue6noe4nmdvnjdtnbdwn4dlmxdgmwddmvdamrda"}}, -- Axtroz
 [12900]={[1435]={"klizkfj5kijolmkvm0k0m9islvhnlkh8lahdkmi8"}}, -- Somnus
 [13717]={[1443]={"e0o3dzo3dzo6e2o7e3o8e4o7e5o9e7o9e7oae7oce3ogdzoeduogdoogdlofdjohdeodd9o9d6o6d2o5d0o4cwo2cso1coo0cjnzcgnyccnxcfnxcjnzcno0cro1cxo3d1o5d3o5d8o7dcobdgoedjogdnofdrogdvofdyofe1oge5ofe7oce7o9e5o9e4o7e2o7dyo6dzo3e1o2"}}, -- Centaur Pariah (seen 1)

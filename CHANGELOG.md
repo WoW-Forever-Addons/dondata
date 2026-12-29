@@ -1,5 +1,9 @@
 # Changes
 
+## 1.11.4
+
+- **Data update:** quests, objectives, spawns, drop rates, rares and texts from All The Things of 29 December, ForeverDB 0.95.0, game build 71619 and our players' latest recordings (about 7,200 new facts).
+
 ## 1.11.3
 
 - **Data update:** quests, objectives, spawns and texts from All The Things of 19 December, ForeverDB 0.91.2, game build 71542 and our players' latest recordings (about 2,200 new facts).
